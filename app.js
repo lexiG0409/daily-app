@@ -1077,8 +1077,8 @@ function renderCalendar() {
   const head = el('div', 'cal-head');
   const prev = el('button', 'cal-arrow', '‹'); prev.type = 'button';
   const next = el('button', 'cal-arrow', '›'); next.type = 'button';
-  prev.onclick = () => { calMonth = dateStr(new Date(y, m - 2, 1)).slice(0, 7); renderCalendar(); };
-  next.onclick = () => { calMonth = dateStr(new Date(y, m, 1)).slice(0, 7); renderCalendar(); };
+  prev.onclick = e => { e.stopPropagation(); calMonth = dateStr(new Date(y, m - 2, 1)).slice(0, 7); renderCalendar(); };
+  next.onclick = e => { e.stopPropagation(); calMonth = dateStr(new Date(y, m, 1)).slice(0, 7); renderCalendar(); };
   if (calMonth >= todayStr().slice(0, 7)) next.classList.add('hide');
   head.append(prev, el('span', 'cal-title', `${y}年${m}月`), next, allBtn);
   box.appendChild(head);
@@ -1131,7 +1131,7 @@ function renderCalendar() {
   box.appendChild(ov);
 
   const close = el('button', 'cal-close', '收起 ▴'); close.type = 'button';
-  close.onclick = () => { calOpen = false; renderCalendar(); };
+  close.onclick = e => { e.stopPropagation(); calOpen = false; renderCalendar(); };
   box.appendChild(close);
 }
 
@@ -1805,7 +1805,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v39';
+const APP_VERSION = 'v40';
 
 // ================================
 // 启动
