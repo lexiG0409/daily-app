@@ -819,7 +819,121 @@ function previousBest(x) {
   return before.length ? Math.max(...before.map(maxWeight)) : null;
 }
 
+// ---- 本周计划 ----
+// 每周一自己设：有氧几次、力量几次。打卡后自动算进去。
+// 怎么算 1 次：同一天同一类只算 1 次（一天做了跑步机 + 椭圆机 = 有氧 1 次）
+// 归类：网球 → 有氧；瑜伽、普拉提 → 力量；有氧类动作 → 有氧；其余动作 → 力量
+const PLAN_KINDS = [
+  { key: 'cardio',   name: '有氧', icon: '🏃‍♀️' },
+  { key: 'strength', name: '力量', icon: '🏋️‍♀️' },
+];
+let fitPlans = store.get('fitPlans', {});   // { '2026-11-30'(周一): { cardio: 3, strength: 2 } }
+let planEditing = false;
+let planDraft = null;
+
+function planKindOf(l) {
+  const name = l.name.trim();
+  if (sameName(name, '网球')) return 'cardio';
+  if (sameName(name, '瑜伽') || sameName(name, '普拉提')) return 'strength';
+  if (typeOf(l) === 'cardio' || partOf(l) === '有氧') return 'cardio';
+  return 'strength';
+}
+const mondayOf = day => addDays(day, -((parseDate(day).getDay() + 6) % 7));
+
+function renderPlan() {
+  const box = $('f-plan');
+  box.innerHTML = '';
+  const monday = mondayOf(fDay);
+  const sunday = addDays(monday, 6);
+  const isThisWeek = monday === mondayOf(todayStr());
+  const plan = fitPlans[monday];
+
+  // 这一周每一类打了几次卡（按天数算）
+  const weekLifts = lifts.filter(l => l.date >= monday && l.date <= sunday);
+  const doneOf = k => new Set(weekLifts.filter(l => planKindOf(l) === k).map(l => l.date)).size;
+
+  const head = el('div', 'plan-head');
+  head.appendChild(el('span', 'plan-title', isThisWeek ? '本周计划' : `${monday.slice(5).replace('-', '/')} 那周的计划`));
+
+  // 修改模式：每一类一个「− 数字 ＋」
+  if (planEditing) {
+    box.appendChild(head);
+    PLAN_KINDS.forEach(k => {
+      const row = el('div', 'plan-row');
+      row.appendChild(el('span', 'plan-name', k.icon + ' ' + k.name));
+      const step = el('div', 'stepper');
+      const minus = el('button', '', '−');
+      const num = el('span', 'stepper-num', `${planDraft[k.key]} 次`);
+      const plus = el('button', '', '＋');
+      minus.onclick = () => { planDraft[k.key] = Math.max(0, planDraft[k.key] - 1); renderPlan(); };
+      plus.onclick = () => { planDraft[k.key] = Math.min(14, planDraft[k.key] + 1); renderPlan(); };
+      step.append(minus, num, plus);
+      row.appendChild(step);
+      box.appendChild(row);
+    });
+    const actions = el('div', 'plan-actions');
+    const cancel = el('button', 'plan-cancel', '取消');
+    cancel.onclick = () => { planEditing = false; renderPlan(); };
+    const save = el('button', 'plan-save peach-btn', '保存');
+    save.onclick = () => {
+      fitPlans[monday] = { ...planDraft };
+      store.set('fitPlans', fitPlans);
+      planEditing = false;
+      renderPlan();
+    };
+    actions.append(cancel, save);
+    box.appendChild(actions);
+    return;
+  }
+
+  const startEdit = () => {
+    // 默认填上次设过的数字，改一改就行
+    const last = Object.keys(fitPlans).filter(m => m < monday).sort().pop();
+    planDraft = { ...(plan || (last && fitPlans[last]) || { cardio: 3, strength: 2 }) };
+    planEditing = true;
+    renderPlan();
+  };
+
+  if (!plan) {
+    box.appendChild(head);
+    const done = PLAN_KINDS.map(k => `${k.name} ${doneOf(k.key)} 次`).join(' · ');
+    box.appendChild(el('div', 'plan-empty', isThisWeek ? '这周还没定计划' : '那周没有定计划'));
+    box.appendChild(el('div', 'plan-sub', '已打卡：' + done));
+    if (isThisWeek) {
+      const set = el('button', 'plan-set peach-btn', '＋ 设定本周计划');
+      set.onclick = startEdit;
+      box.appendChild(set);
+    }
+    return;
+  }
+
+  const edit = el('button', 'link-btn plan-edit', '修改');
+  edit.onclick = startEdit;
+  head.appendChild(edit);
+  box.appendChild(head);
+
+  let allDone = true, anyGoal = false;
+  PLAN_KINDS.forEach(k => {
+    const goal = plan[k.key] || 0, n = doneOf(k.key);
+    if (!goal && !n) return;
+    if (goal) { anyGoal = true; if (n < goal) allDone = false; }
+    const row = el('div', 'plan-row');
+    row.appendChild(el('span', 'plan-name', k.icon + ' ' + k.name));
+    // 一个圆点 = 1 次；做到了就填满
+    const dots = el('div', 'plan-dots');
+    for (let i = 0; i < Math.max(goal, n); i++) {
+      dots.appendChild(el('span', 'plan-dot' + (i < n ? ' on' : '') + (i >= goal ? ' extra' : '')));
+    }
+    row.appendChild(dots);
+    row.appendChild(el('span', 'plan-num' + (goal && n >= goal ? ' ok' : ''), goal ? `${n}/${goal}` : `${n}`));
+    box.appendChild(row);
+  });
+  if (anyGoal && allDone) box.appendChild(el('div', 'plan-cheer', '🎉 本周计划完成啦！'));
+}
+
 function renderFitness() {
+  if (mondayOf(fDay) !== (renderFitness.week || '')) { planEditing = false; renderFitness.week = mondayOf(fDay); }
+  renderPlan();
   $('f-day').textContent = dayLabel(fDay);
   $('f-next').style.visibility = fDay >= todayStr() ? 'hidden' : 'visible';
 
@@ -1508,7 +1622,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v25';
+const APP_VERSION = 'v26';
 
 // ================================
 // 启动

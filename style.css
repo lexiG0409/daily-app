@@ -420,6 +420,32 @@ main { padding: 10px 16px; }
 .t-new-btn:active { opacity: .6; }
 .page:not(.active) .t-new-btn { display: none; }
 
+/* ---------- 运动：本周计划 ---------- */
+.plan-card { background: var(--card); margin-bottom: 16px; padding: 16px 18px; }
+.plan-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.plan-title { font-size: 16px; font-weight: 800; }
+.plan-edit { color: var(--peach-text); }
+.plan-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; }
+.plan-row + .plan-row { border-top: 1px solid var(--line); }
+.plan-name { font-size: 15px; font-weight: 600; width: 74px; flex: none; }
+.plan-dots { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; }
+.plan-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--peach-dark); }
+.plan-dot.on { background: var(--peach-dark); }
+.plan-dot.extra { border-style: dashed; }
+.plan-num { font-size: 15px; font-weight: 800; color: var(--text-light); font-variant-numeric: tabular-nums; }
+.plan-num.ok { color: var(--peach-text); }
+.plan-cheer { margin-top: 8px; text-align: center; font-size: 14px; font-weight: 700; color: var(--peach-text); background: var(--peach-soft); border-radius: 12px; padding: 8px; }
+.plan-empty { font-size: 14px; color: var(--text-light); margin-top: 2px; }
+.plan-sub { font-size: 13px; color: var(--text-light); margin-top: 4px; }
+.plan-set { display: block; width: 100%; margin-top: 12px; padding: 11px; border-radius: 14px; font-size: 15px; font-weight: 800; }
+.stepper { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+.stepper button { width: 34px; height: 34px; border-radius: 50%; background: var(--peach-soft); color: var(--peach-text); font-size: 18px; font-weight: 800; }
+.stepper button:active { transform: scale(.92); }
+.stepper-num { min-width: 52px; text-align: center; font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.plan-actions { display: flex; gap: 10px; margin-top: 10px; }
+.plan-actions button { flex: 1; padding: 10px; border-radius: 14px; font-size: 15px; font-weight: 800; }
+.plan-cancel { background: var(--line); }
+
 /* ---------- 右下角 ＋ 按钮 ---------- */
 .fab {
   position: fixed;
