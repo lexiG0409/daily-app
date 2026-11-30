@@ -363,7 +363,7 @@ main { padding: 10px 16px; }
 .todo-meta {
   margin: 2px 6px 6px; padding-bottom: 8px;
   font-size: 14px; color: var(--text-light);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1.5px solid #DFDEE4;
 }
 .t-meta-left { display: flex; align-items: center; gap: 0; }
 .todo-meta #t-clear::before { content: "·"; color: var(--text-light); margin: 0 6px; font-weight: 400; }
@@ -377,8 +377,8 @@ main { padding: 10px 16px; }
 .todo::after {
   content: ""; position: absolute;
   left: 40px; right: 0; bottom: 0;
-  height: 1px; transform: scaleY(.5); transform-origin: bottom;
-  background: #D6D4DC;
+  height: 1.5px;
+  background: #DFDEE4;
   pointer-events: none;
 }
 .todo.pressing { transform: none; background: rgba(141, 191, 180, .12); }
