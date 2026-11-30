@@ -606,14 +606,15 @@ main { padding: 10px 16px; }
 .day-stats { font-size: 14px; color: var(--text-light); margin-top: 2px; }
 .day-head .parts-today { justify-content: flex-start; margin-top: 8px; }
 
-/* 运动记录：卡片下面的「修改 / 删除」 */
-.rec-wrap { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
-.rec-wrap .f-rec { box-shadow: none; border-radius: 0; cursor: pointer; }
-.rec-actions { display: flex; border-top: 1px solid var(--line); }
-.rec-btn { flex: 1; padding: 9px 0; font-size: 14px; font-weight: 600; color: var(--text-light); }
-.rec-btn + .rec-btn { border-left: 1px solid var(--line); }
-.rec-del { color: var(--danger); }
-.rec-btn:active { background: rgba(0,0,0,.04); }
+/* 运动记录：右上角的 ✏️ 修改 */
+.f-rec { position: relative; padding-right: 46px; cursor: pointer; }
+.rec-edit {
+  position: absolute; top: 8px; right: 8px;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--peach-soft); font-size: 15px; line-height: 1;
+  display: grid; place-items: center;
+}
+.rec-edit:active { transform: scale(.92); }
 
 /* ---------- 动作库：部位标签 / 记录方式 ---------- */
 .part-tabs {

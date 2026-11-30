@@ -982,16 +982,13 @@ function renderFitness() {
       item.appendChild(right);
     }
     item.onclick = () => openLift(l);
-    // 每条记录下面：修改 / 删除
-    const acts = el('div', 'rec-actions');
-    const editB = el('button', 'rec-btn', '✏️ 修改');
+    // 右上角的 ✏️：直接进入修改（删除在修改页最下面）
+    const editB = el('button', 'rec-edit', '✏️');
+    editB.type = 'button';
+    editB.setAttribute('aria-label', '修改');
     editB.onclick = e => { e.stopPropagation(); openLift(l); };
-    const delB = el('button', 'rec-btn rec-del', '🗑 删除');
-    delB.onclick = e => { e.stopPropagation(); deleteLift(l); };
-    acts.append(editB, delB);
-    const wrap = el('div', 'rec-wrap');
-    wrap.append(item, acts);
-    list.appendChild(wrap);
+    item.appendChild(editB);
+    list.appendChild(item);
   });
   $('f-empty').style.display = dayItems.length ? 'none' : '';
 
@@ -1739,7 +1736,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v37';
+const APP_VERSION = 'v38';
 
 // ================================
 // 启动
