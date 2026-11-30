@@ -1,0 +1,429 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:58:00+01:00",
+  "items": [
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Goldwind, Envision and Shanghai Electric Wind split 860 MW of CGN turbine orders at about 1,400–1,670 yuan/kW",
+        "zh": "金风、远景、电气风电分享中广核860MW风机采购，单价约1400–1670元/kW"
+      },
+      "sentences": [
+        {
+          "en": "CGN has named first-ranked candidates for four lots (lots 2–5) of its 2026 first-batch onshore turbine procurement, together covering 860 MW.",
+          "zh": "中广核公布了2026年第一批陆上风机集采第2至第5标段的第一中标候选人，合计860MW。"
+        },
+        {
+          "en": "Goldwind took the two largest lots: 350 MW at Qian'an Shunfeng in Jilin at 1,405 yuan/kW and 250 MW at Yakeshi in Inner Mongolia at 1,409 yuan/kW.",
+          "zh": "金风科技拿下两个最大标段：吉林乾安顺风350MW，单价1405元/kW；内蒙古牙克石250MW，单价1409元/kW。"
+        },
+        {
+          "en": "Envision won 100 MW at Ejina Banner at 1,400 yuan/kW, while Shanghai Electric Wind won 160 MW in Fushan, Shanxi at about 1,666 yuan/kW; deliveries run from late 2026 to August 2027.",
+          "zh": "远景能源以1400元/kW中标额济纳旗100MW，电气风电以约1666元/kW中标山西浮山160MW；交付期从2026年底延续至2027年8月。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The large-unit northern lots cleared near 1,400 yuan/kW, below the 1,600–1,700 yuan/kW ex-tower range recently cited for the market, which suggests price recovery is uneven by project size and region.",
+          "zh": "北方大机型标段在1400元/kW附近成交，低于近期市场普遍提及的1600–1700元/kW（不含塔筒）区间，说明价格修复因项目规模和地区而分化。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, 8.5–10 MW platforms let leaders such as Goldwind bid aggressively on big northern sites, while 6.25 MW lots in hilly Shanxi still command a clear premium.",
+          "zh": "从整机商角度看，8.5–10MW平台让金风等头部企业能在北方大基地激进报价，而山西山地的6.25MW标段仍保持明显溢价。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check whether the lot 1 result of the 1,712 MW tender is still to be published and who is positioned for it.",
+          "zh": "核实该1712MW集采中第1标段结果是否尚未公布，以及哪些整机商具备竞争力。"
+        },
+        {
+          "en": "Track the June–August 2027 delivery windows, which overlap with other big northern orders and could squeeze factory and logistics capacity.",
+          "zh": "关注2027年6–8月的交付窗口，它与其他北方大单重叠，可能挤压工厂与物流产能。"
+        },
+        {
+          "en": "Use these lot prices as a benchmark when pricing upcoming CGN and other SOE frameworks, separating large-unit and complex-terrain lots.",
+          "zh": "在为中广核及其他央国企后续集采报价时，以本次各标段价格为基准，并区分大机型标段与复杂地形标段。"
+        }
+      ],
+      "source": "新浪财经 / 风芒能源",
+      "url": "https://k.sina.cn/article_5953466437_162dab0450670bj1jf.html",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "House Democrats push for changes as permitting-bill vote nears",
+        "zh": "众议院民主党人在许可改革法案表决前要求修改"
+      },
+      "sentences": [
+        {
+          "en": "The House is expected to take up the Senate-passed Bipartisan American Affordability and Jobs Act, which cleared the Senate 62–33, in the week of 30 November.",
+          "zh": "众议院预计在11月30日这一周审议已在参议院以62比33通过的《两党美国可负担性与就业法案》。"
+        },
+        {
+          "en": "Some House Democrats, led by Jared Huffman, want changes to limits on endangered-species reviews, the 150-day cap on legal challenges and the 'project certainty' protections, and Sean Casten is pressing for an amendment process.",
+          "zh": "以Jared Huffman为首的部分众议院民主党人希望修改濒危物种审查限制、150天诉讼时限及“项目确定性”保护条款，Sean Casten则要求开放修正程序。"
+        },
+        {
+          "en": "Any amendment would send the bill back to the Senate, and Roll Call reports that passage under suspension would need roughly 290 votes, including about 71 Democrats.",
+          "zh": "任何修正都会把法案退回参议院；据Roll Call报道，若按暂停规则程序通过，约需290票，其中约71票须来自民主党。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Permit certainty is the clause that matters most for onshore wind after this year's federal reviews held up projects, so a delay or rewrite would prolong policy risk into 2027.",
+          "zh": "在今年联邦审查拖累项目之后，“许可确定性”条款对陆上风电最为关键，法案若被推迟或改写，政策风险将延续到2027年。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "OEMs with US order books are effectively waiting on this vote: passage could release stalled projects into turbine orders, while failure keeps 2027 US volumes uncertain.",
+          "zh": "对在美国有订单储备的整机商而言，实际上都在等待这次表决：若通过，搁置项目可能转化为风机订单；若失败，2027年美国市场量仍不确定。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the House rule vote and whether any amendment is adopted, since that would restart Senate action.",
+          "zh": "跟踪众议院程序规则表决以及是否通过任何修正案，因为那将使法案重回参议院。"
+        },
+        {
+          "en": "Ask US developer customers which projects they would move to turbine contracts if the bill passes, and keep reservation terms flexible until then.",
+          "zh": "询问美国开发商客户：法案通过后哪些项目会推进到风机合同阶段，在此之前保持预留协议条款的灵活性。"
+        }
+      ],
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/us/2026/11/28/house-democrats-seek-changes-permitting-bill",
+      "published": "2026-11-28"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "EEG 2027 and grid package race the clock before the 18 December Bundesrat session",
+        "zh": "EEG 2027与电网一揽子法案赶在12月18日联邦参议院会议前冲刺"
+      },
+      "sentences": [
+        {
+          "en": "According to Photon, citing Table.Briefings, the coalition aims to pass the EEG reform and the grid connection package in the Bundestag by 11 December at the latest.",
+          "zh": "据Photon援引Table.Briefings报道，执政联盟力争最迟于12月11日在联邦议院通过EEG改革和电网接入一揽子法案。"
+        },
+        {
+          "en": "The Bundesrat's last 2026 session is on 18 December and both laws are meant to take effect on 1 January 2027, when the current state-aid approval for EEG support expires.",
+          "zh": "联邦参议院2026年最后一次会议在12月18日，两部法律计划于2027年1月1日生效，届时现行EEG补贴的国家援助批准到期。"
+        },
+        {
+          "en": "The solar association BSB warned that a possible AfD minister-president in Saxony-Anhalt, with a vote sought for 8 December, could complicate the Bundesrat step.",
+          "zh": "光伏协会BSB警告，萨克森-安哈尔特州可能出现AfD州长（AfD希望在12月8日进行选举），这可能使联邦参议院环节复杂化。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A slip past year-end could leave new onshore projects without a valid support framework, which would hit the 2027 auction calendar and investor planning.",
+          "zh": "若拖过年底，新陆上风电项目可能面临没有有效补贴框架的局面，将冲击2027年招标日程和投资计划。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "OEMs should expect customers to hold firm orders for awarded-but-unordered projects until the final rules, especially on curtailment compensation in grid-constrained areas, are clear.",
+          "zh": "整机商应预期：对于已中标但尚未下单的项目，客户会等到最终规则（尤其是电网受限地区的弃风补偿规则）明确后才下确定订单。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the Bundestag agenda for the week of 7–11 December and the final wording on the redispatch reservation.",
+          "zh": "跟踪联邦议院12月7–11日这一周的议程以及再调度保留条款的最终文本。"
+        },
+        {
+          "en": "Review German contracts signed or under negotiation for change-in-law and subsidy-gap clauses covering a January 2027 delay.",
+          "zh": "审查已签或正在谈判的德国合同中的法律变更和补贴空窗条款，确保覆盖2027年1月延迟的情形。"
+        }
+      ],
+      "source": "Photon",
+      "url": "https://www.photon.info/news/eeg-novelle-bsb-warnt-vor-blockademoeglichkeiten-im-bundesrat-durch-moeglichen-afd-ministerpraesidenten-in-sachsen-anhalt/",
+      "published": "2026-11-26"
+    },
+    {
+      "region": "欧洲",
+      "country": "欧盟 EU",
+      "title": {
+        "en": "WindEurope asks EU to assess impact before CBAM covers complex wind products",
+        "zh": "WindEurope呼吁欧盟在CBAM覆盖复杂风电产品前先做影响评估"
+      },
+      "sentences": [
+        {
+          "en": "WindEurope said on 26 November that complex wind products should not be brought into the Carbon Border Adjustment Mechanism until the impact has been assessed.",
+          "zh": "WindEurope于11月26日表示，在完成影响评估之前，不应将复杂风电产品纳入碳边境调节机制（CBAM）。"
+        },
+        {
+          "en": "CBAM currently covers iron, steel, aluminium, cement, fertilisers and electricity, and EU institutions are negotiating an extension to downstream products.",
+          "zh": "CBAM目前覆盖钢铁、铝、水泥、化肥和电力，欧盟机构正在谈判将其扩展至下游产品。"
+        },
+        {
+          "en": "The association warned that multi-tier turbine supply chains make embedded emissions hard to calculate and that default values could overstate them.",
+          "zh": "该协会警告，风机供应链层级多，隐含排放难以计算，默认值可能高估排放。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "If default values are applied to imported towers, castings or nacelle parts, CBAM could raise turbine costs and add paperwork across Europe's onshore supply chain.",
+          "zh": "若对进口塔筒、铸件或机舱部件采用默认排放值，CBAM可能推高风机成本，并给欧洲陆上风电供应链增加合规负担。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "European OEMs sourcing steel-heavy components from outside the EU would face higher landed costs, which could narrow the price gap to Chinese competitors or widen it, depending on the rules.",
+          "zh": "从欧盟外采购高钢材含量部件的欧洲整机商将面临更高的到岸成本，视规则而定，可能缩小或扩大与中国竞争对手的价差。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Map which purchased components (towers, flanges, castings) would fall under an extended CBAM and request actual emissions data from those suppliers.",
+          "zh": "梳理哪些外购部件（塔筒、法兰、铸件）会落入扩展后的CBAM范围，并向相关供应商索取实际排放数据。"
+        },
+        {
+          "en": "Check that long-term supply contracts state who bears any new CBAM charge.",
+          "zh": "核查长期供货合同是否明确约定新增CBAM费用由谁承担。"
+        }
+      ],
+      "source": "Baltic Wind",
+      "url": "https://balticwind.eu/windeurope-calls-for-impact-assessment-before-cbam-covers-complex-wind-products/",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Alterric enters the balancing-power market with its Kalefeld wind farm",
+        "zh": "Alterric以Kalefeld风电场进入平衡电力（调节能源）市场"
+      },
+      "sentences": [
+        {
+          "en": "Alterric, which operates about 250 wind farms, has prequalified its Kalefeld wind farm in southern Lower Saxony to provide balancing power in the TenneT control area.",
+          "zh": "运营约250座风电场的Alterric已完成其位于下萨克森州南部的Kalefeld风电场的预认证，可在TenneT控制区提供平衡电力。"
+        },
+        {
+          "en": "Market access runs through direct marketer MVV Trading, and Alterric will offer negative balancing power by curtailing output in the daily auctions of the four German TSOs.",
+          "zh": "市场接入通过直销商MVV Trading实现，Alterric将通过降低出力的方式，在德国四家输电运营商的每日拍卖中提供负调节功率。"
+        },
+        {
+          "en": "The company plans to qualify a significant share of its portfolio over time, with further wind farms being prepared with several direct marketers.",
+          "zh": "公司计划逐步让相当比例的资产具备资格，并正与多家直销商准备更多风电场。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Selling system services adds a revenue stream for wind farms at a time when curtailment and negative prices weigh on merchant income.",
+          "zh": "在弃风和负电价压缩市场化收入的背景下，出售系统服务为风电场增加了一条收入来源。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Prequalification depends on turbine control and IT integration, so OEMs that can deliver fast, certified park-control interfaces gain an edge in service and retrofit business.",
+          "zh": "预认证依赖风机控制和IT集成，能够提供快速、经认证的场站控制接口的整机商将在服务和改造业务中占据优势。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask operator customers whether they plan balancing-market participation and offer controller or SCADA upgrades accordingly.",
+          "zh": "询问运营商客户是否计划参与平衡市场，并相应推介控制器或SCADA升级方案。"
+        },
+        {
+          "en": "Check that service contracts and availability guarantees treat curtailment for balancing calls separately from grid-ordered curtailment.",
+          "zh": "核查服务合同和可利用率保证是否将平衡调用导致的限功率与电网指令限电分开处理。"
+        }
+      ],
+      "source": "Windindustrie in Deutschland",
+      "url": "https://www.windindustrie-in-deutschland.de/news/alterric-steigt-in-den-regelenergiemarkt-ein",
+      "published": "2026-11-30"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "China's wind tenders reach about 105.9 GW in Jan–Oct as turbine prices recover",
+        "zh": "1–10月全国风电招标约105.9GW，风机价格回升"
+      },
+      "sentences": [
+        {
+          "en": "Domestic wind tenders totalled about 105.9 GW in January–October, up 55% year on year, with onshore tenders up 62%, according to a Shanghai Securities News report.",
+          "zh": "据《上海证券报》报道，1–10月国内风电招标约105.9GW，同比增长55%，其中陆上招标增长62%。"
+        },
+        {
+          "en": "The report cites estimates that onshore bids now sit at about 1,600–1,700 yuan/kW excluding towers, up from around 1,200 yuan/kW at the 2024 low.",
+          "zh": "报道援引机构估算称，目前陆上风机中标价（不含塔筒）约为1600–1700元/kW，高于2024年低点约1200元/kW。"
+        },
+        {
+          "en": "At these levels, it says, leading OEMs can earn onshore gross margins above 10%.",
+          "zh": "报道称，在此价位下，头部整机商陆上业务毛利率可超过10%。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Strong tender volume points to a busy 2027 delivery year, but the CGN lots at about 1,400 yuan/kW show that price discipline is not yet universal.",
+          "zh": "强劲的招标量预示2027年交付繁忙，但中广核标段约1400元/kW的价格表明价格自律尚未全面形成。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, the swing from volume to margin is the key test: order intake is high, but the benefit depends on keeping bids near the recovered price range.",
+          "zh": "对整机商而言，从“拼量”转向“保利润”是关键考验：订单量很高，但能否受益取决于报价能否守住修复后的价格区间。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Compare your recent bids against the 1,600–1,700 yuan/kW reference and flag lots priced well below it for margin review.",
+          "zh": "将近期报价与1600–1700元/kW参考区间对比，对明显低于该区间的标段进行毛利复核。"
+        },
+        {
+          "en": "Plan 2027 supply chain capacity, especially bearings and blades, against the higher tender volume.",
+          "zh": "按更高的招标量规划2027年供应链产能，尤其是轴承和叶片。"
+        }
+      ],
+      "source": "21财经 / 上海证券报",
+      "url": "https://m.21jingji.com/article/20261125/herald/5f81cade080b16854edc7bee3c072b9e.html",
+      "published": "2026-11-25"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "TÜREB: Türkiye's wind sector could grow from 30,000 to 100,000 jobs",
+        "zh": "TÜREB：土耳其风电行业就业有望从3万人增至10万人"
+      },
+      "sentences": [
+        {
+          "en": "At the Enerjide Türkiye Yüzyılı summit in Istanbul, TÜREB chair İbrahim Erden said installed wind capacity is now about 16 GW, up from about 1.4 GW in 2010, with more than 5,000 turbines.",
+          "zh": "在伊斯坦布尔举行的“能源领域土耳其世纪”峰会上，TÜREB主席İbrahim Erden表示，土耳其风电装机目前约16GW，2010年仅约1.4GW，风机超过5000台。"
+        },
+        {
+          "en": "He said wind and related industry employment could rise from about 30,000 to 100,000 people and that Türkiye wants to export more equipment.",
+          "zh": "他表示，风电及相关产业就业人数可从约3万人增至10万人，土耳其希望扩大设备出口。"
+        },
+        {
+          "en": "Erden also argued that EU carbon rules make clean power more important for Turkish exporters and said offshore wind would bring new manufacturing and logistics demand.",
+          "zh": "Erden还认为，欧盟碳规则使清洁电力对土耳其出口企业更加重要，并称海上风电将带来新的制造与物流需求。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The industry is framing wind as an export and industrial policy, which supports continued local-content rules in future YEKA rounds.",
+          "zh": "行业正将风电定位为出口和产业政策，这支持未来YEKA招标继续保留本地化要求。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "OEMs with Turkish factories can use local output both for domestic YEKA projects and for exports, while importers face growing pressure to localise.",
+          "zh": "在土耳其设厂的整机商可将本地产能同时用于国内YEKA项目和出口，而依赖进口的整机商面临越来越大的本地化压力。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Review how much of your Turkish supply base could serve export orders as well as domestic projects.",
+          "zh": "评估你在土耳其的供应基地有多少可同时服务出口订单与国内项目。"
+        },
+        {
+          "en": "Follow TÜREB and ministry statements on the next YEKA rounds and the first offshore tender for any new local-content thresholds.",
+          "zh": "关注TÜREB和能源部关于下一轮YEKA及首个海上风电招标的表态，留意新的本地化门槛。"
+        }
+      ],
+      "source": "Enerji Bülteni",
+      "url": "https://www.enerjibulteni.com/2026/11/27/turkiyenin-ruzgar-sanayisi-buyuyor/",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "First wind farm in Tibet's Ngari prefecture fully connected at 4,600–4,800 metres",
+        "zh": "西藏阿里地区首个风电项目在海拔4600–4800米全容量并网"
+      },
+      "sentences": [
+        {
+          "en": "CGN's 50 MW wind project in Gerze County, the first in Tibet's Ngari prefecture, reached full-capacity grid connection on 29 November.",
+          "zh": "中广核阿里改则县5万千瓦风电项目于11月29日全容量并网，这是西藏阿里地区首个风电项目。"
+        },
+        {
+          "en": "It uses ten 5 MW turbines with 193-metre rotors at 4,600–4,800 metres altitude, and is expected to generate about 130 million kWh a year.",
+          "zh": "项目采用10台5MW风机，叶轮直径193米，位于海拔4600–4800米，预计年发电量约1.3亿千瓦时。"
+        },
+        {
+          "en": "The project also includes a 10 MW/40 MWh grid-forming storage system; Xinhua did not name the turbine supplier.",
+          "zh": "项目还配套10MW/40MWh构网型储能；新华社报道未披露风机供应商。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Ultra-high-altitude projects are moving from pilots to grid-connected assets, opening a niche market that needs adapted turbines and storage.",
+          "zh": "超高海拔项目正从示范走向并网运行，打开了一个需要定制化风机和储能的细分市场。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "High-altitude derating, cold and low air density favour OEMs with proven plateau variants, and O&M at this altitude is costly, which raises the value of long-term service contracts.",
+          "zh": "高海拔降容、低温和低空气密度有利于拥有成熟高原机型的整机商，且该海拔的运维成本高，提升了长期服务合同的价值。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Find out which OEM supplied the turbines and how they perform over the first winter.",
+          "zh": "了解该项目的风机供应商及首个冬季的运行表现。"
+        },
+        {
+          "en": "Prepare plateau-specific offers, including grid-forming support and remote O&M, for upcoming Tibetan and Qinghai tenders.",
+          "zh": "为西藏和青海后续招标准备高原专用方案，包括构网支持与远程运维。"
+        }
+      ],
+      "source": "新华网",
+      "url": "https://www.news.cn/local/20261129/3c23f0cfa02541388d9d2b6530901c44/c.html",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "欧洲",
+      "country": "英国 UK",
+      "title": {
+        "en": "Highland councillors object to three wind farms, including 33-turbine Skye scheme",
+        "zh": "苏格兰高地议员反对三个风电项目，包括斯凯岛33台风机方案"
+      },
+      "sentences": [
+        {
+          "en": "Highland Council councillors backed objections to three wind farm proposals in a single planning meeting, according to a 26 November Herald report summarised by No2NuclearPower.",
+          "zh": "据No2NuclearPower转述《先驱报》11月26日的报道，苏格兰高地议会议员在一次规划会议上支持对三个风电项目提出反对意见。"
+        },
+        {
+          "en": "One is a 33-turbine wind farm on Skye, a redesign and expansion of an already consented proposal, which drew 270 objections and 3 letters of support on the council portal.",
+          "zh": "其中一个是斯凯岛33台风机项目，系对已获批方案的重新设计和扩建，在议会门户网站上收到270条反对意见、3条支持意见。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Local opposition in the Highlands remains a consent risk for larger Scottish onshore projects, even where an earlier version was approved.",
+          "zh": "即使早期方案已获批准，高地地区的地方反对仍是苏格兰大型陆上风电项目审批的风险。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Redesigns that add turbines or tip height can reopen consent, so turbine selection that stays within consented envelopes helps protect order timing.",
+          "zh": "增加风机数量或叶尖高度的重新设计可能重新触发审批，因此选择在已批参数范围内的机型有助于保障订单时间。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "For Scottish projects in your pipeline, check whether a council objection triggers a public inquiry and how that shifts turbine delivery dates.",
+          "zh": "对你项目储备中的苏格兰项目，核实议会反对是否会触发公开听证，以及这将如何推迟风机交付日期。"
+        },
+        {
+          "en": "Keep reservation agreements for Highland projects flexible on timing and turbine model until consent is final.",
+          "zh": "在审批最终确定前，高地项目的预留协议应在时间和机型上保持灵活。"
+        }
+      ],
+      "source": "No2NuclearPower (citing The Herald)",
+      "url": "https://www.no2nuclearpower.org.uk/news/onshore-wind-27-11-26/",
+      "published": "2026-11-27"
+    }
+  ]
+}
