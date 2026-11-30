@@ -1544,7 +1544,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v22';
+const APP_VERSION = 'v23';
 
 // ================================
 // 启动
