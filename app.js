@@ -138,14 +138,9 @@ function todoRow(t) {
   return row;
 }
 
-// 删除：先删掉，底部弹出「撤销」小条，5 秒内点一下就能恢复到原来的位置
+// 底部弹出「撤销」小条，5 秒内点一下就能恢复（待办、运动记录共用）
 let undoTimer = 0;
-function deleteTodo(t) {
-  const at = todos.findIndex(x => x.id === t.id);
-  if (at < 0) return;
-  todos.splice(at, 1);
-  saveTodos();
-
+function showUndo(text, restore) {
   let bar = $('undo-bar');
   if (!bar) {
     bar = el('div', 'undo-bar');
@@ -153,19 +148,27 @@ function deleteTodo(t) {
     document.body.appendChild(bar);
   }
   bar.innerHTML = '';
-  const msg = el('span', 'undo-msg', '已删除「' + t.text + '」');
+  const msg = el('span', 'undo-msg', text);
   const btn = el('button', 'undo-btn', '撤销');
-  btn.onclick = () => {
-    if (!todos.some(x => x.id === t.id)) {
-      todos.splice(Math.min(at, todos.length), 0, t);
-      saveTodos();
-    }
-    bar.classList.remove('show');
-  };
+  btn.onclick = () => { restore(); bar.classList.remove('show'); };
   bar.append(msg, btn);
   bar.classList.add('show');
   clearTimeout(undoTimer);
   undoTimer = setTimeout(() => bar.classList.remove('show'), 5000);
+}
+
+// 删除待办：先删掉，5 秒内可以撤销，恢复到原来的位置
+function deleteTodo(t) {
+  const at = todos.findIndex(x => x.id === t.id);
+  if (at < 0) return;
+  todos.splice(at, 1);
+  saveTodos();
+  showUndo('已删除「' + t.text + '」', () => {
+    if (!todos.some(x => x.id === t.id)) {
+      todos.splice(Math.min(at, todos.length), 0, t);
+      saveTodos();
+    }
+  });
 }
 
 // 打字的地方：用会自动变高的多行框，长待办能整条看到（回车不换行，而是保存）
@@ -956,7 +959,7 @@ function renderFitness() {
   list.innerHTML = '';
   dayItems.forEach(l => {
     const type = typeOf(l);
-    const item = el('button', 'item');
+    const item = el('div', 'item f-rec');
     const icon = el('div', 'item-emoji', type === 'cardio' ? '🚴‍♀️' : type === 'time' ? '⏱️' : type === 'session' ? '🧘‍♀️' : '🏋️‍♀️');
     icon.style.background = 'var(--peach)';
     item.appendChild(icon);
@@ -982,7 +985,16 @@ function renderFitness() {
       item.appendChild(right);
     }
     item.onclick = () => openLift(l);
-    list.appendChild(item);
+    // 每条记录下面：修改 / 删除
+    const acts = el('div', 'rec-actions');
+    const editB = el('button', 'rec-btn', '✏️ 修改');
+    editB.onclick = e => { e.stopPropagation(); openLift(l); };
+    const delB = el('button', 'rec-btn rec-del', '🗑 删除');
+    delB.onclick = e => { e.stopPropagation(); deleteLift(l); };
+    acts.append(editB, delB);
+    const wrap = el('div', 'rec-wrap');
+    wrap.append(item, acts);
+    list.appendChild(wrap);
   });
   $('f-empty').style.display = dayItems.length ? 'none' : '';
 
@@ -1160,12 +1172,20 @@ $('f-form').addEventListener('submit', e => {
   closeSheet('f-sheet');
 });
 
+// 删除运动记录：先删掉，5 秒内可以撤销
+function deleteLift(l) {
+  if (!lifts.some(x => x.id === l.id)) return;
+  lifts = lifts.filter(x => x.id !== l.id);
+  saveLifts();
+  showUndo('已删除「' + l.name + '」', () => {
+    if (!lifts.some(x => x.id === l.id)) { lifts.push(l); saveLifts(); }
+  });
+}
 $('f-delete').onclick = () => {
   if (!fEditing) return;
-  if (!confirm(`确定删除「${fEditing.name}」这条记录吗？`)) return;
-  lifts = lifts.filter(l => l.id !== fEditing.id);
-  saveLifts();
+  const l = fEditing;
   closeSheet('f-sheet');
+  deleteLift(l);
 };
 
 $('f-prev').onclick = () => { fDay = addDays(fDay, -1); renderFitness(); };

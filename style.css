@@ -574,6 +574,15 @@ main { padding: 10px 16px; }
 }
 .delete-btn.show { display: block; }
 
+/* 运动记录：卡片下面的「修改 / 删除」 */
+.rec-wrap { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
+.rec-wrap .f-rec { box-shadow: none; border-radius: 0; cursor: pointer; }
+.rec-actions { display: flex; border-top: 1px solid var(--line); }
+.rec-btn { flex: 1; padding: 9px 0; font-size: 14px; font-weight: 600; color: var(--text-light); }
+.rec-btn + .rec-btn { border-left: 1px solid var(--line); }
+.rec-del { color: var(--danger); }
+.rec-btn:active { background: rgba(0,0,0,.04); }
+
 /* ---------- 动作库：部位标签 / 记录方式 ---------- */
 .part-tabs {
   display: flex;
