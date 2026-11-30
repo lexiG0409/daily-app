@@ -1,0 +1,607 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:20:00+01:00",
+  "units_note": "所有价格换算为 €/MWh 存储；1 €/MWh = 0.1 ct/kWh。",
+  "fx": {
+    "date": "2026-11-17",
+    "USD": 1.0989,
+    "CNY": 7.3254,
+    "TRY": 55.3987,
+    "PLN": 4.4038,
+    "source": "ECB euro reference rates (via Banca d'Italia)",
+    "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261117"
+  },
+  "countries": [
+    {
+      "code": "DE",
+      "flag": "🇩🇪",
+      "zh": "德国",
+      "en": "Germany"
+    },
+    {
+      "code": "TR",
+      "flag": "🇹🇷",
+      "zh": "土耳其",
+      "en": "Türkiye"
+    },
+    {
+      "code": "FR",
+      "flag": "🇫🇷",
+      "zh": "法国",
+      "en": "France"
+    },
+    {
+      "code": "ES",
+      "flag": "🇪🇸",
+      "zh": "西班牙",
+      "en": "Spain"
+    },
+    {
+      "code": "PL",
+      "flag": "🇵🇱",
+      "zh": "波兰",
+      "en": "Poland"
+    },
+    {
+      "code": "SE",
+      "flag": "🇸🇪",
+      "zh": "瑞典",
+      "en": "Sweden"
+    },
+    {
+      "code": "US",
+      "flag": "🇺🇸",
+      "zh": "美国",
+      "en": "United States"
+    },
+    {
+      "code": "CN",
+      "flag": "🇨🇳",
+      "zh": "中国",
+      "en": "China"
+    }
+  ],
+  "series": {
+    "wholesale": {
+      "zh": "批发电价",
+      "en": "Wholesale (day-ahead)",
+      "what": "电力交易所「日前市场」的平均成交价，好比菜市场的进货价，每天都在变。",
+      "items": [
+        {
+          "code": "DE",
+          "value": 169.5,
+          "period": "2026年10月均价",
+          "source": "Ember via GMK Center",
+          "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
+          "orig": "169.5 €/MWh"
+        },
+        {
+          "code": "FR",
+          "value": 165.9,
+          "period": "2026年10月均价",
+          "source": "Ember via GMK Center",
+          "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
+          "orig": "165.9 €/MWh"
+        },
+        {
+          "code": "ES",
+          "value": 166.6,
+          "period": "2026年10月均价",
+          "source": "Ember via GMK Center",
+          "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
+          "orig": "166.6 €/MWh"
+        },
+        {
+          "code": "PL",
+          "value": 169.3,
+          "period": "2026年10月均价",
+          "source": "Ember via GMK Center",
+          "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
+          "orig": "169.3 €/MWh"
+        },
+        {
+          "code": "SE",
+          "value": 75.7,
+          "period": "2026年10月均价",
+          "source": "Ember via GMK Center",
+          "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
+          "orig": "75.7 €/MWh",
+          "note": "瑞典分 4 个价区，这里是全国口径；北部水电多，价格更低。"
+        },
+        {
+          "code": "TR",
+          "value": 55.7,
+          "period": "2026年10月 PTF 加权均价",
+          "source": "Türkinform",
+          "url": "https://turkinform.com.tr/elektrige-zam-gelecek-mi-fitchin-2027-beklentisi-aciklandi",
+          "orig": "61.24 $/MWh",
+          "note": "土耳其日前市场价格（PTF），原文以美元计。"
+        },
+        {
+          "code": "US",
+          "value": 47.3,
+          "period": "2026 全年（EIA 预测）",
+          "source": "Energy Central（引 EIA）",
+          "url": "https://www.energycentral.com/energy-biz/post/october-2026-power-market-check-demand-is-rising-but-the-signals-are-xhp9qyR20iPUIwh",
+          "orig": "约 52 $/MWh",
+          "note": "EIA 跟踪的 11 个交易中心平均，是预测值；各地差很多，例如 PJM 2026 年负荷加权均价 75.03 $/MWh。"
+        },
+        {
+          "code": "CN",
+          "value": 50.5,
+          "period": "广东 2026年4月 月度合约均价",
+          "source": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-04-23/analysis-chinas-power-reform-exposes-businesses-to-wilder-price-swings-102437062.html",
+          "orig": "0.37 元/kWh",
+          "note": "中国没有全国统一批发价，这里用广东作参考；各省差别大。"
+        }
+      ]
+    },
+    "household": {
+      "zh": "居民电价",
+      "en": "Household (incl. taxes)",
+      "what": "家里电费单上一度电的价格，含电网费和税，好比超市零售价。",
+      "items": [
+        {
+          "code": "DE",
+          "value": 362,
+          "period": "2026年上半年",
+          "source": "Eurostat（经 Euronews）",
+          "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+          "orig": "36.2 ct/kWh"
+        },
+        {
+          "code": "FR",
+          "value": 249,
+          "period": "2026年上半年",
+          "source": "Eurostat（经 Euronews）",
+          "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+          "orig": "24.9 ct/kWh"
+        },
+        {
+          "code": "ES",
+          "value": 251,
+          "period": "2026年上半年",
+          "source": "Eurostat（经 Euronews）",
+          "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+          "orig": "25.1 ct/kWh"
+        },
+        {
+          "code": "PL",
+          "value": 300,
+          "period": "2026年上半年",
+          "source": "Eurostat（经 euenergyprices.eu）",
+          "url": "https://euenergyprices.eu/en/electricity",
+          "orig": "30.0 ct/kWh"
+        },
+        {
+          "code": "SE",
+          "value": 306,
+          "period": "2026年上半年",
+          "source": "Eurostat（经 Euronews）",
+          "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+          "orig": "30.6 ct/kWh"
+        },
+        {
+          "code": "TR",
+          "value": 66,
+          "period": "2026年上半年",
+          "source": "Eurostat（经 Euronews）",
+          "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+          "orig": "6.6 ct/kWh",
+          "note": "欧洲 38 国里最便宜；政府对用电量较低的家庭有补贴。"
+        },
+        {
+          "code": "US",
+          "value": 157.4,
+          "period": "2025 全年平均",
+          "source": "EIA",
+          "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
+          "orig": "17.30 美分/kWh"
+        },
+        {
+          "code": "CN",
+          "value": 72.6,
+          "period": "2026年3月",
+          "source": "GlobalPetrolPrices",
+          "url": "https://www.globalpetrolprices.com/China/",
+          "orig": "0.532 元/kWh",
+          "note": "居民电价由政府定价，不跟随现货价格波动。"
+        }
+      ]
+    },
+    "industrial": {
+      "zh": "工业电价",
+      "en": "Industrial / business",
+      "what": "工厂和企业用电的价格，影响制造业成本。不同来源口径不同（有的含税、有的不含），看大小关系即可。",
+      "items": [
+        {
+          "code": "DE",
+          "value": 248,
+          "period": "2025年6月",
+          "source": "GlobalPetrolPrices",
+          "url": "https://www.globalpetrolprices.com/Germany/electricity_prices/",
+          "orig": "0.248 €/kWh",
+          "note": "含全部税费，按年用电 100 万度的企业计算。"
+        },
+        {
+          "code": "FR",
+          "value": 149,
+          "period": "最新一期",
+          "source": "GlobalPetrolPrices",
+          "url": "https://www.globalpetrolprices.com/France/electricity_prices/",
+          "orig": "0.149 €/kWh",
+          "note": "含税，按年用电 100 万度的企业计算。"
+        },
+        {
+          "code": "ES",
+          "value": 130,
+          "period": "2026年上半年",
+          "source": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261104-1",
+          "orig": "约 0.13 €/kWh",
+          "note": "年用电 500–2000 MWh 的企业，不含增值税；Eurostat 只给到两位小数。"
+        },
+        {
+          "code": "PL",
+          "value": 159.9,
+          "period": "2025年9月",
+          "source": "GlobalPetrolPrices",
+          "url": "https://www.globalpetrolprices.com/Poland/",
+          "orig": "0.704 PLN/kWh",
+          "note": "含税，按年用电 100 万度的企业计算。"
+        },
+        {
+          "code": "SE",
+          "value": 117.7,
+          "period": "2026年上半年",
+          "source": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics",
+          "orig": "0.1177 €/kWh",
+          "note": "年用电 500–2000 MWh 的企业，不含增值税。"
+        },
+        {
+          "code": "TR",
+          "value": 86.1,
+          "period": "2026年3月",
+          "source": "GlobalPetrolPrices",
+          "url": "https://www.globalpetrolprices.com/Turkey/electricity_prices/",
+          "orig": "4.770 TRY/kWh",
+          "note": "按今天汇率换算；里拉贬值时，欧元价格会显得更低。"
+        },
+        {
+          "code": "US",
+          "value": 78.4,
+          "period": "2025 全年平均",
+          "source": "EIA",
+          "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
+          "orig": "8.62 美分/kWh"
+        },
+        {
+          "code": "CN",
+          "value": 108.0,
+          "period": "2026年3月",
+          "source": "GlobalPetrolPrices",
+          "url": "https://www.globalpetrolprices.com/China/",
+          "orig": "0.791 元/kWh",
+          "note": "企业电价；各省、各电压等级差别很大。"
+        }
+      ]
+    },
+    "auction": {
+      "zh": "风电中标/合同价",
+      "en": "Wind auction & PPA",
+      "what": "陆上风电场能卖电的“保障价”：政府招标中标价，或与企业签的长期购电合同（PPA）价。",
+      "items": [
+        {
+          "code": "DE",
+          "value": 47.9,
+          "period": "2026年8月轮 加权平均",
+          "source": "Bundesnetzagentur",
+          "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260917_Wind.html",
+          "orig": "4.79 ct/kWh",
+          "note": "EEG 陆上风电招标，比上一轮 5.06 ct 又降了。"
+        },
+        {
+          "code": "FR",
+          "value": 77.28,
+          "period": "2026年 PPE2 第11期",
+          "source": "法国生态转型部",
+          "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Synthe%CC%80se%20PPE2%20-%20Eolien%20P11-apr%C3%A8s%20recours.pdf",
+          "orig": "77.28 €/MWh",
+          "note": "此前几期约 86–87 €/MWh，这一期因竞争和改造（repowering）项目多而明显下降。"
+        },
+        {
+          "code": "ES",
+          "value": null,
+          "period": "—",
+          "source": "",
+          "url": "",
+          "note": "近期没有找到可比的陆上风电招标结果；西班牙项目主要靠企业购电合同（PPA）。"
+        },
+        {
+          "code": "PL",
+          "value": null,
+          "period": "—",
+          "source": "",
+          "url": "",
+          "note": "近几轮陆上风电拍卖中标项目很少，价格不具代表性。"
+        },
+        {
+          "code": "SE",
+          "value": null,
+          "period": "—",
+          "source": "",
+          "url": "",
+          "note": "瑞典没有政府风电招标，项目靠市场电价和企业购电合同（PPA）。"
+        },
+        {
+          "code": "TR",
+          "value": 35.0,
+          "period": "YEKA RES-2026",
+          "source": "Enerdata",
+          "url": "https://www.enerdata.net/publications/daily-energy-news/turkiye-allocates-15-gw-wind-capacity-yeka-res-2026-auction.html",
+          "orig": "3.50 欧分/kWh",
+          "note": "报价都在底价，竞争转向额外缴纳的贡献费。"
+        },
+        {
+          "code": "US",
+          "value": 62.1,
+          "period": "2026年三季度 LevelTen P25",
+          "source": "Mercom（引 LevelTen）",
+          "url": "https://mercomindia.com/solar-ppa-prices-rise-6-yoy-in-north-america-fall-4-in-europe",
+          "orig": "68.27 $/MWh",
+          "note": "北美风电 PPA 报价的低位（第 25 百分位）。"
+        },
+        {
+          "code": "CN",
+          "value": null,
+          "period": "2027 批次 机制电价",
+          "source": "北极星（经虎嗅）",
+          "url": "https://m.huxiu.com/article/4905816.html",
+          "orig": "0.230–0.377 元/kWh",
+          "note": "各省差别大：新疆 0.230、甘肃 0.244、黑龙江 0.2845、广西 0.359、江西 0.377 元/kWh。",
+          "low": 31.4,
+          "high": 51.5
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "region": "欧洲",
+      "country": "东南欧 Southeast Europe",
+      "title": {
+        "en": "Southeast European and German day-ahead power tops €300/MWh as wind drops",
+        "zh": "东南欧和德国日前电价因风电骤降突破300欧元/兆瓦时"
+      },
+      "sentences": [
+        {
+          "en": "Day-ahead baseload prices for 27 November cleared above €300/MWh in Romania (€307.78), Hungary (€307.68), Croatia, Slovenia and Bulgaria.",
+          "zh": "11月27日交割的日前基荷电价在罗马尼亚（307.78欧元）、匈牙利（307.68欧元）、克罗地亚、斯洛文尼亚和保加利亚均超过300欧元/兆瓦时。"
+        },
+        {
+          "en": "Germany's day-ahead price also rose, to €301.82/MWh.",
+          "zh": "德国日前电价也升至301.82欧元/兆瓦时。"
+        },
+        {
+          "en": "Forecast regional wind output fell by 1,772 MW to 2,136 MW, and hourly prices in Hungary and Romania reached €419.2/MWh in the 9th trading hour.",
+          "zh": "区域风电出力预测下降1772兆瓦至2136兆瓦，匈牙利和罗马尼亚第9个交易时段的小时电价达到419.2欧元/兆瓦时。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "With demand slightly lower, the jump came mainly from missing wind, showing how much regional prices now depend on wind output in winter.",
+          "zh": "在需求略降的情况下，电价跳涨主要源于风电缺位，说明冬季区域电价已高度依赖风电出力。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Price spikes in low-wind hours strengthen the case for more wind capacity and hybrid wind-storage plants in Southeast Europe, a region where many grids are still building out wind.",
+          "zh": "低风时段的价格飙升，强化了东南欧增加风电装机和建设风储混合电站的理由，该地区许多电网仍在扩大风电规模。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track Romanian and Hungarian onshore wind tenders and CfD schemes, where high spot prices may raise developer interest.",
+          "zh": "跟踪罗马尼亚和匈牙利的陆上风电招标和差价合约（CfD）机制，高现货价可能提升开发商兴趣。"
+        },
+        {
+          "en": "When customers discuss revenue models, show how output in cold, low-wind periods affects capture prices.",
+          "zh": "与客户讨论收益模型时，说明寒冷少风时段的发电表现如何影响捕获电价。"
+        }
+      ],
+      "source": "Electricity Trading News",
+      "url": "https://electricity.trade/southeast-europe-day-ahead-power-clears-e300-mwh-in-five-markets/",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "欧洲",
+      "country": "德国/法国 Germany/France",
+      "title": {
+        "en": "Gulf attacks and tight gas lift European power forwards",
+        "zh": "海湾袭击和天然气偏紧推高欧洲电力远期价格"
+      },
+      "sentences": [
+        {
+          "en": "On 27 November, German December baseload power stood at €227.15/MWh and French December baseload at €218.00/MWh, according to a broker market report.",
+          "zh": "据一份经纪商市场报告，11月27日德国12月基荷电价为227.15欧元/兆瓦时，法国12月基荷为218.00欧元/兆瓦时。"
+        },
+        {
+          "en": "The TTF gas front month settled near €87.83/MWh, while EU gas storage was about 67% full, roughly 18 points below the five-year average.",
+          "zh": "TTF天然气近月合约结算价约87.83欧元/兆瓦时，欧盟储气率约67%，比五年均值低约18个百分点。"
+        },
+        {
+          "en": "The report links the rise to attacks on Gulf energy infrastructure and a tight physical gas system; in the UK, NESO issued a margin notice for a 2,790 MW shortfall.",
+          "zh": "报告认为上涨与海湾能源设施遇袭及天然气实物供应偏紧有关；英国电网运营商NESO发布了2790兆瓦缺口的容量裕度预警。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Low gas storage going into winter keeps gas plants setting high prices, so forward power prices stay well above levels seen in calmer years.",
+          "zh": "入冬时储气偏低，燃气电厂持续以高价定价，使电力远期价格明显高于平稳年份。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "High and volatile forward prices make long-term fixed-price wind PPAs more attractive to industrial buyers seeking cost certainty.",
+          "zh": "远期电价高且波动大，使寻求成本确定性的工业买家更青睐长期固定价格的风电PPA。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Watch whether German and French corporate PPA prices move up with forwards, as this affects developer margins and turbine budgets.",
+          "zh": "关注德法企业PPA价格是否随远期价格上行，这会影响开发商利润空间和风机预算。"
+        },
+        {
+          "en": "Monitor EU gas storage levels through winter as a lead indicator for power price risk.",
+          "zh": "整个冬季跟踪欧盟储气水平，作为电价风险的先行指标。"
+        }
+      ],
+      "source": "Prestige Business Solutions",
+      "url": "https://www.prestigebusiness.energy/marketreports/energy-market-update27-nov2026",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "欧洲",
+      "country": "西班牙 Spain",
+      "title": {
+        "en": "Spanish wholesale power above €210/MWh at end of November",
+        "zh": "西班牙月末批发电价超过210欧元/兆瓦时"
+      },
+      "sentences": [
+        {
+          "en": "Spain's OMIE wholesale price for Saturday 28 November was €211.39/MWh, 4.74% below Friday's €221.92/MWh.",
+          "zh": "西班牙OMIE批发电价11月28日（周六）为211.39欧元/兆瓦时，比周五的221.92欧元/兆瓦时低4.74%。"
+        },
+        {
+          "en": "The average wholesale price for 1–28 November was €164.49/MWh.",
+          "zh": "11月1日至28日的批发电价均值为164.49欧元/兆瓦时。"
+        },
+        {
+          "en": "The regulated household PVPC tariff averaged €213.79/MWh that day before taxes, with the evening peak at €287.10/MWh.",
+          "zh": "当天受监管的居民PVPC电价税前均值为213.79欧元/兆瓦时，晚高峰达到287.10欧元/兆瓦时。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The hourly profile, cheapest around midday and most expensive in the evening, shows a large value gap between solar-rich hours and evening hours even in a market with large wind and solar fleets.",
+          "zh": "小时电价曲线午间最低、晚间最高，说明即使在风光装机规模大的市场，光伏充足时段与晚间时段之间的电价差也很大。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Because wind can also generate in the evening and at night, this price shape can make wind PPAs more valuable to buyers than solar-only contracts.",
+          "zh": "由于风电在傍晚和夜间也能发电，这种价格曲线可能让风电PPA对买家比纯光伏合同更有价值。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Compare the full November OMIE average with October (€166.6/MWh) when it is published.",
+          "zh": "11月OMIE全月均价公布后，与10月（166.6欧元/兆瓦时）对比。"
+        },
+        {
+          "en": "Use evening price premiums when presenting wind versus solar value to Spanish PPA buyers.",
+          "zh": "向西班牙PPA买家对比风电与光伏价值时，可引用晚间电价溢价。"
+        }
+      ],
+      "source": "NoticiasTrabajo",
+      "url": "https://noticiastrabajo.es/economia/consumo/precio-luz-por-horas-28-noviembre-2026",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Turkish spot power prices and trading volume rise",
+        "zh": "土耳其现货电价和交易量上升"
+      },
+      "sentences": [
+        {
+          "en": "EPİAŞ data show the day-ahead (PTF) weighted average for 30 November at 2,900.21 TL/MWh, with an hourly peak of 4,177.01 TL/MWh at 17:00.",
+          "zh": "EPİAŞ数据显示，11月30日日前电价（PTF）加权均价为2900.21里拉/兆瓦时，17:00小时最高价为4177.01里拉/兆瓦时。"
+        },
+        {
+          "en": "The lowest hourly price was 599.46 TL/MWh at 04:00, giving a spread of 3,577.55 TL within the day.",
+          "zh": "最低小时价格为凌晨4点的599.46里拉/兆瓦时，日内价差达3577.55里拉。"
+        },
+        {
+          "en": "Spot trading volume rose 79.6% on the previous day to about 1.70 billion TL.",
+          "zh": "现货交易额较前一日增长79.6%，至约17.0亿里拉。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "At the ECB rate of 17 November the weighted average equals about €52/MWh, slightly below the October average, while the wide intraday spread shows strong price volatility.",
+          "zh": "按ECB 11月17日汇率，该加权均价约合52欧元/兆瓦时，略低于10月均价；但日内价差很大，显示价格波动明显。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Rising intraday spreads reward plants that can shift output, which may push Turkish developers to add storage to new YEKA wind projects.",
+          "zh": "日内价差扩大有利于能调节出力的电站，可能促使土耳其开发商在新的YEKA风电项目中配置储能。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the November monthly PTF average in USD to update merchant revenue assumptions for Turkish projects.",
+          "zh": "跟踪11月以美元计的PTF月均价，更新土耳其项目市场化售电收益假设。"
+        },
+        {
+          "en": "Check whether customers ask for turbine controls or storage integration to capture evening peaks.",
+          "zh": "留意客户是否要求风机控制功能或储能集成，以捕获晚高峰电价。"
+        }
+      ],
+      "source": "Manşet Haber（引 EPİAŞ）",
+      "url": "https://mansethaber.com/enerji/epias-acikladi-spot-elektrikte-fiyatlar-ve-islem-hacmi-yukseldi",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "LS Power completes $5bn purchase of 4.4 GW of PJM gas plants",
+        "zh": "LS Power完成50亿美元收购PJM区域4.4吉瓦燃气电厂"
+      },
+      "sentences": [
+        {
+          "en": "LS Power has completed its purchase of about 4.4 GW of mostly gas-fired capacity in PJM from Constellation for $5 billion before adjustments.",
+          "zh": "LS Power已完成以50亿美元（调整前）从Constellation收购PJM区域约4.4吉瓦、以燃气为主的发电资产。"
+        },
+        {
+          "en": "The sale fulfils a divestiture commitment tied to Constellation’s acquisition of Calpine, which closed in January 2026.",
+          "zh": "此次出售是为履行Constellation收购Calpine（2026年1月完成）时作出的资产剥离承诺。"
+        },
+        {
+          "en": "LS Power's gas fleet will reach about 11.5 GW, and it has also agreed to buy six gas plants totalling 4.9 GW from NRG.",
+          "zh": "LS Power的燃气机组规模将达到约11.5吉瓦，并已同意从NRG收购总计4.9吉瓦的六座燃气电厂。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Large deals for existing gas plants show investors placing high value on dispatchable capacity in PJM, where power demand and capacity prices are rising.",
+          "zh": "对存量燃气电厂的大额收购，表明投资者高度看重PJM区域的可调度容量，那里用电需求和容量价格都在上升。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Capital flowing into gas rather than new wind signals tougher competition for wind projects in PJM, where buyers prize firm capacity.",
+          "zh": "资金流向燃气而非新建风电，意味着风电在PJM面临更激烈的竞争，因为买家更看重稳定容量。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track PJM capacity auction rules and how much capacity credit wind receives, as this shapes project economics.",
+          "zh": "跟踪PJM容量拍卖规则以及风电可获得的容量认定，这直接影响项目经济性。"
+        },
+        {
+          "en": "Watch whether large independent power producers also announce wind or hybrid purchases, as potential turbine customers.",
+          "zh": "关注大型独立发电商是否也宣布收购风电或混合项目，它们是潜在的风机客户。"
+        }
+      ],
+      "source": "Rigzone",
+      "url": "https://rigzone.com/news/constellation_completes_5b_sale_of_44gw_pjm_assets_to_ls_power-26-nov-2026-185175-article",
+      "published": "2026-11-26"
+    }
+  ]
+}
