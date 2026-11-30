@@ -108,22 +108,18 @@
 
     <!-- ================= 运动 ================= -->
     <section id="page-fitness" class="page" data-title="运动" data-mascot="img/shiba.svg">
-      <div class="card summary peach">
-        <div class="month-switch">
-          <button class="icon-btn" id="f-prev" aria-label="前一天">‹</button>
-          <span id="f-day"></span>
-          <button class="icon-btn" id="f-next" aria-label="后一天">›</button>
-        </div>
-        <div class="stat-row">
-          <div><div class="stat-num" id="f-week">0</div><div class="stat-label">本周训练天数</div></div>
-          <div><div class="stat-num" id="f-count">0</div><div class="stat-label">当天动作数</div></div>
-          <div><div class="stat-num" id="f-volume">0</div><div class="stat-label">当天总量 kg</div></div>
-        </div>
-        <div class="parts-today" id="f-parts-today"></div>
-      </div>
+      <!-- 打卡日历：平时只显示一周，点「展开」看整月 + 本月概览 -->
+      <div class="card cal-card" id="f-cal"></div>
 
       <!-- 本周计划：有氧 / 力量各几次，打卡自动算进去 -->
       <div class="card plan-card" id="f-plan"></div>
+
+      <!-- 选中那一天的小结 -->
+      <div class="day-head">
+        <div class="day-title" id="f-day"></div>
+        <div class="day-stats"><span id="f-count">0</span> 个动作 · 总量 <span id="f-volume">0</span> kg</div>
+        <div class="parts-today" id="f-parts-today"></div>
+      </div>
 
       <div id="f-list" class="list"></div>
       <div id="f-empty" class="empty">
@@ -131,8 +127,6 @@
         <p>这一天还没有训练记录<br>点右下角 ＋ 加一个动作</p>
       </div>
 
-      <h3 class="section-title" id="f-history-title">最近训练</h3>
-      <div id="f-history" class="list"></div>
 
       <button class="fab peach-btn" id="f-add" aria-label="加动作">＋</button>
     </section>
