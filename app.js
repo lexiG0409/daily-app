@@ -193,7 +193,7 @@ function renderTodos() {
   // 没做完的
   const items = el('div', 't-items');
   items.dataset.kind = 'undone';
-  items.appendChild(el('div', 't-empty-hint', '没有待办 🎉 点下面的「新待办」'));
+  items.appendChild(el('div', 't-empty-hint', '没有待办 🎉 点右上角 ＋ 添加'));
   undone.forEach(t => items.appendChild(todoRow(t)));
   list.appendChild(items);
 
@@ -1622,7 +1622,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v27';
+const APP_VERSION = 'v28';
 
 // ================================
 // 启动

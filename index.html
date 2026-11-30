@@ -142,11 +142,13 @@
       <!-- 和提醒事项一样：「N 项已完成 · 清除」……右边「显示 / 隐藏」 -->
       <div class="todo-meta">
         <span class="t-meta-left"><span id="t-left"></span><button id="t-clear" class="link-btn">清除</button></span>
-        <button id="t-show" class="link-btn">显示</button>
+        <span class="t-meta-right">
+          <button id="t-show" class="link-btn">显示</button>
+          <button id="t-new" class="t-new-btn" aria-label="新待办">＋</button>
+        </span>
       </div>
 
       <div id="t-list" class="t-list"></div>
-      <button id="t-new" class="t-new-btn"><span class="t-new-plus">＋</span>新待办</button>
     </section>
     <p class="app-version" id="app-version"></p>
   </main>

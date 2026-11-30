@@ -361,7 +361,7 @@ main { padding: 10px 16px; }
 /* 待办：一整个列表，排版参考 iPhone「提醒事项」
    没有卡片、没有分区；每条之间一条细线（从文字开始，不穿过圆圈） */
 .todo-meta {
-  margin: 2px 6px 6px; padding-bottom: 8px;
+  margin: 2px 6px 6px; padding: 6px 0 12px;
   font-size: 14px; color: var(--text-light);
   border-bottom: 1.5px solid #DFDEE4;
 }
@@ -396,29 +396,18 @@ main { padding: 10px 16px; }
 .t-items:not([data-kind="undone"]) .t-empty-hint { display: none; }
 /* 列表下面的空白：点一下就新加一条 */
 .t-tail { display: block; width: 100%; min-height: 140px; }
-/* 左下角「＋ 新待办」（提醒事项的「新提醒事项」） */
+/* 右上角「＋」：只有绿色的加号，四周留白 */
+.todo-meta { display: flex; align-items: center; justify-content: space-between; }
+.t-meta-right { display: flex; align-items: center; gap: 14px; }
 .t-new-btn {
-  position: fixed;
-  left: 20px;
-  bottom: calc(92px + env(safe-area-inset-bottom));
-  display: flex; align-items: center; gap: 8px;
-  padding: 8px 14px 8px 8px;
-  border-radius: 999px;
-  background: rgba(247, 247, 243, .92);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  color: var(--lavender-text);
-  font-size: 17px; font-weight: 700;
-  touch-action: manipulation;
-  z-index: 20;
-}
-.t-new-plus {
-  width: 24px; height: 24px; border-radius: 50%;
-  background: var(--lavender-dark); color: #fff;
+  width: 40px; height: 40px; margin: -8px -8px -8px 0;
   display: grid; place-items: center;
-  font-size: 16px; font-weight: 800; line-height: 1;
+  color: var(--lavender-text);
+  font-size: 28px; font-weight: 400; line-height: 1;
+  touch-action: manipulation;
 }
-.t-new-btn:active { opacity: .6; }
-.page:not(.active) .t-new-btn { display: none; }
+.t-new-btn:active { opacity: .5; }
+
 
 /* ---------- 运动：本周计划 ---------- */
 .plan-card { background: var(--card); margin-bottom: 16px; padding: 16px 18px; }
