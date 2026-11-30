@@ -358,16 +358,39 @@ main { padding: 10px 16px; }
 }
 .todo .todo-new-input::placeholder { color: var(--text-light); font-weight: 400; }
 
-/* 待办字体更小、更细，像 iPhone「提醒事项」 */
-.t-items { gap: 6px; }
-.todo { padding: 9px 12px; gap: 10px; border-radius: 14px; }
+/* 待办：像 iPhone「提醒事项」——每个分区里的待办连成一整块，中间细线分隔 */
+.t-items {
+  gap: 0;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(120, 118, 140, .08);
+  overflow: visible;
+}
+.t-items:has(> .t-empty-hint:only-child) { background: transparent; box-shadow: none; }
+.todo {
+  padding: 10px 12px; gap: 10px;
+  background: transparent; box-shadow: none; border-radius: 0;
+}
+.todo:first-child { border-top-left-radius: 14px; border-top-right-radius: 14px; }
+.todo:last-child  { border-bottom-left-radius: 14px; border-bottom-right-radius: 14px; }
+/* 分隔细线：从文字开始，不穿过圆圈（和 Reminders 一样） */
+.todo::after {
+  content: ""; position: absolute;
+  left: 44px; right: 0; bottom: 0;
+  height: 1px; transform: scaleY(.5); transform-origin: bottom;
+  background: #DCDAE2;
+  pointer-events: none;
+}
+.todo:last-child::after, .todo.dragging::after { display: none; }
+.todo.pressing { transform: none; background: #F2F1F5; }
+.todo.dragging { background: var(--card); border-radius: 12px; }
 .todo .item-title { font-size: 15px; font-weight: 400; line-height: 1.4; }
 .todo .todo-new-input { font-size: 15px; font-weight: 400; line-height: 1.4; padding: 2px 0; }
 .todo-text { padding: 2px 0; }
 .todo .check { width: 22px; height: 22px; border-width: 1.5px; font-size: 12px; margin-top: 1px; }
-.todo .del-x { font-size: 13px; padding: 2px 2px 2px 10px; }
+.todo .del-x { font-size: 13px; padding: 2px 2px 2px 10px; border-left: none; opacity: .45; }
 .t-sec-name { font-size: 15px; }
-.todo-placeholder { border-radius: 14px; }
+.todo-placeholder { border-radius: 0; border: none; background: rgba(141, 191, 180, .18); }
 
 /* ---------- 右下角 ＋ 按钮 ---------- */
 .fab {
