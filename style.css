@@ -678,21 +678,21 @@ main { padding: 10px 16px; }
   box-shadow: var(--shadow);
 }
 .news-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
-.region-tag { font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 999px; }
+.region-tag { font-size: 13px; font-weight: 800; padding: 3px 10px; border-radius: 999px; }
 .region-eu { background: var(--blue); color: var(--blue-text); }
 .region-us { background: var(--peach); color: var(--peach-text); }
 .region-cn { background: var(--lavender); color: var(--lavender-text); }
 .region-de { background: #F1E6C8; color: #A3802F; }
 .region-tr { background: #F3DCD3; color: #B0644A; }
 .region-x  { background: var(--line); }
-.news-country { font-size: 12px; color: var(--text-light); }
-.news-title-en { font-size: 16px; line-height: 1.35; }
-.news-title-zh { font-size: 15px; font-weight: 700; color: var(--blue-text); margin-top: 3px; line-height: 1.4; }
+.news-country { font-size: 13px; color: var(--text-light); }
+.news-title-en { font-size: 18px; line-height: 1.35; }
+.news-title-zh { font-size: 17px; font-weight: 700; color: var(--blue-text); margin-top: 3px; line-height: 1.4; }
 .news-body { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
-.pair .en { font-size: 14px; line-height: 1.5; }
-.pair .zh { font-size: 14px; line-height: 1.55; color: #7A7684; margin-top: 1px; }
+.pair .en { font-size: 16px; line-height: 1.5; }
+.pair .zh { font-size: 16px; line-height: 1.55; color: #7A7684; margin-top: 1px; }
 .insight { margin-top: 12px; background: #EEF3FA; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
-.insight-label { font-size: 12px; font-weight: 800; color: var(--blue-text); }
+.insight-label { font-size: 14px; font-weight: 800; color: var(--blue-text); }
 .insight + .insight { margin-top: 8px; }
 .take-oem { background: #FCEEE3; }
 .take-oem .insight-label { color: #C07A45; }
@@ -700,7 +700,7 @@ main { padding: 10px 16px; }
 .take-watch .insight-label { color: #A3802F; }
 .pair.bullet { position: relative; padding-left: 14px; }
 .pair.bullet::before { content: '•'; position: absolute; left: 2px; top: 0; font-weight: 800; color: #A3802F; }
-.news-src { display: inline-block; margin-top: 10px; font-size: 12px; color: var(--blue-text); text-decoration: none; font-weight: 600; }
+.news-src { display: inline-block; margin-top: 10px; font-size: 14px; color: var(--blue-text); text-decoration: none; font-weight: 600; }
 
 /* 问 Claude 小聊天框 */
 .ask-claude { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--blue); }
@@ -716,7 +716,7 @@ main { padding: 10px 16px; }
   background: #D97757; color: #fff; font: inherit; font-size: 14px; font-weight: 800;
 }
 .ask-btn:active { transform: scale(.96); }
-.ask-tip { font-size: 12px; color: var(--text-light); margin-top: 6px; }
+.ask-tip { font-size: 13px; color: var(--text-light); margin-top: 6px; }
 .ask-tip:empty { display: none; }
 
 /* ---------- 早报：风电 / 电价 切换 ---------- */
