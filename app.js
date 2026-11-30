@@ -813,6 +813,7 @@ function saveLifts() {
   lifts.sort((a, b) => order(a).localeCompare(order(b)));
   store.set('lifts', lifts);
   renderFitness();
+  if ($('f-all-sheet').classList.contains('open')) renderAllLifts();
 }
 function saveExercises() { store.set('exercises', exercises); }
 
@@ -936,8 +937,6 @@ function renderPlan() {
 
 function renderFitness() {
   if (mondayOf(fDay) !== (renderFitness.week || '')) { planEditing = false; renderFitness.week = mondayOf(fDay); }
-  if (fDay.slice(0, 7) !== calMonth && !renderFitness.keepMonth) calMonth = fDay.slice(0, 7);
-  renderFitness.keepMonth = false;
   renderCalendar();
   renderPlan();
   $('f-day').textContent = dayLabel(fDay);
@@ -995,7 +994,8 @@ function renderFitness() {
 }
 
 // ---- 打卡日历 ----
-// 平时只显示选中那天所在的一周；点「展开」显示整月 + 本月概览
+// 平时：显示一周（默认本周）+ 这一周的小结；点这一块空白处 → 展开整月日历 + 月概览
+// 展开后点某一天 → 看那天的记录，日历自动收起
 // 有打卡的日子 = 粉色实心圆；选中的日子 = 深色圈；今天 = 下面一个小点
 let calOpen = false;
 let calMonth = todayStr().slice(0, 7);   // 展开时正在看的月份 'YYYY-MM'
@@ -1003,78 +1003,99 @@ let calMonth = todayStr().slice(0, 7);   // 展开时正在看的月份 'YYYY-MM
 function pickDay(day) {
   if (day > todayStr()) return;          // 未来的日子不能选
   fDay = day;
-  renderFitness.keepMonth = calOpen;     // 展开看别的月份时，点了日子也不跳走
-  if (calOpen) calMonth = day.slice(0, 7);
+  calOpen = false;
   renderFitness();
 }
 
-function dayCell(day, trained, inMonth) {
+function dayCell(day, trained) {
   const b = el('button', 'cal-day');
   b.type = 'button';
   b.textContent = parseDate(day).getDate();
   if (trained.has(day)) b.classList.add('trained');
   if (day === fDay) b.classList.add('sel');
   if (day === todayStr()) b.classList.add('today');
-  if (!inMonth) b.classList.add('other');
   if (day > todayStr()) b.classList.add('future');
-  b.onclick = () => pickDay(day);
+  b.onclick = e => { e.stopPropagation(); pickDay(day); };
   return b;
+}
+
+// 一段时间里：训练天数、有氧次数、力量次数（同一天同一类算 1 次）
+function rangeStats(from, to) {
+  const items = lifts.filter(l => l.date >= from && l.date <= to);
+  const kind = k => new Set(items.filter(l => planKindOf(l) === k).map(l => l.date)).size;
+  return { items, days: new Set(items.map(l => l.date)).size, cardio: kind('cardio'), strength: kind('strength') };
 }
 
 function renderCalendar() {
   const box = $('f-cal');
   box.innerHTML = '';
+  box.classList.toggle('open', calOpen);
   const trained = new Set(lifts.map(l => l.date));
-  const [y, m] = (calOpen ? calMonth : fDay.slice(0, 7)).split('-').map(Number);
 
-  // 标题行：‹ 2026年11月 › ……… 展开/收起
-  const head = el('div', 'cal-head');
-  const prev = el('button', 'cal-arrow', '‹'); prev.type = 'button';
-  const next = el('button', 'cal-arrow', '›'); next.type = 'button';
-  const title = el('span', 'cal-title', calOpen ? `${y}年${m}月` : `${parseDate(mondayOf(fDay)).getMonth() + 1}月${parseDate(mondayOf(fDay)).getDate()}日 那一周`);
-  if (!calOpen && mondayOf(fDay) === mondayOf(todayStr())) title.textContent = '本周';
-  const toggle = el('button', 'cal-toggle', calOpen ? '收起 ▴' : '整月 · 概览 ▾'); toggle.type = 'button';
-  toggle.onclick = () => { calOpen = !calOpen; calMonth = fDay.slice(0, 7); renderCalendar(); };
-  if (calOpen) {
-    prev.onclick = () => { const d = new Date(y, m - 2, 1); calMonth = dateStr(d).slice(0, 7); renderCalendar(); };
-    next.onclick = () => { const d = new Date(y, m, 1); calMonth = dateStr(d).slice(0, 7); renderCalendar(); };
-    if (calMonth >= todayStr().slice(0, 7)) next.classList.add('hide');
-  } else {
-    prev.onclick = () => pickDay(addDays(fDay, -7));
-    next.onclick = () => pickDay(addDays(fDay, 7) > todayStr() ? todayStr() : addDays(fDay, 7));
-    if (mondayOf(fDay) >= mondayOf(todayStr())) next.classList.add('hide');
-  }
-  head.append(prev, title, next, toggle);
-  box.appendChild(head);
+  // 右上角：全部记录
+  const allBtn = el('button', 'cal-all', '📋 全部记录');
+  allBtn.type = 'button';
+  allBtn.onclick = e => { e.stopPropagation(); openAllLifts(); };
 
-  // 周一 … 周日
-  const wk = el('div', 'cal-grid cal-wk');
-  ['一', '二', '三', '四', '五', '六', '日'].forEach(w => wk.appendChild(el('span', '', w)));
-  box.appendChild(wk);
+  const wk = () => {
+    const w = el('div', 'cal-grid cal-wk');
+    ['一', '二', '三', '四', '五', '六', '日'].forEach(x => w.appendChild(el('span', '', x)));
+    return w;
+  };
 
-  const grid = el('div', 'cal-grid');
   if (!calOpen) {
+    // ---- 收起：一周 ----
     const monday = mondayOf(fDay);
-    for (let i = 0; i < 7; i++) grid.appendChild(dayCell(addDays(monday, i), trained, true));
+    const isThisWeek = monday === mondayOf(todayStr());
+    const head = el('div', 'cal-head');
+    const md = parseDate(monday), su = parseDate(addDays(monday, 6));
+    head.appendChild(el('span', 'cal-title', isThisWeek ? '本周' : `${md.getMonth() + 1}/${md.getDate()} – ${su.getMonth() + 1}/${su.getDate()}`));
+    head.appendChild(allBtn);
+    box.appendChild(head);
+    box.appendChild(wk());
+    const grid = el('div', 'cal-grid');
+    for (let i = 0; i < 7; i++) grid.appendChild(dayCell(addDays(monday, i), trained));
     box.appendChild(grid);
+    const st = rangeStats(monday, addDays(monday, 6));
+    box.appendChild(el('div', 'cal-week-sum', `训练 ${st.days} 天 · 有氧 ${st.cardio} 次 · 力量 ${st.strength} 次`));
+    const hint = el('div', 'cal-hint', isThisWeek ? '点这里打开日历 ▾' : '点这里打开日历 ▾ · 回到本周');
+    if (!isThisWeek) {
+      const back = el('button', 'cal-back', '回到本周');
+      back.type = 'button';
+      back.onclick = e => { e.stopPropagation(); fDay = todayStr(); renderFitness(); };
+      hint.textContent = '点这里打开日历 ▾';
+      hint.appendChild(back);
+    }
+    box.appendChild(hint);
+    box.onclick = () => { calOpen = true; calMonth = fDay.slice(0, 7); renderCalendar(); };
     return;
   }
 
-  // 整月
+  // ---- 展开：整月 + 月概览 ----
+  box.onclick = null;
+  const [y, m] = calMonth.split('-').map(Number);
+  const head = el('div', 'cal-head');
+  const prev = el('button', 'cal-arrow', '‹'); prev.type = 'button';
+  const next = el('button', 'cal-arrow', '›'); next.type = 'button';
+  prev.onclick = () => { calMonth = dateStr(new Date(y, m - 2, 1)).slice(0, 7); renderCalendar(); };
+  next.onclick = () => { calMonth = dateStr(new Date(y, m, 1)).slice(0, 7); renderCalendar(); };
+  if (calMonth >= todayStr().slice(0, 7)) next.classList.add('hide');
+  head.append(prev, el('span', 'cal-title', `${y}年${m}月`), next, allBtn);
+  box.appendChild(head);
+  box.appendChild(wk());
+
+  const grid = el('div', 'cal-grid');
   const first = dateStr(new Date(y, m - 1, 1));
   const daysIn = new Date(y, m, 0).getDate();
   const lead = (parseDate(first).getDay() + 6) % 7;
   for (let i = 0; i < lead; i++) grid.appendChild(el('span', 'cal-blank'));
-  for (let d = 0; d < daysIn; d++) grid.appendChild(dayCell(addDays(first, d), trained, true));
+  for (let d = 0; d < daysIn; d++) grid.appendChild(dayCell(addDays(first, d), trained));
   box.appendChild(grid);
+  box.appendChild(el('div', 'cal-tip', '点任意一天，看那天的记录'));
 
-  // 本月概览
-  const ym = `${y}-${String(m).padStart(2, '0')}`;
-  const monthLifts = lifts.filter(l => l.date.slice(0, 7) === ym);
-  const days = new Set(monthLifts.map(l => l.date));
-  const kindDays = k => new Set(monthLifts.filter(l => planKindOf(l) === k).map(l => l.date)).size;
-  const isThisMonth = ym === todayStr().slice(0, 7);
-  const span = isThisMonth ? parseDate(todayStr()).getDate() : daysIn;   // 这个月已经过了几天
+  // 月概览
+  const st = rangeStats(first, addDays(first, daysIn - 1));
+  const span = calMonth === todayStr().slice(0, 7) ? parseDate(todayStr()).getDate() : daysIn;  // 这个月已经过了几天
   const ov = el('div', 'cal-overview');
   ov.appendChild(el('div', 'ov-title', `${m}月概览`));
   const stats = el('div', 'ov-stats');
@@ -1085,27 +1106,22 @@ function renderCalendar() {
     return d;
   };
   stats.append(
-    stat(days.size, '天', '训练'),
-    stat(kindDays('cardio'), '次', '有氧'),
-    stat(kindDays('strength'), '次', '力量'),
-    stat(days.size ? (Math.round(span / days.size * 10) / 10).toString().replace('.', ',') : '–', '天/次', '平均'),
+    stat(st.days, '天', '训练'),
+    stat(st.cardio, '次', '有氧'),
+    stat(st.strength, '次', '力量'),
+    stat(st.days ? (Math.round(span / st.days * 10) / 10).toString().replace('.', ',') : '–', '天/次', '平均'),
   );
   ov.appendChild(stats);
-
-  // 每个动作这个月练了几天
-  if (monthLifts.length) {
+  if (st.items.length) {
     const byName = {};
-    monthLifts.forEach(l => {
+    st.items.forEach(l => {
       const k = l.name.trim();
       (byName[k] = byName[k] || { name: k, days: new Set(), part: partOf(l) }).days.add(l.date);
     });
-    const rows = Object.values(byName).sort((a, b) => b.days.size - a.days.size);
     const list = el('div', 'ov-list');
-    rows.forEach(r => {
+    Object.values(byName).sort((a, b) => b.days.size - a.days.size).forEach(r => {
       const row = el('div', 'ov-row');
-      row.appendChild(el('span', 'ov-name', r.name));
-      row.appendChild(el('span', 'part-tag', r.part));
-      row.appendChild(el('span', 'ov-cnt', `${r.days.size} 天`));
+      row.append(el('span', 'ov-name', r.name), el('span', 'part-tag', r.part), el('span', 'ov-cnt', `${r.days.size} 天`));
       list.appendChild(row);
     });
     ov.appendChild(list);
@@ -1113,7 +1129,60 @@ function renderCalendar() {
     ov.appendChild(el('div', 'ov-empty', '这个月还没有打卡'));
   }
   box.appendChild(ov);
+
+  const close = el('button', 'cal-close', '收起 ▴'); close.type = 'button';
+  close.onclick = () => { calOpen = false; renderCalendar(); };
+  box.appendChild(close);
 }
+
+// ---- 全部记录（右上角 📋）：按年份，最新的在最上面 ----
+let allYear = todayStr().slice(0, 4);
+function openAllLifts() {
+  allYear = (lifts.length ? lifts[lifts.length - 1].date : todayStr()).slice(0, 4);
+  renderAllLifts();
+  openSheet('f-all-sheet');
+}
+function renderAllLifts() {
+  const years = [...new Set(lifts.map(l => l.date.slice(0, 4)).concat(todayStr().slice(0, 4)))].sort();
+  if (!years.includes(allYear)) allYear = years[years.length - 1];
+  const i = years.indexOf(allYear);
+  $('f-all-year').textContent = allYear + '年';
+  $('f-all-prev').style.visibility = i > 0 ? 'visible' : 'hidden';
+  $('f-all-next').style.visibility = i < years.length - 1 ? 'visible' : 'hidden';
+  $('f-all-prev').onclick = () => { allYear = years[i - 1]; renderAllLifts(); };
+  $('f-all-next').onclick = () => { allYear = years[i + 1]; renderAllLifts(); };
+
+  const items = lifts.filter(l => l.date.startsWith(allYear)).slice().reverse();
+  const days = new Set(items.map(l => l.date)).size;
+  $('f-all-sum').textContent = `${allYear}年：${items.length} 条记录 · 训练 ${days} 天`;
+  const list = $('f-all-list');
+  list.innerHTML = '';
+  if (!items.length) { list.appendChild(el('div', 'ov-empty', '这一年还没有记录')); return; }
+  let lastDate = '';
+  items.forEach(l => {
+    if (l.date !== lastDate) {
+      lastDate = l.date;
+      const d = parseDate(l.date);
+      list.appendChild(el('div', 'all-date', `${d.getMonth() + 1}月${d.getDate()}日 周${WEEKDAYS[d.getDay()]}`));
+    }
+    const row = el('div', 'all-row');
+    const top = el('div', 'all-top');
+    top.append(el('span', 'all-name', l.name), el('span', 'part-tag', partOf(l)));
+    const t = Number(l.createdAt);
+    if (t > 1e12) {
+      const c = new Date(t);
+      if (dateStr(c) === l.date) top.appendChild(el('span', 'all-time', `${String(c.getHours()).padStart(2, '0')}:${String(c.getMinutes()).padStart(2, '0')}`));
+    }
+    row.appendChild(top);
+    row.appendChild(el('div', 'all-sets', liftSummary(l).join(' · ')));
+    const ed = el('button', 'rec-edit', '✏️'); ed.type = 'button';
+    ed.onclick = e => { e.stopPropagation(); openLift(l); };
+    row.appendChild(ed);
+    row.onclick = () => openLift(l);
+    list.appendChild(row);
+  });
+}
+
 // ---- 加动作的弹出层 ----
 function setType(type) {
   fType = type;
@@ -1736,7 +1805,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v38';
+const APP_VERSION = 'v39';
 
 // ================================
 // 启动

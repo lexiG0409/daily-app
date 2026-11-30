@@ -575,12 +575,13 @@ main { padding: 10px 16px; }
 .delete-btn.show { display: block; }
 
 /* 运动：打卡日历 */
-.cal-card { background: var(--card); margin-bottom: 16px; padding: 14px 12px 12px; }
-.cal-head { display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
+.cal-card { background: var(--card); margin-bottom: 16px; padding: 14px 12px 10px; cursor: pointer; }
+.cal-card.open { cursor: default; }
+.cal-head { display: flex; align-items: center; gap: 4px; margin-bottom: 8px; min-height: 32px; }
 .cal-title { font-size: 17px; font-weight: 800; min-width: 0; padding: 0 4px; }
 .cal-arrow { width: 32px; height: 32px; border-radius: 10px; background: var(--peach-soft); color: var(--peach-text); font-size: 20px; font-weight: 800; line-height: 1; }
 .cal-arrow.hide { visibility: hidden; }
-.cal-toggle { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--peach-text); padding: 6px 4px; white-space: nowrap; }
+.cal-all { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--peach-text); background: var(--peach-soft); border-radius: 999px; padding: 6px 12px; white-space: nowrap; }
 .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 6px; justify-items: center; }
 .cal-wk span { font-size: 12px; color: var(--text-light); padding-bottom: 2px; }
 .cal-day { position: relative; width: 38px; height: 38px; border-radius: 50%; font-size: 16px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
@@ -589,6 +590,23 @@ main { padding: 10px 16px; }
 .cal-day.today::after { content: ""; position: absolute; left: 50%; bottom: 3px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--peach-text); }
 .cal-day.trained.today::after { background: #fff; }
 .cal-day.future { color: var(--text-light); opacity: .45; }
+.cal-week-sum { margin-top: 10px; text-align: center; font-size: 14px; font-weight: 700; color: var(--peach-text); background: var(--peach-soft); border-radius: 12px; padding: 8px; }
+.cal-hint { margin-top: 8px; text-align: center; font-size: 12px; color: var(--text-light); }
+.cal-back { margin-left: 10px; font-size: 12px; font-weight: 700; color: var(--peach-text); text-decoration: underline; }
+.cal-tip { margin-top: 8px; text-align: center; font-size: 12px; color: var(--text-light); }
+.cal-close { display: block; width: 100%; margin-top: 10px; padding: 8px; font-size: 14px; font-weight: 700; color: var(--peach-text); }
+
+/* 全部记录 */
+#f-sheet { z-index: 30; }
+.all-years { display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 18px; font-weight: 800; }
+.all-sum { text-align: center; font-size: 13px; color: var(--text-light); margin: 8px 0 4px; }
+.all-date { font-size: 13px; font-weight: 800; color: var(--peach-text); margin: 14px 4px 6px; }
+.all-row { position: relative; background: var(--card); border-radius: 16px; padding: 12px 50px 12px 14px; margin-bottom: 8px; box-shadow: var(--shadow); cursor: pointer; }
+.all-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.all-name { font-size: 16px; font-weight: 700; }
+.all-time { font-size: 12px; color: var(--text-light); }
+.all-sets { margin-top: 4px; font-size: 14px; color: var(--text-light); line-height: 1.45; }
+.all-row .rec-edit { top: 50%; margin-top: -16px; }
 .cal-overview { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
 .ov-title { font-size: 14px; font-weight: 800; color: var(--peach-text); margin: 0 4px 8px; }
 .ov-stats { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--peach-soft); border-radius: 14px; padding: 10px 4px; text-align: center; }
