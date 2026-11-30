@@ -102,11 +102,7 @@ $('today').textContent = (() => {
 // ================================
 // 2. 待办猫猫
 // ================================
-// 两个分区：工作 / 生活。每个分区自己的高度跟着待办数量变，不是固定高度。
-const AREAS = [
-  { key: 'work', name: '工作', icon: '💼' },
-  { key: 'life', name: '生活', icon: '🏡' },
-];
+// 一整个列表（不再分「工作 / 生活」），排版参考 iPhone「提醒事项」
 
 let todos = store.get('todos', []);
 // 一次性整理：以前新的排在最前面，现在改成按加入时间排，最新的在最后
@@ -115,14 +111,8 @@ if (!store.get('todosOrderV2', false)) {
   store.set('todos', todos);
   store.set('todosOrderV2', true);
 }
-// 一次性整理：以前没有分区的待办，都放进「生活」
-if (todos.some(t => !AREAS.some(a => a.key === t.area))) {
-  todos.forEach(t => { if (!AREAS.some(a => a.key === t.area)) t.area = 'life'; });
-  store.set('todos', todos);
-}
-
-// 每个分区的「已完成」是展开还是收起（默认收起）
-const doneOpen = store.get('todoDoneOpen', {});
+// 「已完成」是显示还是隐藏（默认隐藏，和提醒事项一样）
+let showDone = store.get('todoShowDone', false);
 
 function saveTodos() { store.set('todos', todos); renderTodos(); }
 
@@ -197,82 +187,57 @@ function renderTodos() {
   const list = $('t-list');
   list.innerHTML = '';
 
-  AREAS.forEach(a => {
-    const mine = todos.filter(t => t.area === a.key);
-    const undone = mine.filter(t => !t.done);
-    const done = mine.filter(t => t.done);
+  const undone = todos.filter(t => !t.done);
+  const done = todos.filter(t => t.done);
 
-    const sec = el('section', 't-section');
-    sec.dataset.area = a.key;
+  // 没做完的
+  const items = el('div', 't-items');
+  items.dataset.kind = 'undone';
+  items.appendChild(el('div', 't-empty-hint', '没有待办 🎉 点下面的「新待办」'));
+  undone.forEach(t => items.appendChild(todoRow(t)));
+  list.appendChild(items);
 
-    const head = el('div', 't-sec-head');
-    // 分区标题右边：数量 + 圆圆的 ＋ 按钮
-    const add = el('button', 't-sec-add', '＋');
-    add.setAttribute('aria-label', '在' + a.name + '里加待办');
-    add.onclick = () => startNewTodo(a.key);
-    const right = el('span', 't-sec-right');
-    right.append(el('span', 't-sec-count'), add);
-    head.append(el('span', 't-sec-name', a.icon + ' ' + a.name), right);
+  // 做完的：点右上角「显示」才出现，排在最下面
+  if (done.length) {
+    const dl = el('div', 't-items t-done-list');
+    dl.dataset.kind = 'done';
+    dl.hidden = !showDone;
+    done.forEach(t => dl.appendChild(todoRow(t)));
+    list.appendChild(dl);
+  }
 
-    // 没做完的（空的时候显示一句小提示）
-    const items = el('div', 't-items');
-    items.dataset.area = a.key;
-    items.dataset.kind = 'undone';
-    items.appendChild(el('div', 't-empty-hint', '还没有待办，点右上角 ＋'));
-    undone.forEach(t => items.appendChild(todoRow(t)));
-    sec.append(head, items);
-
-    // 做完的：收进一个可以点开的小折叠
-    if (done.length) {
-      const open = !!doneOpen[a.key];
-      const toggle = el('button', 't-done-toggle' + (open ? ' open' : ''));
-      toggle.append(el('span', '', `✓ 已完成 ${done.length} 条 · ${open ? '点这里收起' : '点这里展开'}`), el('span', 't-arrow', '›'));
-      toggle.onclick = () => {
-        doneOpen[a.key] = !open;
-        store.set('todoDoneOpen', doneOpen);
-        renderTodos();
-      };
-      const dl = el('div', 't-items t-done-list');
-      dl.dataset.area = a.key;
-      dl.dataset.kind = 'done';
-      dl.hidden = !open;
-      done.forEach(t => dl.appendChild(todoRow(t)));
-      sec.append(toggle, dl);
-    }
-
-    list.appendChild(sec);
-  });
+  // 列表下面的空白处：点一下 = 新加一条（和提醒事项一样）
+  const tail = el('button', 't-tail');
+  tail.setAttribute('aria-label', '新待办');
+  tail.onclick = () => startNewTodo();
+  list.appendChild(tail);
 
   updateTodoMeta();
 }
 
 // 只更新数字和提示文字（不重画列表）
 function updateTodoMeta() {
-  AREAS.forEach(a => {
-    const c = document.querySelector(`.t-section[data-area="${a.key}"] .t-sec-count`);
-    const n = todos.filter(t => t.area === a.key && !t.done).length;
-    if (c) c.textContent = n ? `${n} 件` : '';
-  });
   const left = todos.filter(t => !t.done).length;
   const doneCount = todos.length - left;
-  $('t-left').textContent = todos.length ? `还有 ${left} 件没做` + ' · 点文字可修改 · 长按可拖动' : '点分区里的 ＋ 添加';
+  $('t-left').textContent = doneCount ? `${doneCount} 项已完成` : `还有 ${left} 件没做`;
   $('t-clear').style.display = doneCount ? '' : 'none';
+  $('t-show').style.display = doneCount ? '' : 'none';
+  $('t-show').textContent = showDone ? '隐藏' : '显示';
 }
 
-// 点分区标题右边的 ＋：这个分区最下面直接出现一行空白待办，光标就在里面
+// 点「＋ 新待办」或列表下面的空白：最下面直接出现一行空白待办，光标就在里面
 // 回车 = 保存并自动开下一行；点别处 = 保存（空的就不要了）
-// afterId：新的一行要紧跟在哪条待办后面（不给 = 放在分区最下面）
-function startNewTodo(area, afterId) {
+// afterId：新的一行要紧跟在哪条待办后面（不给 = 放在最下面）
+function startNewTodo(afterId) {
   const old = document.querySelector('.todo-new');
   if (old) {
-    if (old.dataset.area === area && !afterId) { old.querySelector('.todo-new-input').focus(); return; }
-    old.querySelector('.todo-new-input').blur(); // 另一个分区正在写的那行先保存
+    if (!afterId) { old.querySelector('.todo-new-input').focus(); return; }
+    old.querySelector('.todo-new-input').blur(); // 正在写的那行先保存
   }
-  const items = document.querySelector(`.t-items[data-kind="undone"][data-area="${area}"]`);
+  const items = document.querySelector('.t-items[data-kind="undone"]');
   if (!items) return;
 
   const row = el('div', 'item todo todo-new');
-  row.dataset.area = area;
   const check = el('span', 'check');
   const input = makeTodoInput('next');
   input.placeholder = '要做什么？';
@@ -290,7 +255,7 @@ function startNewTodo(area, afterId) {
     const text = cleanText(input.value);
     let t = null;
     if (text) {
-      t = { id: uid(), text, done: false, area, createdAt: Date.now() };
+      t = { id: uid(), text, done: false, createdAt: Date.now() };
       // 在数据里也放在“前一条”的后面，这样顺序和屏幕上一样
       const at = afterRow ? todos.findIndex(x => x.id === afterId) : -1;
       if (at >= 0) todos.splice(at + 1, 0, t); else todos.push(t);
@@ -300,7 +265,7 @@ function startNewTodo(area, afterId) {
     } else {
       row.remove();
     }
-    if (again && t) startNewTodo(area, t.id); // 紧跟在刚写好的这条下面再开一行
+    if (again && t) startNewTodo(t.id); // 紧跟在刚写好的这条下面再开一行
   };
 
   input.addEventListener('keydown', e => {
@@ -336,16 +301,16 @@ function editTodo(row, t) {
     if (e.key === 'Enter' && !e.isComposing) {
       e.preventDefault();
       finish(true);
-      if (!t.done) startNewTodo(t.area, t.id); // 没做完的：在这条下面紧接着开一行新的
+      if (!t.done) startNewTodo(t.id); // 没做完的：在这条下面紧接着开一行新的
     }
     if (e.key === 'Escape') finish(false);
   });
   input.addEventListener('blur', () => finish(true));
 }
 
-// ---- 长按拖动排序（可以跨分区） ----
+// ---- 长按拖动排序 ----
 // 手指按住一行不动约 0.2 秒 → 这行“浮起来”，拖到想要的位置再松手。
-// 没做完的可以拖到另一个分区（就变成那个分区的待办）；已完成的只在展开的“已完成”里换位置。
+// 没做完的和已完成的各自在自己的范围里换位置。
 let drag = null;          // 正在拖的那一行的信息
 let suppressClick = false; // 刚拖完，别把松手当成“打勾”
 
@@ -401,7 +366,7 @@ function beginDrag() {
 
 // 其它行顺滑地让位（先记下原来的位置，挪完再从原位置滑过去）
 function slideAround(mutate) {
-  const els = [...$('t-list').querySelectorAll('.todo:not(.dragging), .t-empty-hint, .t-done-toggle, .t-sec-head')];
+  const els = [...$('t-list').querySelectorAll('.todo:not(.dragging), .t-empty-hint')];
   const before = els.map(e => e.getBoundingClientRect().top);
   mutate();
   els.forEach(e => { e.style.transition = 'none'; e.style.transform = ''; });
@@ -488,12 +453,9 @@ function endDrag(e) {
 
 function finishDrop(row, ph) {
   $('t-list').classList.remove('sorting');
-  const area = ph.parentNode && ph.parentNode.dataset.area;
   ph.replaceWith(row);
 
   const byId = Object.fromEntries(todos.map(t => [t.id, t]));
-  const moved = byId[row.dataset.id];
-  if (moved && area) moved.area = area;   // 拖到哪个分区，就属于哪个分区
 
   // 按现在屏幕上的顺序重新排（收起来的“已完成”也在里面，只是看不见）
   const ordered = [];
@@ -517,6 +479,8 @@ $('t-list').addEventListener('click', e => {
 }, true);
 
 $('t-clear').onclick = () => { todos = todos.filter(t => !t.done); saveTodos(); };
+$('t-show').onclick = () => { showDone = !showDone; store.set('todoShowDone', showDone); renderTodos(); };
+$('t-new').onclick = () => startNewTodo();
 
 
 // ================================
@@ -1544,7 +1508,7 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v24';
+const APP_VERSION = 'v25';
 
 // ================================
 // 启动
