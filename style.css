@@ -384,15 +384,15 @@ main { padding: 10px 16px; }
 .todo.pressing { transform: none; background: rgba(141, 191, 180, .12); }
 .todo.dragging { background: var(--card); border-radius: 12px; }
 .todo.dragging::after { display: none; }
-.todo .item-title { font-size: 15px; font-weight: 400; line-height: 1.4; }
-.todo .todo-new-input { font-size: 15px; font-weight: 400; line-height: 1.4; padding: 1px 0; }
+.todo .item-title { font-size: 17px; font-weight: 400; line-height: 1.4; }
+.todo .todo-new-input { font-size: 17px; font-weight: 400; line-height: 1.4; padding: 1px 0; }
 .todo-text { padding: 1px 0; }
-.todo .check { width: 22px; height: 22px; border-width: 1.5px; border-color: #C7C5CE; font-size: 12px; margin-top: 0; }
+.todo .check { width: 24px; height: 24px; border-width: 1.5px; border-color: #C7C5CE; font-size: 12px; margin-top: 0; }
 .todo.done .check { border-color: var(--lavender-dark); }
 .todo-new .check { border-color: #C7C5CE; }
 .todo .del-x { font-size: 13px; padding: 2px 2px 2px 10px; border-left: none; opacity: .4; }
 .todo-placeholder { border-radius: 10px; border: none; background: rgba(141, 191, 180, .16); }
-.t-empty-hint { font-size: 15px; color: var(--text-light); padding: 28px 6px; text-align: center; }
+.t-empty-hint { font-size: 16px; color: var(--text-light); padding: 28px 6px; text-align: center; }
 .t-items:not([data-kind="undone"]) .t-empty-hint { display: none; }
 /* 列表下面的空白：点一下就新加一条 */
 .t-tail { display: block; width: 100%; min-height: 140px; }
