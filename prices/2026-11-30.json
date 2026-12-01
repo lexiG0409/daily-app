@@ -73,7 +73,8 @@
           "period": "2026年10月均价",
           "source": "Ember via GMK Center",
           "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
-          "orig": "169.5 €/MWh"
+          "orig": "169.5 €/MWh",
+          "period_en": "Oct 2026 average"
         },
         {
           "code": "FR",
@@ -81,7 +82,8 @@
           "period": "2026年10月均价",
           "source": "Ember via GMK Center",
           "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
-          "orig": "165.9 €/MWh"
+          "orig": "165.9 €/MWh",
+          "period_en": "Oct 2026 average"
         },
         {
           "code": "ES",
@@ -89,7 +91,8 @@
           "period": "2026年10月均价",
           "source": "Ember via GMK Center",
           "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
-          "orig": "166.6 €/MWh"
+          "orig": "166.6 €/MWh",
+          "period_en": "Oct 2026 average"
         },
         {
           "code": "PL",
@@ -97,7 +100,8 @@
           "period": "2026年10月均价",
           "source": "Ember via GMK Center",
           "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
-          "orig": "169.3 €/MWh"
+          "orig": "169.3 €/MWh",
+          "period_en": "Oct 2026 average"
         },
         {
           "code": "SE",
@@ -106,7 +110,9 @@
           "source": "Ember via GMK Center",
           "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-to-rise-significantly-in-october/",
           "orig": "75.7 €/MWh",
-          "note": "瑞典分 4 个价区，这里是全国口径；北部水电多，价格更低。"
+          "note": "瑞典分 4 个价区，这里是全国口径；北部水电多，价格更低。",
+          "period_en": "Oct 2026 average",
+          "note_en": "Sweden has 4 price zones; this is the national figure. The north has lots of hydropower, so prices there are lower."
         },
         {
           "code": "TR",
@@ -115,7 +121,9 @@
           "source": "Türkinform",
           "url": "https://turkinform.com.tr/elektrige-zam-gelecek-mi-fitchin-2027-beklentisi-aciklandi",
           "orig": "61.24 $/MWh",
-          "note": "土耳其日前市场价格（PTF），原文以美元计。"
+          "note": "土耳其日前市场价格（PTF），原文以美元计。",
+          "period_en": "Oct 2026 PTF weighted average",
+          "note_en": "Türkiye's day-ahead market price (PTF); the original figure is in US dollars."
         },
         {
           "code": "US",
@@ -124,7 +132,10 @@
           "source": "Energy Central（引 EIA）",
           "url": "https://www.energycentral.com/energy-biz/post/october-2026-power-market-check-demand-is-rising-but-the-signals-are-xhp9qyR20iPUIwh",
           "orig": "约 52 $/MWh",
-          "note": "EIA 跟踪的 11 个交易中心平均，是预测值；各地差很多，例如 PJM 2026 年负荷加权均价 75.03 $/MWh。"
+          "note": "EIA 跟踪的 11 个交易中心平均，是预测值；各地差很多，例如 PJM 2026 年负荷加权均价 75.03 $/MWh。",
+          "period_en": "Full year 2026 (EIA forecast)",
+          "note_en": "Average of the 11 trading hubs EIA tracks; this is a forecast. Regions differ a lot, e.g. PJM's 2026 load-weighted average is $75.03/MWh.",
+          "source_en": "Energy Central (citing EIA)"
         },
         {
           "code": "CN",
@@ -133,9 +144,12 @@
           "source": "Caixin Global",
           "url": "https://www.caixinglobal.com/2026-04-23/analysis-chinas-power-reform-exposes-businesses-to-wilder-price-swings-102437062.html",
           "orig": "0.37 元/kWh",
-          "note": "中国没有全国统一批发价，这里用广东作参考；各省差别大。"
+          "note": "中国没有全国统一批发价，这里用广东作参考；各省差别大。",
+          "period_en": "Guangdong, Apr 2026 monthly contract average",
+          "note_en": "China has no single national wholesale price; Guangdong is used as a reference. Provinces differ a lot."
         }
-      ]
+      ],
+      "what_en": "Average price on the power exchange's day-ahead market. Think of it as the wholesale price at a food market: it changes every day."
     },
     "household": {
       "zh": "居民电价",
@@ -148,7 +162,9 @@
           "period": "2026年上半年",
           "source": "Eurostat（经 Euronews）",
           "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
-          "orig": "36.2 ct/kWh"
+          "orig": "36.2 ct/kWh",
+          "period_en": "H1 2026",
+          "source_en": "Eurostat (via Euronews)"
         },
         {
           "code": "FR",
@@ -156,7 +172,9 @@
           "period": "2026年上半年",
           "source": "Eurostat（经 Euronews）",
           "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
-          "orig": "24.9 ct/kWh"
+          "orig": "24.9 ct/kWh",
+          "period_en": "H1 2026",
+          "source_en": "Eurostat (via Euronews)"
         },
         {
           "code": "ES",
@@ -164,7 +182,9 @@
           "period": "2026年上半年",
           "source": "Eurostat（经 Euronews）",
           "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
-          "orig": "25.1 ct/kWh"
+          "orig": "25.1 ct/kWh",
+          "period_en": "H1 2026",
+          "source_en": "Eurostat (via Euronews)"
         },
         {
           "code": "PL",
@@ -172,7 +192,9 @@
           "period": "2026年上半年",
           "source": "Eurostat（经 euenergyprices.eu）",
           "url": "https://euenergyprices.eu/en/electricity",
-          "orig": "30.0 ct/kWh"
+          "orig": "30.0 ct/kWh",
+          "period_en": "H1 2026",
+          "source_en": "Eurostat (via euenergyprices.eu)"
         },
         {
           "code": "SE",
@@ -180,7 +202,9 @@
           "period": "2026年上半年",
           "source": "Eurostat（经 Euronews）",
           "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
-          "orig": "30.6 ct/kWh"
+          "orig": "30.6 ct/kWh",
+          "period_en": "H1 2026",
+          "source_en": "Eurostat (via Euronews)"
         },
         {
           "code": "TR",
@@ -189,7 +213,10 @@
           "source": "Eurostat（经 Euronews）",
           "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
           "orig": "6.6 ct/kWh",
-          "note": "欧洲 38 国里最便宜；政府对用电量较低的家庭有补贴。"
+          "note": "欧洲 38 国里最便宜；政府对用电量较低的家庭有补贴。",
+          "period_en": "H1 2026",
+          "note_en": "The cheapest of 38 European countries; the government subsidizes households with lower consumption.",
+          "source_en": "Eurostat (via Euronews)"
         },
         {
           "code": "US",
@@ -197,7 +224,8 @@
           "period": "2025 全年平均",
           "source": "EIA",
           "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
-          "orig": "17.30 美分/kWh"
+          "orig": "17.30 美分/kWh",
+          "period_en": "Full-year 2025 average"
         },
         {
           "code": "CN",
@@ -206,9 +234,12 @@
           "source": "GlobalPetrolPrices",
           "url": "https://www.globalpetrolprices.com/China/",
           "orig": "0.532 元/kWh",
-          "note": "居民电价由政府定价，不跟随现货价格波动。"
+          "note": "居民电价由政府定价，不跟随现货价格波动。",
+          "period_en": "Mar 2026",
+          "note_en": "Household prices are set by the government and don't follow spot-market swings."
         }
-      ]
+      ],
+      "what_en": "The price per kWh on a household power bill, including grid fees and taxes. Think of it as the supermarket retail price."
     },
     "industrial": {
       "zh": "工业电价",
@@ -222,7 +253,9 @@
           "source": "GlobalPetrolPrices",
           "url": "https://www.globalpetrolprices.com/Germany/electricity_prices/",
           "orig": "0.248 €/kWh",
-          "note": "含全部税费，按年用电 100 万度的企业计算。"
+          "note": "含全部税费，按年用电 100 万度的企业计算。",
+          "period_en": "Jun 2025",
+          "note_en": "Includes all taxes and levies; based on a business using 1 million kWh (1 GWh) a year."
         },
         {
           "code": "FR",
@@ -231,7 +264,9 @@
           "source": "GlobalPetrolPrices",
           "url": "https://www.globalpetrolprices.com/France/electricity_prices/",
           "orig": "0.149 €/kWh",
-          "note": "含税，按年用电 100 万度的企业计算。"
+          "note": "含税，按年用电 100 万度的企业计算。",
+          "period_en": "Latest release",
+          "note_en": "Includes taxes; based on a business using 1 million kWh (1 GWh) a year."
         },
         {
           "code": "ES",
@@ -240,7 +275,9 @@
           "source": "Eurostat",
           "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261104-1",
           "orig": "约 0.13 €/kWh",
-          "note": "年用电 500–2000 MWh 的企业，不含增值税；Eurostat 只给到两位小数。"
+          "note": "年用电 500–2000 MWh 的企业，不含增值税；Eurostat 只给到两位小数。",
+          "period_en": "H1 2026",
+          "note_en": "Businesses using 500–2,000 MWh a year, excluding VAT; Eurostat only reports two decimal places."
         },
         {
           "code": "PL",
@@ -249,7 +286,9 @@
           "source": "GlobalPetrolPrices",
           "url": "https://www.globalpetrolprices.com/Poland/",
           "orig": "0.704 PLN/kWh",
-          "note": "含税，按年用电 100 万度的企业计算。"
+          "note": "含税，按年用电 100 万度的企业计算。",
+          "period_en": "Sep 2025",
+          "note_en": "Includes taxes; based on a business using 1 million kWh (1 GWh) a year."
         },
         {
           "code": "SE",
@@ -258,7 +297,9 @@
           "source": "Eurostat",
           "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics",
           "orig": "0.1177 €/kWh",
-          "note": "年用电 500–2000 MWh 的企业，不含增值税。"
+          "note": "年用电 500–2000 MWh 的企业，不含增值税。",
+          "period_en": "H1 2026",
+          "note_en": "Businesses using 500–2,000 MWh a year, excluding VAT."
         },
         {
           "code": "TR",
@@ -267,7 +308,9 @@
           "source": "GlobalPetrolPrices",
           "url": "https://www.globalpetrolprices.com/Turkey/electricity_prices/",
           "orig": "4.770 TRY/kWh",
-          "note": "按今天汇率换算；里拉贬值时，欧元价格会显得更低。"
+          "note": "按今天汇率换算；里拉贬值时，欧元价格会显得更低。",
+          "period_en": "Mar 2026",
+          "note_en": "Converted at today's exchange rate; when the lira weakens, the euro price looks lower."
         },
         {
           "code": "US",
@@ -275,7 +318,8 @@
           "period": "2025 全年平均",
           "source": "EIA",
           "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php",
-          "orig": "8.62 美分/kWh"
+          "orig": "8.62 美分/kWh",
+          "period_en": "Full-year 2025 average"
         },
         {
           "code": "CN",
@@ -284,9 +328,12 @@
           "source": "GlobalPetrolPrices",
           "url": "https://www.globalpetrolprices.com/China/",
           "orig": "0.791 元/kWh",
-          "note": "企业电价；各省、各电压等级差别很大。"
+          "note": "企业电价；各省、各电压等级差别很大。",
+          "period_en": "Mar 2026",
+          "note_en": "Business tariff; varies a lot by province and voltage level."
         }
-      ]
+      ],
+      "what_en": "The price factories and businesses pay for power; it drives manufacturing costs. Sources use different definitions (some include taxes, some don't), so compare roughly, not exactly."
     },
     "auction": {
       "zh": "风电中标/合同价",
@@ -300,7 +347,9 @@
           "source": "Bundesnetzagentur",
           "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260917_Wind.html",
           "orig": "4.79 ct/kWh",
-          "note": "EEG 陆上风电招标，比上一轮 5.06 ct 又降了。"
+          "note": "EEG 陆上风电招标，比上一轮 5.06 ct 又降了。",
+          "period_en": "Aug 2026 round, weighted average",
+          "note_en": "EEG onshore wind auction; down again from 5.06 ct in the previous round."
         },
         {
           "code": "FR",
@@ -309,7 +358,10 @@
           "source": "法国生态转型部",
           "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Synthe%CC%80se%20PPE2%20-%20Eolien%20P11-apr%C3%A8s%20recours.pdf",
           "orig": "77.28 €/MWh",
-          "note": "此前几期约 86–87 €/MWh，这一期因竞争和改造（repowering）项目多而明显下降。"
+          "note": "此前几期约 86–87 €/MWh，这一期因竞争和改造（repowering）项目多而明显下降。",
+          "period_en": "2026 PPE2, round 11",
+          "note_en": "Earlier rounds were about €86–87/MWh; this round fell clearly due to more competition and many repowering projects.",
+          "source_en": "French Ministry of Ecological Transition"
         },
         {
           "code": "ES",
@@ -317,7 +369,9 @@
           "period": "—",
           "source": "",
           "url": "",
-          "note": "近期没有找到可比的陆上风电招标结果；西班牙项目主要靠企业购电合同（PPA）。"
+          "note": "近期没有找到可比的陆上风电招标结果；西班牙项目主要靠企业购电合同（PPA）。",
+          "period_en": "—",
+          "note_en": "No comparable recent onshore wind auction result found; Spanish projects rely mainly on corporate PPAs."
         },
         {
           "code": "PL",
@@ -325,7 +379,9 @@
           "period": "—",
           "source": "",
           "url": "",
-          "note": "近几轮陆上风电拍卖中标项目很少，价格不具代表性。"
+          "note": "近几轮陆上风电拍卖中标项目很少，价格不具代表性。",
+          "period_en": "—",
+          "note_en": "Very few onshore wind projects won in recent auction rounds, so the prices aren't representative."
         },
         {
           "code": "SE",
@@ -333,7 +389,9 @@
           "period": "—",
           "source": "",
           "url": "",
-          "note": "瑞典没有政府风电招标，项目靠市场电价和企业购电合同（PPA）。"
+          "note": "瑞典没有政府风电招标，项目靠市场电价和企业购电合同（PPA）。",
+          "period_en": "—",
+          "note_en": "Sweden has no government wind auctions; projects rely on market prices and corporate PPAs."
         },
         {
           "code": "TR",
@@ -342,7 +400,9 @@
           "source": "Enerdata",
           "url": "https://www.enerdata.net/publications/daily-energy-news/turkiye-allocates-15-gw-wind-capacity-yeka-res-2026-auction.html",
           "orig": "3.50 欧分/kWh",
-          "note": "报价都在底价，竞争转向额外缴纳的贡献费。"
+          "note": "报价都在底价，竞争转向额外缴纳的贡献费。",
+          "period_en": "YEKA RES-2026",
+          "note_en": "All bids were at the floor price; competition shifted to the extra contribution fee bidders offer to pay."
         },
         {
           "code": "US",
@@ -351,7 +411,10 @@
           "source": "Mercom（引 LevelTen）",
           "url": "https://mercomindia.com/solar-ppa-prices-rise-6-yoy-in-north-america-fall-4-in-europe",
           "orig": "68.27 $/MWh",
-          "note": "北美风电 PPA 报价的低位（第 25 百分位）。"
+          "note": "北美风电 PPA 报价的低位（第 25 百分位）。",
+          "period_en": "Q3 2026 LevelTen P25",
+          "note_en": "The low end (25th percentile) of North American wind PPA offers.",
+          "source_en": "Mercom (citing LevelTen)"
         },
         {
           "code": "CN",
@@ -362,9 +425,13 @@
           "orig": "0.230–0.377 元/kWh",
           "note": "各省差别大：新疆 0.230、甘肃 0.244、黑龙江 0.2845、广西 0.359、江西 0.377 元/kWh。",
           "low": 31.4,
-          "high": 51.5
+          "high": 51.5,
+          "period_en": "2027 batch, mechanism price",
+          "note_en": "Varies widely by province: Xinjiang 0.230, Gansu 0.244, Heilongjiang 0.2845, Guangxi 0.359, Jiangxi 0.377 CNY/kWh.",
+          "source_en": "Polaris Power Network (via Huxiu)"
         }
-      ]
+      ],
+      "what_en": "The 'guaranteed price' an onshore wind farm can sell at: the winning price in a government auction, or the price in a long-term power purchase agreement (PPA) with a company."
     }
   },
   "news": [

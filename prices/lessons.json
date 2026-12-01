@@ -9,7 +9,14 @@
         "所以 100 €/MWh = 10 ct/kWh（欧分/度）。新闻和招标常用 €/MWh，电费单常用 ct/kWh。",
         "换成人民币：按 1 欧元 ≈ 7.42 元，10 ct/kWh ≈ 0.74 元/度。"
       ],
-      "example": "烧一壶水大约用 0.1 度电。在德国按居民电价 36.2 ct/kWh 算，大约 3.6 欧分；在土耳其按 6.6 ct/kWh 算，不到 1 欧分。"
+      "example": "烧一壶水大约用 0.1 度电。在德国按居民电价 36.2 ct/kWh 算，大约 3.6 欧分；在土耳其按 6.6 ct/kWh 算，不到 1 欧分。",
+      "points_en": [
+        "1 kWh is one unit of electricity (in China called 1 度). 1 MWh (megawatt-hour) = 1,000 kWh.",
+        "So €100/MWh = 10 ct/kWh (euro cents per kWh). News and auctions usually use €/MWh; power bills usually use ct/kWh.",
+        "In Chinese yuan: at €1 ≈ CNY 7.42, 10 ct/kWh ≈ CNY 0.74/kWh."
+      ],
+      "example_en": "Boiling a kettle uses about 0.1 kWh. At Germany's household price of 36.2 ct/kWh that's about 3.6 cents; at Türkiye's 6.6 ct/kWh it's less than 1 cent.",
+      "title_en": "Units: €/MWh · ct/kWh · CNY/kWh"
     },
     {
       "icon": "🧱",
@@ -20,7 +27,13 @@
         "所以批发电价只是其中一部分。2026 年上半年，欧盟居民电费里税费平均占 28.4%（Eurostat）。",
         "工业电价通常比居民低，因为大用户接在高压电网上、电网费更低，而且很多税可以抵扣。"
       ],
-      "example": "好比一碗面：菜市场的面粉和菜是“批发价”，餐厅的房租、服务员是“电网费”，再加上税，就是你付的“零售价”。"
+      "example": "好比一碗面：菜市场的面粉和菜是“批发价”，餐厅的房租、服务员是“电网费”，再加上税，就是你付的“零售价”。",
+      "points_en": [
+        "Household price = the price of the energy itself (wholesale) + grid fees (Netzentgelte) + taxes & levies + the supplier's costs and margin.",
+        "So the wholesale price is only one part. In H1 2026, taxes and levies made up 28.4% of EU household power bills on average (Eurostat).",
+        "Industrial prices are usually lower than household prices: large users connect to the high-voltage grid with lower grid fees, and many taxes can be offset."
+      ],
+      "example_en": "Think of a bowl of noodles: the flour and vegetables from the market are the 'wholesale price', the restaurant's rent and staff are the 'grid fees', and with tax added you get the 'retail price' you pay."
     },
     {
       "icon": "📈",
@@ -31,7 +44,13 @@
         "电厂按成本从低到高排队（风电、光伏最便宜，燃气最贵），满足需求的最后那台电厂的报价，决定所有人的成交价（边际定价 merit order）。",
         "风大、太阳好时，便宜的电够用，价格就低；无风的晚上要靠燃气电厂，价格就高。"
       ],
-      "example": "德国 2026 年 11 月 10 日日均电价 351.48 €/MWh，而 10 月一个大风天只有 13.12 €/MWh，相差约 27 倍。"
+      "example": "德国 2026 年 11 月 10 日日均电价 351.48 €/MWh，而 10 月一个大风天只有 13.12 €/MWh，相差约 27 倍。",
+      "points_en": [
+        "The power exchange sets a price for each time slot one day in advance (the day-ahead market).",
+        "Power plants line up from cheapest to most expensive (wind and solar cheapest, gas most expensive). The bid of the last plant needed to meet demand sets the price everyone gets (merit order / marginal pricing).",
+        "When it's windy and sunny, cheap power is enough and prices are low; on windless evenings gas plants are needed and prices are high."
+      ],
+      "example_en": "Germany's daily average price on 10 Nov 2026 was €351.48/MWh, while on a windy day in October it was only €13.12/MWh, about 27 times lower."
     },
     {
       "icon": "🛡️",
@@ -42,7 +61,13 @@
         "差价合约（CfD）：市场价低于保障价时，补差价给风电场；有的国家在市场价更高时还要退回多出的部分（双向）。",
         "德国 EEG 是“只补不退”（单向市场溢价）；中国的机制电价是“多退少补”的差价结算。"
       ],
-      "example": "假设中标价 50 €/MWh：某月市场价 30，风电场拿 30 + 补 20；市场价 80 时，单向机制下风电场拿 80，双向机制下退回 30。"
+      "example": "假设中标价 50 €/MWh：某月市场价 30，风电场拿 30 + 补 20；市场价 80 时，单向机制下风电场拿 80，双向机制下退回 30。",
+      "points_en": [
+        "Wind farms earn money by selling power, but market prices swing a lot. Government auctions give winning projects a 'guaranteed price' (strike price) so banks are willing to lend.",
+        "Contract for difference (CfD): when the market price is below the strike price, the wind farm is paid the difference; in some countries it must also pay back the excess when the market price is higher (two-sided).",
+        "Germany's EEG only tops up and never claws back (one-sided market premium); China's mechanism price settles the difference both ways."
+      ],
+      "example_en": "Say the strike price is €50/MWh. If the market price one month is 30, the wind farm gets 30 + a 20 top-up. If the market price is 80, it keeps 80 under a one-sided scheme, but pays back 30 under a two-sided scheme."
     },
     {
       "icon": "🌍",
@@ -53,7 +78,13 @@
         "税费和补贴：德国居民电价高，很大部分是电网费和税；土耳其、中国的居民电价受政府管控或补贴。",
         "汇率：土耳其里拉贬值时，换成欧元后的价格会显得更低。看图时注意这是“换算后”的价格。"
       ],
-      "example": "2026 年上半年，德国居民电价 36.2 ct/kWh，土耳其 6.6 ct/kWh，相差 5 倍多；而 10 月批发电价是 169.5 对约 55 €/MWh，约 3 倍。多出来的差距，主要来自电网费、税费和补贴。"
+      "example": "2026 年上半年，德国居民电价 36.2 ct/kWh，土耳其 6.6 ct/kWh，相差 5 倍多；而 10 月批发电价是 169.5 对约 55 €/MWh，约 3 倍。多出来的差距，主要来自电网费、税费和补贴。",
+      "points_en": [
+        "Generation mix: in countries that rely heavily on gas, power prices rise when gas prices rise; countries with lots of hydro and nuclear (e.g. Sweden, France) usually have lower wholesale prices.",
+        "Taxes and subsidies: much of Germany's high household price comes from grid fees and taxes; household prices in Türkiye and China are regulated or subsidized by the government.",
+        "Exchange rates: when the Turkish lira weakens, prices converted into euros look lower. Remember the charts show converted prices."
+      ],
+      "example_en": "In H1 2026, Germany's household price was 36.2 ct/kWh vs Türkiye's 6.6 ct/kWh, more than 5 times higher; but October wholesale prices were 169.5 vs about €55/MWh, about 3 times. The extra gap comes mainly from grid fees, taxes and subsidies."
     },
     {
       "icon": "🏭",
@@ -64,7 +95,13 @@
         "批发电价高、波动大时，企业更愿意签风电购电合同（PPA），新项目需求可能增加。",
         "风电的收入还取决于“什么时候发电”：大风时电价往往低，所以储能、风储混合越来越受关注。"
       ],
-      "example": "德国陆上风电平均中标价从 2025 年 5 月的 6.83 ct/kWh 降到 2026 年 8 月的 4.79 ct/kWh（BDEW），开发商对风机价格和发电量的要求会更紧。"
+      "example": "德国陆上风电平均中标价从 2025 年 5 月的 6.83 ct/kWh 降到 2026 年 8 月的 4.79 ct/kWh（BDEW），开发商对风机价格和发电量的要求会更紧。",
+      "points_en": [
+        "The auction / PPA price caps a wind farm's revenue, and developers work back from it to the turbine price they can accept. The lower the auction price, the harder they push on price.",
+        "When wholesale prices are high and volatile, companies are more willing to sign wind PPAs, which can mean more demand for new projects.",
+        "Wind revenue also depends on when the power is produced: prices are often low when it's windy, so storage and hybrid wind-storage plants are getting more attention."
+      ],
+      "example_en": "Germany's average onshore wind auction price fell from 6.83 ct/kWh in May 2025 to 4.79 ct/kWh in Aug 2026 (BDEW), so developers will be stricter on turbine prices and energy yield."
     }
   ]
 }

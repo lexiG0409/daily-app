@@ -41,6 +41,10 @@
           <button class="icon-btn" id="n-next" aria-label="后一期">›</button>
         </div>
         <div class="brief-sub" id="n-sub">🌬️ 陆上风电 Onshore Wind · 欧洲 · 美国 · 中国</div>
+        <div class="p-lang" id="p-lang" style="display:none">
+          <button data-lang="zh" class="on">中文</button>
+          <button data-lang="en">EN</button>
+        </div>
         <div class="region-filter" id="n-filter"></div>
       </div>
 
@@ -48,7 +52,7 @@
       <div id="p-wrap" style="display:none">
         <div class="card p-card">
           <div class="p-head">
-            <div class="p-title">📊 各国电价对比</div>
+            <div class="p-title" data-zh="📊 各国电价对比" data-en="📊 Prices by country">📊 各国电价对比</div>
             <div class="p-unit" id="p-unit">
               <button data-unit="ct" class="on">ct/kWh</button>
               <button data-unit="mwh">€/MWh</button>
@@ -57,22 +61,22 @@
           <div class="p-types" id="p-types"></div>
           <div class="p-what" id="p-what"></div>
           <div class="p-bars" id="p-bars"></div>
-          <div class="p-tip">点一行可看来源和说明 · 小字是换算成人民币的约数</div>
+          <div class="p-tip" data-zh="点一行可看来源和说明 · 小字是换算成人民币的约数" data-en="Tap a row for source and notes · small text is the approximate price in Chinese yuan (CNY)">点一行可看来源和说明 · 小字是换算成人民币的约数</div>
         </div>
 
         <div class="card p-card">
-          <div class="p-title">🔍 一个国家的四种电价</div>
-          <div class="p-what">同一个国家，从“发电卖出去”到“家里电费单”，价格是怎么一层层变高的。</div>
+          <div class="p-title" data-zh="🔍 一个国家的四种电价" data-en="🔍 Four prices in one country">🔍 一个国家的四种电价</div>
+          <div class="p-what" data-zh="同一个国家，从“发电卖出去”到“家里电费单”，价格是怎么一层层变高的。" data-en="Within one country: how the price builds up layer by layer, from the power plant selling its output to the household bill.">同一个国家，从“发电卖出去”到“家里电费单”，价格是怎么一层层变高的。</div>
           <div class="p-countries" id="p-countries"></div>
           <div class="p-bars" id="p-stack"></div>
         </div>
 
         <div class="card p-card">
-          <div class="p-title">📚 电价小课堂</div>
+          <div class="p-title" data-zh="📚 电价小课堂" data-en="📚 Power price basics">📚 电价小课堂</div>
           <div id="p-lessons"></div>
         </div>
 
-        <div class="p-section-title">📰 本周电价新闻</div>
+        <div class="p-section-title" data-zh="📰 本周电价新闻" data-en="📰 This week's power price news">📰 本周电价新闻</div>
         <div id="p-news" class="list"></div>
         <div class="p-foot" id="p-foot"></div>
       </div>

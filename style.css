@@ -816,7 +816,7 @@ main { padding: 10px 16px; }
 .p-val { width: 76px; flex-shrink: 0; text-align: right; }
 .p-num { font-size: 14px; font-weight: 800; }
 .p-num.muted { color: var(--text-light); }
-.p-cny { font-size: 10px; color: var(--text-light); }
+.p-cny { font-size: 10px; color: var(--text-light); white-space: nowrap; }
 .p-detail { font-size: 12px; line-height: 1.5; color: #7A7684; background: var(--bg); border-radius: 12px; padding: 8px 10px; margin: 2px 0 6px; display: flex; flex-direction: column; gap: 4px; }
 .p-detail .news-src { margin-top: 2px; }
 .p-tip { font-size: 11px; color: var(--text-light); text-align: center; margin-top: 10px; }
@@ -833,3 +833,8 @@ main { padding: 10px 16px; }
 .p-l-example { margin-top: 8px; background: #FBF4DA; border-radius: 12px; padding: 8px 10px; font-size: 13px; line-height: 1.55; }
 .p-section-title { font-size: 16px; font-weight: 800; margin: 6px 4px -4px; }
 .p-foot { font-size: 11px; color: var(--text-light); text-align: center; margin: 4px 8px 0; line-height: 1.5; }
+
+/* 电价页 中文 / EN 切换 */
+.p-lang { display: flex; background: rgba(255,255,255,.55); border-radius: 999px; padding: 3px; margin: 0 auto 4px; width: max-content; }
+.p-lang button { padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; color: var(--text-light); background: transparent; }
+.p-lang button.on { background: var(--blue-text); color: #fff; }

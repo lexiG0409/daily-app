@@ -1452,6 +1452,7 @@ let nRegion = '全部';
 let nData = null;
 const REGIONS = ['全部', '德国', '土耳其', '欧洲', '美国', '中国'];
 const REGION_CLASS = { '德国': 'de', '土耳其': 'tr', '欧洲': 'eu', '美国': 'us', '中国': 'cn' };
+const REGION_EN = { '德国': 'Germany', '土耳其': 'Türkiye', '欧洲': 'Other Europe', '美国': 'US', '中国': 'China' };
 
 async function loadJSON(path) {
   const res = await fetch(path, { cache: 'no-cache' });
@@ -1499,10 +1500,11 @@ function renderBriefing() {
 }
 
 // 一条新闻卡片（风电新闻和电价新闻共用）
-function newsCard(it) {
+function newsCard(it, en) {
     const card = el('article', 'news');
     const head = el('div', 'news-head');
-    head.appendChild(el('span', 'region-tag region-' + (REGION_CLASS[it.region] || 'x'), it.region === '欧洲' ? '欧洲其他' : it.region));
+    const regionName = en ? (REGION_EN[it.region] || it.region) : (it.region === '欧洲' ? '欧洲其他' : it.region);
+    head.appendChild(el('span', 'region-tag region-' + (REGION_CLASS[it.region] || 'x'), regionName));
     if (it.country) head.appendChild(el('span', 'news-country', it.country));
     card.appendChild(head);
 
@@ -1541,13 +1543,13 @@ function newsCard(it) {
 
     // 来源链接
     if (it.url) {
-      const a = el('a', 'news-src', `🔗 ${it.source || '原文'}${it.published ? ' · ' + it.published : ''}`);
+      const a = el('a', 'news-src', `🔗 ${it.source || (en ? 'Source' : '原文')}${it.published ? ' · ' + it.published : ''}`);
       a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
       card.appendChild(a);
     }
 
     // 问 Claude：打字 → 点发送 → 打开 Claude，新闻内容已自动带上
-    card.appendChild(askClaudeBox(it));
+    card.appendChild(askClaudeBox(it, en));
     return card;
 }
 
@@ -1584,13 +1586,13 @@ function openClaude(text) {
   }, 1500);
 }
 
-function askClaudeBox(it) {
+function askClaudeBox(it, en) {
   const box = el('div', 'ask-claude');
   const input = el('textarea', 'ask-input');
   input.rows = 1;
-  input.placeholder = '有疑问？在这里打字…';
+  input.placeholder = en ? 'Any questions? Type here…' : '有疑问？在这里打字…';
   input.oninput = () => { input.style.height = 'auto'; input.style.height = input.scrollHeight + 'px'; };
-  const btn = el('button', 'ask-btn', '问 Claude');
+  const btn = el('button', 'ask-btn', en ? 'Ask Claude' : '问 Claude');
   const tip = el('div', 'ask-tip', '');
   btn.onclick = () => {
     saveBriefPos(); // 先记住看到哪条了，回来时接着看
@@ -1598,7 +1600,7 @@ function askClaudeBox(it) {
     // 同时复制一份：万一 Claude 没自动填好，长按输入框“粘贴”即可
     try { navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {}); } catch (e) {}
     openClaude(text);
-    tip.textContent = '已打开 Claude（内容也已复制，没自动填好就长按粘贴）';
+    tip.textContent = en ? 'Claude opened (text also copied: if it isn\'t filled in, long-press to paste)' : '已打开 Claude（内容也已复制，没自动填好就长按粘贴）';
     input.value = ''; input.style.height = 'auto';
   };
   const row = el('div', 'ask-row');
@@ -1624,7 +1626,8 @@ function setBriefMode(mode) {
   $('n-filter').style.display = isPrice ? 'none' : '';
   $('n-list').style.display = isPrice ? 'none' : '';
   $('p-wrap').style.display = isPrice ? '' : 'none';
-  $('n-sub').textContent = isPrice ? '⚡ 电价周报 Power prices · 每周一更新' : '🌬️ 陆上风电 Onshore Wind · 欧洲 · 美国 · 中国';
+  $('p-lang').style.display = isPrice ? '' : 'none';
+  $('n-sub').textContent = isPrice ? pT('⚡ 电价周报 Power prices · 每周一更新', '⚡ Weekly power prices · updated every Monday') : '🌬️ 陆上风电 Onshore Wind · 欧洲 · 美国 · 中国';
   if (isPrice) {
     $('n-empty').style.display = 'none';
     if (pData) renderPrices(); else loadPrices(0);
@@ -1645,13 +1648,39 @@ let pType = 'household';
 let pUnit = 'ct';
 let pCountry = 'DE';
 let pOpen = '';           // 展开说明的那一行
+let pLang = 'zh';         // 电价页语言：zh 中文 / en 英文
 try {
+  pLang = localStorage.getItem('p-lang') === 'en' ? 'en' : 'zh';
   pType = localStorage.getItem('p-type') || pType;
   pUnit = localStorage.getItem('p-unit') || pUnit;
   pCountry = localStorage.getItem('p-country') || pCountry;
 } catch (e) {}
 const P_TYPES = ['wholesale', 'household', 'industrial', 'auction'];
 const P_COLOR = { wholesale: 'w', household: 'h', industrial: 'i', auction: 'a' };
+// 按钮上用的英文短名（数据里的 en 名字比较长）
+const P_TYPE_EN = { wholesale: 'Wholesale', household: 'Household', industrial: 'Industrial', auction: 'Wind auction / PPA' };
+const COUNTRY_SHORT_EN = { US: 'USA' };
+const pCountryName = c => pEn() ? (COUNTRY_SHORT_EN[c.code] || c.en || c.zh) : c.zh;
+const MONTHS_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const WEEKDAYS_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+// 中英切换：pT('中文', 'English') 按当前语言选一个；英文缺了就退回中文
+const pEn = () => pLang === 'en';
+function pT(zh, en) { return pEn() && en ? en : zh; }
+function pDayLabel(s) {
+  if (!pEn()) return dayLabel(s);
+  const d = parseDate(s);
+  return `${WEEKDAYS_EN[d.getDay()]}, ${d.getDate()} ${MONTHS_EN[d.getMonth()]}`;
+}
+
+// 语言开关
+document.querySelectorAll('#p-lang button').forEach(b => {
+  b.onclick = () => {
+    pLang = b.dataset.lang;
+    pSave('p-lang', pLang);
+    setBriefMode('price');
+  };
+});
 
 async function loadPrices(pos) {
   try {
@@ -1681,7 +1710,9 @@ function pFmt(v) {
 function pUnitLabel() { return pUnit === 'ct' ? 'ct/kWh' : '€/MWh'; }
 function pYuan(v) {
   const r = pData && pData.fx && pData.fx.CNY;
-  return r ? `≈${(v / 1000 * r).toFixed(2)}元/度` : '';
+  if (!r) return '';
+  const y = (v / 1000 * r).toFixed(2);
+  return pEn() ? `≈ CNY ${y}/kWh` : `≈${y}元/度`;
 }
 function pTop(it) { return it.value != null ? it.value : (it.high != null ? it.high : -1); }
 
@@ -1704,10 +1735,10 @@ function pRow(label, it, max, color, key) {
     fill.style.width = Math.max(2, (it.high - it.low) / max * 100) + '%';
     track.appendChild(fill);
     valBox.appendChild(el('div', 'p-num', `${pFmt(it.low)}–${pFmt(it.high)}`));
-    valBox.appendChild(el('div', 'p-cny', '各地不同'));
+    valBox.appendChild(el('div', 'p-cny', pT('各地不同', 'varies by region')));
   } else {
     track.classList.add('p-empty');
-    track.appendChild(el('span', 'p-none', '暂无可比数据'));
+    track.appendChild(el('span', 'p-none', pT('暂无可比数据', 'No comparable data')));
     valBox.appendChild(el('div', 'p-num muted', '—'));
   }
   main.appendChild(track);
@@ -1717,12 +1748,12 @@ function pRow(label, it, max, color, key) {
   if (it) {
     const det = el('div', 'p-detail');
     const bits = [];
-    if (it.period && it.period !== '—') bits.push(it.period);
-    if (it.orig) bits.push('原始数据 ' + it.orig);
+    if (it.period && it.period !== '—') bits.push(pT(it.period, it.period_en));
+    if (it.orig) bits.push(pT('原始数据 ', 'Original: ') + it.orig);
     if (bits.length) det.appendChild(el('div', '', bits.join(' · ')));
-    if (it.note) det.appendChild(el('div', '', it.note));
+    if (it.note) det.appendChild(el('div', '', pT(it.note, it.note_en)));
     if (it.url) {
-      const a = el('a', 'news-src', '🔗 ' + (it.source || '来源'));
+      const a = el('a', 'news-src', '🔗 ' + (pT(it.source, it.source_en) || pT('来源', 'Source')));
       a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
       det.appendChild(a);
     }
@@ -1736,11 +1767,15 @@ function pRow(label, it, max, color, key) {
 function renderPrices() {
   $('n-prev').style.visibility = pPos < pIndex.length - 1 ? 'visible' : 'hidden';
   $('n-next').style.visibility = pPos > 0 ? 'visible' : 'hidden';
-  $('n-date').textContent = pData ? '电价周报 · ' + dayLabel(pData.date) : '电价周报';
+  // 语言开关 + 页面上固定的文字
+  document.querySelectorAll('#p-lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === pLang));
+  document.querySelectorAll('#p-wrap [data-zh]').forEach(e => { e.textContent = pT(e.dataset.zh, e.dataset.en); });
+  const title = pT('电价周报', 'Power prices');
+  $('n-date').textContent = pData ? title + ' · ' + pDayLabel(pData.date) : title;
   if (!pData) {
     $('p-wrap').style.display = 'none';
     $('n-empty').style.display = '';
-    $('n-empty-text').innerHTML = '电价周报还没到～<br>每周一早上更新';
+    $('n-empty-text').innerHTML = pT('电价周报还没到～<br>每周一早上更新', 'This week\'s prices aren\'t here yet～<br>Updated every Monday morning');
     return;
   }
   $('p-wrap').style.display = '';
@@ -1762,12 +1797,14 @@ function renderPrices() {
   types.innerHTML = '';
   P_TYPES.forEach(t => {
     if (!S[t]) return;
-    const b = el('button', (t === pType ? 'on ' : '') + 'c-' + P_COLOR[t], S[t].zh);
+    const b = el('button', (t === pType ? 'on ' : '') + 'c-' + P_COLOR[t], pT(S[t].zh, P_TYPE_EN[t]));
     b.onclick = () => { pType = t; pOpen = ''; pSave('p-type', t); renderPrices(); };
     types.appendChild(b);
   });
   const s = S[pType];
-  $('p-what').textContent = `${s.en}｜${s.what}（单位 ${pUnitLabel()}）`;
+  $('p-what').textContent = pEn()
+    ? `${s.en}: ${s.what_en || s.what} (unit: ${pUnitLabel()})`
+    : `${s.en}｜${s.what}（单位 ${pUnitLabel()}）`;
 
   // 各国对比
   const bars = $('p-bars');
@@ -1775,15 +1812,15 @@ function renderPrices() {
   const items = s.items.slice().sort((a, b) => pTop(b) - pTop(a));
   const max = Math.max(...items.map(pTop), 1);
   items.forEach(it => {
-    const c = C[it.code] || { flag: '', zh: it.code };
-    bars.appendChild(pRow(`${c.flag} ${c.zh}`, it, max, P_COLOR[pType], 'c-' + it.code));
+    const c = C[it.code] || { flag: '', zh: it.code, code: it.code };
+    bars.appendChild(pRow(`${c.flag} ${pCountryName(c)}`, it, max, P_COLOR[pType], 'c-' + it.code));
   });
 
   // 一个国家的四种电价
   const cs = $('p-countries');
   cs.innerHTML = '';
   pData.countries.forEach(c => {
-    const b = el('button', c.code === pCountry ? 'on' : '', `${c.flag} ${c.zh}`);
+    const b = el('button', c.code === pCountry ? 'on' : '', `${c.flag} ${pCountryName(c)}`);
     b.onclick = () => { pCountry = c.code; pOpen = ''; pSave('p-country', c.code); renderPrices(); };
     cs.appendChild(b);
   });
@@ -1793,7 +1830,7 @@ function renderPrices() {
   const smax = Math.max(...rows.map(r => r[1] ? pTop(r[1]) : 0), 1);
   ['auction', 'wholesale', 'industrial', 'household'].forEach(t => {
     const r = rows.find(x => x[0] === t);
-    if (r) stack.appendChild(pRow(t === 'auction' ? '风电中标' : S[t].zh, r[1], smax, P_COLOR[t], 's-' + t));
+    if (r) stack.appendChild(pRow(t === 'auction' ? pT('风电中标', 'Wind auction') : pT(S[t].zh, P_TYPE_EN[t]), r[1], smax, P_COLOR[t], 's-' + t));
   });
 
   // 小课堂
@@ -1804,25 +1841,31 @@ function renderPrices() {
     d.className = 'p-lesson';
     const sum = document.createElement('summary');
     sum.appendChild(el('span', 'p-l-icon', l.icon || '📘'));
-    const t = el('span', 'p-l-title', l.title);
-    t.appendChild(el('span', 'p-l-en', l.en || ''));
+    // 英文模式：英文副标题当主标题，不再重复
+    const t = el('span', 'p-l-title', pEn() && (l.title_en || l.en) ? (l.title_en || l.en) : l.title);
+    if (!pEn()) t.appendChild(el('span', 'p-l-en', l.en || ''));
     sum.appendChild(t);
     d.appendChild(sum);
     const ul = el('ul', 'p-l-points');
-    (l.points || []).forEach(p => ul.appendChild(el('li', '', p)));
+    const pts = pEn() && l.points_en ? l.points_en : (l.points || []);
+    pts.forEach(p => ul.appendChild(el('li', '', p)));
     d.appendChild(ul);
-    if (l.example) d.appendChild(el('div', 'p-l-example', '🌰 举个例子：' + l.example));
+    const ex = pT(l.example, l.example_en);
+    if (ex) d.appendChild(el('div', 'p-l-example', pT('🌰 举个例子：', '🌰 Example: ') + ex));
     ls.appendChild(d);
   });
 
   // 电价新闻
   const nl = $('p-news');
   nl.innerHTML = '';
-  (pData.news || []).forEach(it => nl.appendChild(newsCard(it)));
-  if (!(pData.news || []).length) nl.appendChild(el('div', 'p-what', '这周没有大的电价新闻'));
+  // 新闻本身一直是中英对照
+  (pData.news || []).forEach(it => nl.appendChild(newsCard(it, pEn())));
+  if (!(pData.news || []).length) nl.appendChild(el('div', 'p-what', pT('这周没有大的电价新闻', 'No major power price news this week')));
 
   const fx = pData.fx;
-  $('p-foot').textContent = fx ? `汇率：1 欧元 = ${fx.USD} 美元 = ${fx.CNY} 元 = ${fx.TRY} 里拉（${fx.date}，${fx.source}）` : '';
+  $('p-foot').textContent = !fx ? '' : pEn()
+    ? `Exchange rates: €1 = $${fx.USD} = CNY ${fx.CNY} = TRY ${fx.TRY} (${fx.date}, ${fx.source})`
+    : `汇率：1 欧元 = ${fx.USD} 美元 = ${fx.CNY} 元 = ${fx.TRY} 里拉（${fx.date}，${fx.source}）`;
 }
 
 
@@ -1902,7 +1945,7 @@ async function restoreBriefPos() {
 }
 
 
-const APP_VERSION = 'v42';
+const APP_VERSION = 'v43';
 
 // ================================
 // 启动
