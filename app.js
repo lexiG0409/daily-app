@@ -1492,7 +1492,7 @@ function renderBriefing() {
   const list = $('n-list');
   list.innerHTML = '';
   const items = nData ? nData.items.filter(i => nRegion === '全部' || i.region === nRegion) : [];
-  items.forEach(it => list.appendChild(newsCard(it)));
+  items.forEach((it, i) => { const c = newsCard(it); c.dataset.i = i; list.appendChild(c); });
 
   $('n-empty').style.display = items.length ? 'none' : '';
   $('n-empty-text').innerHTML = nData ? '这个地区今天没有大新闻' : '早报还没到～<br>工作日早上 6 点前更新';
@@ -1573,6 +1573,7 @@ function askClaudeBox(it) {
   const btn = el('button', 'ask-btn', '问 Claude');
   const tip = el('div', 'ask-tip', '');
   btn.onclick = () => {
+    saveBriefPos(); // 先记住看到哪条了，回来时接着看
     const text = claudePrompt(it, input.value.trim());
     // 同时复制一份：万一 Claude 没自动填好，长按输入框“粘贴”即可
     try { navigator.clipboard && navigator.clipboard.writeText(text); } catch (e) {}
@@ -1805,7 +1806,83 @@ function renderPrices() {
 }
 
 
-const APP_VERSION = 'v40';
+// ================================
+// 记住早报看到哪里了
+// iPhone 从别的 app（比如 Claude）切回来时，有时会把整个 app 重新打开，
+// 以前就会跳回第一条新闻。现在离开前记下位置，重新打开后自动回到原处。
+// ================================
+const BRIEF_POS_KEY = 'daily.briefPos';
+const BRIEF_POS_TTL = 3 * 60 * 60 * 1000; // 3 小时内回来才恢复；隔天打开还是从第一条开始
+
+function briefingVisible() {
+  return $('page-briefing').classList.contains('active');
+}
+
+function saveBriefPos() {
+  if (!briefingVisible()) return;
+  // 找到屏幕最上方正在看的那条新闻，记下它是第几条、往下滚了多少
+  let anchor = -1, offset = 0;
+  if (nMode === 'wind') {
+    const cards = $('n-list').querySelectorAll('.news');
+    for (const c of cards) {
+      const r = c.getBoundingClientRect();
+      if (r.bottom > 80) { anchor = +c.dataset.i; offset = Math.round(-r.top); break; }
+    }
+  }
+  const state = {
+    t: Date.now(), mode: nMode, region: nRegion,
+    date: nIndex[nPos] || null, anchor, offset, y: Math.round(window.scrollY)
+  };
+  try { localStorage.setItem(BRIEF_POS_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+function readBriefPos() {
+  try {
+    const s = JSON.parse(localStorage.getItem(BRIEF_POS_KEY) || 'null');
+    if (s && Date.now() - s.t < BRIEF_POS_TTL) return s;
+  } catch (e) {}
+  return null;
+}
+
+// 离开 app（切去 Claude、回主屏幕）时记一下；滚动时也顺手记（不会卡）
+document.addEventListener('visibilitychange', () => { if (document.hidden) saveBriefPos(); });
+window.addEventListener('pagehide', saveBriefPos);
+let briefSaveTimer = null;
+window.addEventListener('scroll', () => {
+  clearTimeout(briefSaveTimer);
+  briefSaveTimer = setTimeout(saveBriefPos, 400);
+}, { passive: true });
+
+// 重新打开时：回到同一期、同一个地区、同一条新闻
+async function restoreBriefPos() {
+  const s = readBriefPos();
+  if (!s || !briefingVisible()) { await loadBriefing(0); return; }
+  if (s.region && REGIONS.includes(s.region)) nRegion = s.region;
+  // 先拿到期数列表，找到上次看的那一期
+  let pos = 0;
+  try {
+    if (!nIndex.length) {
+      const idx = await loadJSON('briefing/index.json');
+      nIndex = (idx.dates || []).slice().sort().reverse();
+    }
+    const i = nIndex.indexOf(s.date);
+    if (i >= 0) pos = i;
+  } catch (e) {}
+  await loadBriefing(pos);
+  if (s.mode === 'price') {
+    setBriefMode('price');
+    requestAnimationFrame(() => window.scrollTo(0, s.y || 0));
+    return;
+  }
+  requestAnimationFrame(() => {
+    const card = s.anchor >= 0 && $('n-list').querySelector(`.news[data-i="${s.anchor}"]`);
+    if (card) window.scrollTo(0, card.getBoundingClientRect().top + window.scrollY + (s.offset || 0));
+    else window.scrollTo(0, s.y || 0);
+  });
+}
+
+
+const APP_VERSION = 'v41';
 
 // ================================
 // 启动
@@ -1815,7 +1892,7 @@ $('app-version').textContent = 'Daily ' + APP_VERSION;
 renderTodos();
 renderBudget();
 renderFitness();
-loadBriefing(0);
+restoreBriefPos(); // 以前是 loadBriefing(0)：总是从第一条开始
 fetchRates(); // 顺手更新一次汇率（没网也没关系）
 
 // 离线可用
