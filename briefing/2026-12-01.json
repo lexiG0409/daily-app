@@ -1,0 +1,722 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:55:04+01:00",
+  "items": [
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Coalition strikes deal on EEG reform and grid package, with a southern quota and a 4% lease cap",
+        "zh": "联盟党与社民党就EEG改革和电网包达成一致：设南部配额、租金上限4%"
+      },
+      "sentences": [
+        {
+          "en": "The CDU/CSU and SPD parliamentary groups agreed on 30 November on the disputed EEG reform and grid connection package, according to a joint letter from their deputy leaders.",
+          "zh": "据两党议会党团副主席的联名信，联盟党与社民党议会党团于11月30日就存在争议的EEG改革和并网一揽子方案达成一致。"
+        },
+        {
+          "en": "For wind, a new 'south quota' is meant to push build-out in southern Germany, and lease payments for subsidised turbines are to be capped at 4% of calculated annual revenue.",
+          "zh": "风电方面，新设“南部配额”以推动德国南部装机，并将享受补贴机组的土地租金上限定为测算年收入的4%。"
+        },
+        {
+          "en": "Instead of the minister's plan to drop curtailment compensation in congested areas, new plants will get a capped feed-in capacity, which in heavily congested regions applies for an extra seven years while grid operators expand the grid; EU state-aid approval is still needed to avoid a funding gap from January 2027.",
+          "zh": "经济部长原计划在拥堵地区取消弃风补偿，折中方案改为限制新电站的最大上网容量，在严重拥堵地区额外适用七年，期间电网运营商须完成扩建；方案仍需欧盟国家援助审批，否则2027年1月起新项目将出现补贴空档。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The deal removes the biggest revenue risk the industry feared—uncompensated curtailment—but replaces it with capacity caps that will reduce yields at grid-constrained sites.",
+          "zh": "该协议消除了行业最担心的无补偿弃风风险，但代之以上网容量限制，电网受限场址的发电收益将因此下降。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a south quota favours low-wind, large-rotor turbines and could shift order mix toward Baden-Württemberg and Bavaria, while capacity caps may push developers to ask for derated or storage-ready configurations.",
+          "zh": "对整机商而言，南部配额利好低风速大叶轮机型，订单结构可能向巴符州和巴伐利亚倾斜；而上网容量限制可能促使开发商要求降容运行或预留储能接口的配置。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the Bundestag committee and readings planned for 9–11 December and the 18 December Bundesrat session, and wait for the detailed text before re-pricing offers.",
+          "zh": "跟踪12月9–11日联邦议院委员会及二三读、12月18日联邦参议院会议，待细则文本出台后再调整报价。"
+        },
+        {
+          "en": "Contact customers with projects in congested northern grid areas to discuss how capped connection capacity changes their turbine choice and delivery timing.",
+          "zh": "联系在北部电网拥堵地区有项目的客户，讨论上网容量受限对其机型选择和交付时间的影响。"
+        },
+        {
+          "en": "Review contracts for clauses linking turbine call-offs to tariff award or state-aid approval, in case the funding gap from January 2027 materialises.",
+          "zh": "检查合同中将机组提货与电价中标或国家援助批准挂钩的条款，以防2027年1月起出现补贴空档。"
+        }
+      ],
+      "source": "taz (dpa/rtr)",
+      "url": "https://taz.de/Einigung-bei-Energiegesetzen/!6234728/",
+      "published": "2026-11-30"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "House Rules Committee clears permitting bill BAAJA with no amendments; floor vote expected 1 December",
+        "zh": "众议院规则委员会无修正通过许可改革法案BAAJA，预计12月1日全院表决"
+      },
+      "sentences": [
+        {
+          "en": "After an hours-long hearing on 30 November, the House Rules Committee advanced the Bipartisan American Affordability and Jobs Act and rejected every proposed amendment, including two from Rep. Chip Roy.",
+          "zh": "经过11月30日长达数小时的听证，众议院规则委员会推进《两党美国可负担性与就业法案》（BAAJA），否决了包括众议员Chip Roy两项修正案在内的全部修正提案。"
+        },
+        {
+          "en": "A rule vote and final passage were expected as early as Tuesday afternoon, 1 December; the Senate passed the bill 62-33 on 19 November.",
+          "zh": "规则表决和最终表决最早预计在12月1日（周二）下午进行；参议院已于11月19日以62比33通过该法案。"
+        },
+        {
+          "en": "According to State Capital Lobbyist, the bill bars agencies from revoking permits in effect as of 6 November 2026 for fully permitted projects and lets developers sue over bad-faith delays targeting project types such as wind.",
+          "zh": "据State Capital Lobbyist介绍，法案禁止监管机构撤销截至2026年11月6日已生效的完整许可，并允许开发商就针对风电等项目类型的恶意拖延提起诉讼。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "If passed unchanged, the bill would give onshore wind developers legal protection against permit revocation, though Clean Air Task Force notes national-security and emergency exceptions could still be used against wind.",
+          "zh": "若原样通过，法案将为陆上风电开发商提供防止许可被撤销的法律保障，但清洁空气工作组指出，国家安全和紧急情况例外条款仍可能被用来针对风电。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, firmer permits would reduce the risk of stranded turbine orders and could unlock delayed US onshore orders in 2027, but the national-security carve-out keeps Pentagon reviews a key bottleneck.",
+          "zh": "对整机商而言，许可更稳定将降低已签订单搁浅的风险，并可能在2027年释放被推迟的美国陆上订单，但国家安全例外意味着五角大楼审查仍是关键瓶颈。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Confirm the House result on 1–2 December; any text change sends the bill back to the Senate, and it dies if not passed by 3 January 2027.",
+          "zh": "12月1–2日确认众议院表决结果；文本如有改动须退回参议院，且须在2027年1月3日前通过，否则失效。"
+        },
+        {
+          "en": "Ask US customers which projects in their pipeline already hold all permits as of 6 November, as these would gain the strongest protection.",
+          "zh": "询问美国客户哪些项目截至11月6日已取得全部许可，这些项目将获得最强保护。"
+        }
+      ],
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4818290/vote-denied-chip-roy-amendment-permitting-bill/",
+      "published": "2026-11-30"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "BWE warns the 1 February 2027 onshore auction may not take place",
+        "zh": "德国风能协会警告：2027年2月1日陆上风电招标可能无法举行"
+      },
+      "sentences": [
+        {
+          "en": "According to a BWE policy briefing reported by top agrar, the Bundestag must decide by 11 December for the Bundesrat to act on 18 December, but EU state-aid approval will likely come only afterwards.",
+          "zh": "据top agrar报道的德国风能协会（BWE）政策简报，联邦议院须在12月11日前表决，联邦参议院才能在12月18日审议，但欧盟国家援助批准可能更晚。"
+        },
+        {
+          "en": "The BWE therefore expects the 1 February 2027 onshore round probably cannot be held without approval; the draft shifts its volume to the May and November rounds, while the BWE wants it spread over several rounds.",
+          "zh": "因此BWE预计，若届时未获批准，2027年2月1日陆上招标很可能无法举行；草案将该轮容量转移到5月和11月，BWE则希望分摊到多轮。"
+        },
+        {
+          "en": "The ministry cites savings of 0.19 ct/kWh from the lease cap, while the BWE estimates cost increases of up to 0.6 ct/kWh at grid-constrained sites.",
+          "zh": "经济部称租金上限可节省0.19欧分/千瓦时，而BWE估计在电网受限场址成本最多将上升0.6欧分/千瓦时。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A skipped February round would bunch awards into later 2027 rounds and could lift bid prices where grid caps cut yields.",
+          "zh": "若2月招标取消，中标量将集中到2027年后续轮次，在上网容量限制降低发电量的场址可能推高投标电价。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a gap in awards would delay firm orders from February-round bidders by several months and risk uneven factory loading in the second half of 2027.",
+          "zh": "对整机商而言，中标空档将使原计划参与2月招标的客户的确定订单推迟数月，2027年下半年工厂负荷可能出现波动。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Identify customers planning to bid on 1 February and agree how reservation agreements and price validity will be extended if the round slips.",
+          "zh": "梳理计划参加2月1日招标的客户，约定若招标推迟，机组预留协议和报价有效期如何延长。"
+        },
+        {
+          "en": "Watch for a BNetzA notice on the February round and for the Commission's state-aid decision.",
+          "zh": "关注联邦网络局关于2月招标的公告以及欧盟委员会的国家援助决定。"
+        }
+      ],
+      "source": "top agrar",
+      "url": "https://www.topagrar.com/energie/news/eeg-und-netzpaket-ist-der-zeitplan-bis-jahresende-noch-realistisch-20031664.html",
+      "published": "2026-11-28"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Qinghai 2027 mechanism-price auction: wind clears at the 0.24 yuan/kWh cap with only about 42% uptake",
+        "zh": "青海2027年机制电价竞价：风电以0.24元/千瓦时上限出清，申报仅约42%"
+      },
+      "sentences": [
+        {
+          "en": "Results published on 30 November show Qinghai's 2027 wind mechanism price at 0.24 yuan/kWh, equal to the cap.",
+          "zh": "11月30日公布的结果显示，青海2027年风电机制电价为0.24元/千瓦时，与上限持平。"
+        },
+        {
+          "en": "Wind was awarded 435 million kWh across three projects out of 1.044 billion kWh available, about 42%, according to Sohu.",
+          "zh": "据搜狐报道，风电共3个项目入选，机制电量4.35亿千瓦时，而可供电量为10.44亿千瓦时，使用率约42%。"
+        },
+        {
+          "en": "Combined wind and solar mechanism volume fell by more than 62% from the previous round, while prices were roughly flat.",
+          "zh": "风光合计机制电量较上一轮下降逾62%，价格基本持平。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Low participation at the price cap suggests the mechanism price is too thin for many projects in Qinghai, where curtailment and low power prices already weigh on returns.",
+          "zh": "在上限价格下仍参与度低，说明对青海许多项目而言机制电价偏低，当地弃风和低电价已压制收益。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, weak uptake signals slower new-project starts in northwest provinces, so order flow may lean more on the large bases and on central SOE framework tenders.",
+          "zh": "对整机商而言，参与度低意味着西北省份新项目开工放缓，订单可能更多依赖大基地和央企框架集采。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Compare Qinghai's outcome with other provinces' 2027 mechanism auctions to see where project economics still support new turbine purchases.",
+          "zh": "将青海结果与其他省份2027年机制电价竞价对比，判断哪些地区的项目经济性仍支撑新增风机采购。"
+        },
+        {
+          "en": "Ask Qinghai developers whether projects outside the mechanism will still proceed on market-only revenue, and adjust delivery schedules accordingly.",
+          "zh": "询问青海开发商未入选机制的项目是否仍会以纯市场化收益推进，并据此调整交付计划。"
+        }
+      ],
+      "source": "Sohu",
+      "url": "https://sohu.com/a/1108456339_703050",
+      "published": "2026-11-30"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "YEKA RES-2026: Metgün's 320 MW Sivas award approved, contract signing set for 29 December",
+        "zh": "YEKA RES-2026：Metgün锡瓦斯320兆瓦项目获批，定于12月29日签约"
+      },
+      "sentences": [
+        {
+          "en": "Türkiye's energy ministry approved Metgün Enerji's win of the R26-Sivas site, with 320 MWe of grid capacity, by ministerial order on 25 November.",
+          "zh": "土耳其能源部于11月25日以部长令批准Metgün Enerji中标R26-锡瓦斯场址，并网容量320兆瓦。"
+        },
+        {
+          "en": "Metgün bid a contribution fee of €30,000 per MW and is invited to sign the YEKA usage-rights contract on 29 December 2026, according to Yeşil Rüzgar.",
+          "zh": "据Yeşil Rüzgar报道，Metgün的贡献费报价为每兆瓦3万欧元，并受邀于2026年12月29日签署YEKA使用权合同。"
+        },
+        {
+          "en": "The Sivas site is the largest of the seven YEKA RES-2026 competitions, which together cover 1,500 MWe.",
+          "zh": "锡瓦斯是YEKA RES-2026七个竞标场址中最大的一个，七个场址合计1,500兆瓦。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Formal approval moves the 2026 YEKA round from bid results to contracts, which starts the clock on site measurement, permitting and turbine selection.",
+          "zh": "正式批准使2026年YEKA从竞标结果阶段进入签约阶段，测风、许可和机型选择的时间表随之启动。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a 320 MW single site is one of the larger onshore packages in Türkiye's pipeline, and YEKA local-content rules favour suppliers with Turkish blade or tower production.",
+          "zh": "对整机商而言，320兆瓦单一场址是土耳其陆上储备中较大的项目包，YEKA本地化要求有利于在土耳其有叶片或塔筒产能的供应商。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact Metgün before the 29 December signing to position for turbine pre-selection and wind-measurement support.",
+          "zh": "在12月29日签约前联系Metgün，争取进入机型预选并提供测风支持。"
+        },
+        {
+          "en": "Check whether the other six YEKA RES-2026 winners have received ministerial approval and when they sign.",
+          "zh": "核实其余六个YEKA RES-2026中标方是否已获部长批准及签约时间。"
+        }
+      ],
+      "source": "Yeşil Rüzgar",
+      "url": "https://yesilruzgar.com/yeka-res-2026-sivas-metgun-enerji-sozlesme/",
+      "published": "2026-11-26"
+    },
+    {
+      "region": "欧洲",
+      "country": "英国 United Kingdom",
+      "title": {
+        "en": "Statkraft buys 225 MW Clash Gour onshore project in Scotland from EDF",
+        "zh": "Statkraft从EDF收购苏格兰225兆瓦Clash Gour陆上风电项目"
+      },
+      "sentences": [
+        {
+          "en": "Statkraft has acquired the 225 MW Clash Gour onshore wind project near Forres in Moray from EDF Power Solutions UK, for an undisclosed price.",
+          "zh": "Statkraft从EDF Power Solutions UK收购位于马里郡福里斯附近的225兆瓦Clash Gour陆上风电项目，价格未披露。"
+        },
+        {
+          "en": "The unbuilt project is planned with 48 turbines up to 180 m tip height and holds a CfD for 168.8 MW won in Allocation Round 5 in 2023.",
+          "zh": "该项目尚未建设，规划48台叶尖高度最高180米的风机，并持有2023年第五轮差价合约（CfD）分配的168.8兆瓦容量。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A CfD-backed, consented project is a rare de-risked asset in UK onshore wind, and the deal shows utilities consolidating ready-to-build pipelines ahead of AR8 bidding in December.",
+          "zh": "持有CfD且已获批的项目在英国陆上风电中属于少见的低风险资产，此次交易显示公用事业公司正在12月AR8投标前整合可开工项目。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a change of owner usually reopens turbine selection, and a 48-turbine, 180 m tip-height project is a sizeable UK onshore order opportunity.",
+          "zh": "对整机商而言，业主变更通常会重新开启机型选择，48台、叶尖高180米的项目是英国陆上市场规模可观的订单机会。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact Statkraft UK to learn whether turbine procurement for Clash Gour will be retendered and on what timeline.",
+          "zh": "联系Statkraft英国团队，了解Clash Gour是否会重新招标风机及时间表。"
+        },
+        {
+          "en": "Check whether the 180 m tip-height limit fits your current platform and rotor options before bidding.",
+          "zh": "投标前核实180米叶尖高度限制是否与本公司现有平台和叶轮选项匹配。"
+        }
+      ],
+      "source": "Energy Infrastructure Market News",
+      "url": "https://einfews.energyinfra.market/post/statkraft-acquires-225-mw-clash-gour-wind-farm-from-edf-power-solutions-in-scotland",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Four Guangxi cities publish 2.37 GW of new-energy allocations, at least 1.72 GW onshore wind",
+        "zh": "广西四市公布237万千瓦新能源配置结果，其中陆上风电至少172万千瓦"
+      },
+      "sentences": [
+        {
+          "en": "Liuzhou, Laibin, Hezhou and Beihai published allocation results totalling 2.37 GW between 26 and 28 November, according to a Sina report citing Fengmang Energy.",
+          "zh": "据新浪转载风芒能源报道，柳州、来宾、贺州、北海四市于11月26–28日公布新能源配置结果，合计237万千瓦。"
+        },
+        {
+          "en": "Liuzhou awarded 11 onshore wind projects of 1,150 MW, with Gotion High-Tech and CSSC Technology leading, and Laibin awarded six onshore wind projects of 570 MW to owners including Envision, SPIC and China Resources.",
+          "zh": "柳州配置11个陆上风电项目共115万千瓦，国轩高科和中船科技领先；来宾配置6个陆上风电项目共57万千瓦，业主包括远景、国家电投和华润等。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The appearance of a battery maker and a shipbuilding group among leading winners shows that industrial investment pledges increasingly drive provincial resource allocation.",
+          "zh": "电池企业和船舶集团位列主要获配方，说明产业投资承诺日益主导省级资源配置。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, owners that are themselves turbine makers or have industrial ties, such as Envision and CSSC, are likely to keep turbines in-house, which narrows the open market in Guangxi.",
+          "zh": "对整机商而言，远景、中船等自身即为整机商或有产业关联的业主很可能自用机组，广西公开市场空间因此收窄。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Map which Liuzhou and Laibin projects belong to owners without their own turbine brand, and contact them early on mountain-site low-wind models.",
+          "zh": "梳理柳州、来宾项目中没有自有风机品牌的业主，尽早对接山地低风速机型。"
+        },
+        {
+          "en": "Watch for the turbine tenders that follow these allocations in the first half of 2027.",
+          "zh": "关注这些配置项目在2027年上半年启动的风机招标。"
+        }
+      ],
+      "source": "Sina (Fengmang Energy)",
+      "url": "https://k.sina.cn/article_5953466437_162dab0450670bj1jg.html",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Germany has nearly 54 GW of onshore wind permitted or awarded but only 4.4 GW built by October",
+        "zh": "德国近54吉瓦陆上风电已获批或中标，但1–10月仅投运4.4吉瓦"
+      },
+      "sentences": [
+        {
+          "en": "Citing BWE and official data, ERNEUERBARE ENERGIEN reports more than 24 GW from 3,880 permitted turbines without an award, plus 29.7 GW awarded but not yet built.",
+          "zh": "《ERNEUERBARE ENERGIEN》援引BWE及官方数据称，3,880台已获许可但未中标的机组超过24吉瓦，另有29.7吉瓦已中标但尚未建成。"
+        },
+        {
+          "en": "Only 4.4 GW was commissioned by the end of October 2026, about 9% more than the 4.05 GW a year earlier, far below the BWE's 8 GW forecast for 2026.",
+          "zh": "截至2026年10月底仅投运4.4吉瓦，比去年同期的4.05吉瓦增长约9%，远低于BWE对2026年8吉瓦的预测。"
+        },
+        {
+          "en": "The BWE says about 800 bridge structures are at least partly closed to heavy transport.",
+          "zh": "BWE表示，约800座桥梁构筑物至少部分禁止重型运输。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The gap between permits and installations shows that logistics and grid, not approvals, are now the main brake on German onshore growth.",
+          "zh": "许可与装机之间的差距表明，制约德国陆上风电增长的主要因素已从审批转为物流和电网。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a large awarded backlog means strong order intake but heavy delivery risk: transport bans and delays can push revenue recognition and tie up working capital.",
+          "zh": "对整机商而言，大量已中标储备意味着订单充足，但交付风险高：运输禁令和延误会推迟收入确认并占用营运资金。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Review route surveys and transport permits for 2027 deliveries, especially for long blades and heavy nacelles.",
+          "zh": "复核2027年交付项目的运输路线勘察和运输许可，特别是长叶片和重型机舱。"
+        },
+        {
+          "en": "Check contract terms on who bears costs and schedule risk from bridge closures and detours.",
+          "zh": "检查合同中由桥梁封闭和绕行引发的成本和工期风险由谁承担。"
+        }
+      ],
+      "source": "ERNEUERBARE ENERGIEN",
+      "url": "https://www.erneuerbareenergien.de/energiemarkt/energierecht/50-gigawatt-windkraft-fuer-gruene-elektrifizierung-genehmigt-doch-der-ausbau-bleibt",
+      "published": "2026-11-28"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Pentagon has cleared about 41 of roughly 400 backlogged wind projects",
+        "zh": "五角大楼仅放行约400个积压风电项目中的41个"
+      },
+      "sentences": [
+        {
+          "en": "Alaska Public Media, citing Punchbowl News, reports that the administration has approved 41 wind projects out of a backlog of about 400.",
+          "zh": "阿拉斯加公共媒体援引Punchbowl News报道称，美国政府已批准约400个积压风电项目中的41个。"
+        },
+        {
+          "en": "NRDC said on 24 November that the latest announcement cleared about 10% of the roughly 400 onshore projects awaiting review.",
+          "zh": "自然资源保护委员会（NRDC）11月24日表示，最新一批放行仅覆盖约400个待审陆上项目的10%左右。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A 10% clearance rate means most of the US onshore pipeline still faces open-ended delay regardless of what Congress passes on permitting.",
+          "zh": "仅10%的放行率意味着，无论国会通过何种许可改革，美国大部分陆上项目仍面临无限期延误。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, US order timing depends on which projects clear DoD review, so cleared projects should be prioritised while uncleared ones stay at risk of slippage or cancellation.",
+          "zh": "对整机商而言，美国订单时点取决于哪些项目通过国防部审查，应优先跟进已放行项目，未放行项目仍有推迟或取消风险。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask US customers which of their projects are among the 41 cleared and whether turbine supply agreements can now be firmed up.",
+          "zh": "询问美国客户哪些项目在已放行的41个之列，相关风机供货协议能否转为确定订单。"
+        },
+        {
+          "en": "Keep reservation and price-validity terms flexible for projects still awaiting DoD clearance.",
+          "zh": "对仍在等待国防部放行的项目，保持预留和报价有效期条款的灵活性。"
+        }
+      ],
+      "source": "Alaska Public Media",
+      "url": "https://alaskapublic.org/news/politics/washington-d-c/2026-11-30/unpacking-baaja-the-permitting-reform-bill-that-both-sides-say-will-reshape-the-u-s",
+      "published": "2026-11-30"
+    },
+    {
+      "region": "欧洲",
+      "country": "波兰 Poland",
+      "title": {
+        "en": "Vestas to cut about 125 jobs at Szczecin service centre as work moves to India",
+        "zh": "维斯塔斯将裁减什切青服务中心约125个岗位，部分工作转移至印度"
+      },
+      "sentences": [
+        {
+          "en": "Vestas is cutting about 125 jobs at its Szczecin Service Delivery Center, with some work moving to its Global Capability Centre in Chennai, and notices began on 25 November.",
+          "zh": "维斯塔斯将裁减什切青服务交付中心约125个岗位，部分工作转移至印度金奈的全球能力中心，裁员通知自11月25日开始发出。"
+        },
+        {
+          "en": "Vestas says it is not leaving Poland and is recruiting about 400 workers at its expanding Szczecin and Goleniów factories, according to pkb24.",
+          "zh": "据pkb24报道，维斯塔斯表示不会退出波兰，并正在扩建的什切青和戈莱纽夫工厂招聘约400名员工。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Moving service back-office work to India while growing European factories shows OEMs cutting overhead in services while keeping manufacturing close to European customers.",
+          "zh": "将服务后台工作转移至印度、同时扩大欧洲工厂，显示整机商在压缩服务间接成本的同时，仍将制造保留在欧洲客户附近。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For competing OEMs, Vestas' Polish factory expansion strengthens its local-content position in Central Europe, while the service restructuring may create short-term gaps that rivals' O&M teams could target.",
+          "zh": "对竞争整机商而言，维斯塔斯扩大波兰工厂将巩固其在中欧的本地化优势，而服务部门重组可能造成短期空档，竞争对手的运维团队可借机切入。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track whether Vestas customers in Poland report service response issues during the transition.",
+          "zh": "跟踪维斯塔斯波兰客户在过渡期是否出现服务响应问题。"
+        },
+        {
+          "en": "Benchmark your own Central European local-content footprint against Vestas' Szczecin and Goleniów capacity in upcoming tenders.",
+          "zh": "在后续投标中，将本公司在中欧的本地化布局与维斯塔斯什切青和戈莱纽夫产能进行对标。"
+        }
+      ],
+      "source": "pkb24",
+      "url": "https://pkb24.pl/vestas-zwalnia-okolo-125-osob-w-szczecinie-i-przenosi-ich-prace-do-indii/",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Entek's Büyükkışla: 105 MW Goldwind wind farm with 121 MWh storage partly accepted",
+        "zh": "Entek布于克克什拉：105兆瓦金风风电场配121兆瓦时储能，一期已验收"
+      },
+      "sentences": [
+        {
+          "en": "Entek's Büyükkışla wind farm in Şereflikoçhisar, Ankara, is described as Türkiye's first wind farm designed with storage from the start, with 105 MW from 14 Goldwind GWH182 7.5 MW turbines and 121 MWh of storage.",
+          "zh": "Entek位于安卡拉谢雷夫利科奇希萨尔的布于克克什拉风电场被称为土耳其首个从设计之初即配置储能的风电场，装机105兆瓦，采用14台金风GWH182 7.5兆瓦机组，配储121兆瓦时。"
+        },
+        {
+          "en": "Eleven turbines are built, phase 1 has ministry acceptance and phase 2 is targeted for the end of 2026, according to Yeşil Rüzgar.",
+          "zh": "据Yeşil Rüzgar报道，已建成11台机组，一期已获能源部验收，二期目标在2026年底完成。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Storage-paired wind is becoming a template in Türkiye, where storage commitments let developers secure more grid connection capacity.",
+          "zh": "风储结合正在土耳其成为范式，开发商可凭储能承诺获取更多并网容量。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a Chinese 7.5 MW platform winning a flagship Turkish project shows Chinese suppliers competing directly with European OEMs and local-content players in Türkiye.",
+          "zh": "对整机商而言，中国7.5兆瓦平台拿下土耳其标杆项目，表明中国供应商正在土耳其与欧洲整机商及本地化厂商正面竞争。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Monitor how the Goldwind units perform as phase 2 completes, as this will shape Turkish developers' view of Chinese turbines.",
+          "zh": "关注二期完成后金风机组的运行表现，这将影响土耳其开发商对中国机型的看法。"
+        },
+        {
+          "en": "Prepare a combined wind-plus-storage offer or integration partner for Turkish tenders that bundle storage.",
+          "zh": "为捆绑储能的土耳其项目准备风储一体化方案或集成合作伙伴。"
+        }
+      ],
+      "source": "Yeşil Rüzgar",
+      "url": "https://yesilruzgar.com/buyukkisla-depolamali-res-enerji-depolama-kapasite/",
+      "published": "2026-11-26"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Saxony wind 'moratorium': energy agency sees limited impact as petition passes 50,000 signatures",
+        "zh": "萨克森风电“暂停令”：能源署称影响有限，反风电请愿签名超5万"
+      },
+      "sentences": [
+        {
+          "en": "A Saxon decree tells the state directorate to block wind projects that would hinder draft regional plans due by 31 December 2027, but the state energy agency SAENA expects little effect in two of the four planning regions where older plans apply.",
+          "zh": "萨克森州一项法令要求州管理局阻止妨碍区域规划草案（2027年12月31日前完成）的风电项目，但州能源署SAENA预计，在四个规划区中适用旧规划的两个地区影响不大。"
+        },
+        {
+          "en": "Upper Elbe Valley/Eastern Ore Mountains and Chemnitz may be affected, while the #stoppmal citizens' petition calling for a build stop until end-2027 has passed 50,000 signatures, above the 40,000 valid signatures needed.",
+          "zh": "上易北河谷/东厄尔士山脉和开姆尼茨地区可能受影响；要求在2027年底前停止建设的#stoppmal公民请愿签名已超5万，高于所需的4万个有效签名。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Even if the legal effect is narrow, the political signal from Saxony raises permitting uncertainty in eastern Germany, which Windkraft Journal says may lift financing costs and bid values.",
+          "zh": "即便法律影响有限，萨克森的政治信号也提高了德国东部的许可不确定性，《Windkraft Journal》认为这可能推高融资成本和投标电价。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, Saxon projects in affected regions carry a higher risk of delay between turbine reservation and order, so pipeline forecasts there should be weighted down.",
+          "zh": "对整机商而言，萨克森受影响地区的项目从机组预留到下单的延误风险更高，相关储备预测应下调权重。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "List Saxon projects in your pipeline by planning region and flag those in Chemnitz and Upper Elbe Valley/Eastern Ore Mountains.",
+          "zh": "按规划区梳理萨克森在手项目，重点标注开姆尼茨和上易北河谷/东厄尔士山脉地区的项目。"
+        },
+        {
+          "en": "Track whether the petition triggers a state parliament vote and any first court rulings on the decree.",
+          "zh": "跟踪请愿是否触发州议会表决，以及针对该法令的首批法院判决。"
+        }
+      ],
+      "source": "Berliner Zeitung",
+      "url": "https://berliner-zeitung.de/article/saechsisches-windkraft-moratorium-energieagentur-daempft-erwartungen-an-ausbaustopp-10651959",
+      "published": "2026-11-30"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Yunnan approves seven wind projects totalling 606.5 MW",
+        "zh": "云南核准7个风电项目，合计60.65万千瓦"
+      },
+      "sentences": [
+        {
+          "en": "Yunnan's development and reform commission announced on 24 November the approval of seven wind projects totalling 606.5 MW, according to a Sina report citing Fengmang Energy.",
+          "zh": "据新浪转载风芒能源报道，云南省发改委11月24日公布核准7个风电项目，合计60.65万千瓦。"
+        },
+        {
+          "en": "Owners include Shanghai Electric, China Resources, Huaneng and Shandong Hongqiao New Materials.",
+          "zh": "业主包括上海电气、华润、华能和山东宏桥新型材料。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Steady approvals in Yunnan keep southwest mountain wind as a growth region, with an aluminium producer among owners reflecting demand for green power from energy-intensive industry.",
+          "zh": "云南持续核准项目，使西南山地风电保持增长；铝业企业位列业主，反映高耗能产业对绿电的需求。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, approval is the step before turbine procurement, and Shanghai Electric's role as owner suggests at least part of this volume may go to its own turbines.",
+          "zh": "对整机商而言，核准是风机采购的前一步；上海电气作为业主，意味着其中至少部分容量可能采用自家机组。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact Huaneng, China Resources and Hongqiao about procurement timing for their approved Yunnan projects.",
+          "zh": "就云南已核准项目的采购时间联系华能、华润和宏桥。"
+        },
+        {
+          "en": "Prepare mountain-site logistics and high-altitude turbine options, which are typical requirements for Yunnan tenders.",
+          "zh": "准备山地运输方案和高海拔机型选项，这是云南项目招标的常见要求。"
+        }
+      ],
+      "source": "Sina (Fengmang Energy)",
+      "url": "https://k.sina.cn/article_5952915720_162d24908067057u9g.html",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Kalyon gets environmental approval for 99.6 MW Ordu wind farm with storage",
+        "zh": "Kalyon奥尔杜99.6兆瓦风储项目获环评批复"
+      },
+      "sentences": [
+        {
+          "en": "Kalyon Enerji's Ordu wind and storage project received a positive environmental impact (ÇED) decision announced on 27 November, according to Yeşil Rüzgar.",
+          "zh": "据Yeşil Rüzgar报道，Kalyon Enerji的奥尔杜风电及储能项目于11月27日获得环评（ÇED）肯定性决定。"
+        },
+        {
+          "en": "The project plans 33 turbines totalling 99.6 MW plus a 99.6 MW/99.6 MWh storage unit, spread across Ordu, Sivas and Tokat provinces.",
+          "zh": "项目规划33台风机共99.6兆瓦，并配套99.6兆瓦/99.6兆瓦时储能，横跨奥尔杜、锡瓦斯和托卡特三省。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Another storage-paired approval confirms that Turkish developers are using co-located storage to win connection capacity in the Black Sea and central Anatolia regions.",
+          "zh": "又一风储项目获批，印证土耳其开发商正借助配储在黑海和安纳托利亚中部地区获取并网容量。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, 33 turbines for 99.6 MW implies units of about 3 MW, so the developer may be weighing smaller turbines for mountain terrain, which favours suppliers with compact platforms.",
+          "zh": "对整机商而言，33台对应99.6兆瓦意味着单机约3兆瓦，开发商可能考虑适合山地地形的小机型，利好拥有紧凑平台的供应商。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact Kalyon to learn whether turbine selection is open and whether the layout could be optimised with larger units.",
+          "zh": "联系Kalyon，了解机型选择是否开放，以及能否用更大单机容量优化布局。"
+        },
+        {
+          "en": "Check transport access in the Mesudiye and Koyulhisar mountain areas before quoting.",
+          "zh": "报价前核实梅苏迪耶和科尤尔希萨尔山区的运输通道。"
+        }
+      ],
+      "source": "Yeşil Rüzgar",
+      "url": "https://yesilruzgar.com/kalyon-enerji-ordu-depolamali-res-ced-onayi/",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "欧洲",
+      "country": "欧盟 EU",
+      "title": {
+        "en": "EIB and UniCredit to back up to €200m of guarantees for wind supply chain",
+        "zh": "欧洲投资银行与裕信银行将为风电供应链提供最多2亿欧元保函"
+      },
+      "sentences": [
+        {
+          "en": "The EIB is giving UniCredit a €100 million counter-guarantee backed by InvestEU, allowing the bank to issue up to €200 million of performance and advance-payment bonds for wind supply-chain companies.",
+          "zh": "欧洲投资银行向裕信银行提供1亿欧元反担保（由InvestEU支持），使其可为风电供应链企业开立最多2亿欧元的履约保函和预付款保函。"
+        },
+        {
+          "en": "The deal falls under the EIB's €6.5 billion wind power package, and the first beneficiary is Fincantieri/VARD for offshore vessels; the release does not say whether onshore manufacturers qualify.",
+          "zh": "该协议属于欧洲投资银行65亿欧元风电支持计划，首个受益方为芬坎蒂尼/VARD的海上风电船舶；新闻稿未说明陆上风电制造商是否适用。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Bank guarantees are a real constraint for European OEMs taking large orders, so more guarantee capacity could ease balance-sheet pressure across the sector.",
+          "zh": "银行保函是欧洲整机商承接大额订单的实际约束，保函额度增加可缓解行业资产负债表压力。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, wider guarantee lines could reduce the cost of advance-payment and performance bonds that customers demand, but the onshore benefit is unconfirmed.",
+          "zh": "对整机商而言，更多保函额度可降低客户要求的预付款和履约保函成本，但对陆上业务的实际作用尚未确认。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask UniCredit and the EIB whether onshore turbine and component suppliers are eligible under this facility.",
+          "zh": "向裕信银行和欧洲投资银行询问陆上风机及零部件供应商是否符合该额度的申请条件。"
+        },
+        {
+          "en": "Review the bond requirements in current European bids to see where cheaper guarantees would improve your offer.",
+          "zh": "梳理当前欧洲投标中的保函要求，判断更低成本的保函能在哪些项目上提升报价竞争力。"
+        }
+      ],
+      "source": "EIB",
+      "url": "https://www.eib.org/en/press/all/2026-446-eib-and-unicredit-pledge-up-to-eur1-6bn-in-investments-to-support-wind-energy-in-europe-starting-with-fincantieri-for-projects-in-the-offshore-wind-sector",
+      "published": "2026-11-27"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Wisconsin county weighs intervening against Alliant's Hub City Wind",
+        "zh": "威斯康星州马拉松县考虑介入反对Alliant的Hub City风电项目"
+      },
+      "sentences": [
+        {
+          "en": "Marathon County, Wisconsin, is considering intervening in the state Public Service Commission case on the Hub City Wind project and has set aside $250,000 for experts and legal fees, WSAW reports.",
+          "zh": "据WSAW报道，威斯康星州马拉松县正考虑介入州公共服务委员会对Hub City风电项目的审理，并已拨出25万美元用于专家和法律费用。"
+        },
+        {
+          "en": "The project spans six towns and could power about 45,000 homes; residents raised concerns at a county meeting.",
+          "zh": "该项目覆盖六个镇，可为约4.5万户家庭供电；居民在县会议上表达了担忧。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "County-funded legal intervention is a growing local tool against wind siting in the Midwest, adding time and cost even where state regulators have final authority.",
+          "zh": "由县政府出资的法律介入正成为中西部反对风电选址的常用手段，即便州监管机构拥有最终决定权，也会增加时间和成本。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, utility-owned Midwest projects like this are a core market, but local opposition can push turbine delivery dates back by a season or more.",
+          "zh": "对整机商而言，此类公用事业自有的中西部项目是核心市场，但地方反对可能使交付时间推迟一个施工季或更久。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the PSC schedule for Hub City Wind and whether the county files to intervene.",
+          "zh": "跟踪威斯康星州公共服务委员会对Hub City风电的审理日程，以及县政府是否正式申请介入。"
+        },
+        {
+          "en": "Keep delivery slots for Midwest utility projects flexible where siting cases are still open.",
+          "zh": "对选址审理尚未结束的中西部公用事业项目，保持交付档期的灵活性。"
+        }
+      ],
+      "source": "WSAW-TV",
+      "url": "https://www.wsaw.com/2026/12/01/marathon-county-residents-voice-concerns-about-proposed-hub-city-wind-project/",
+      "published": "2026-11-30"
+    }
+  ]
+}
