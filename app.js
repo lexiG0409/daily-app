@@ -1564,6 +1564,26 @@ function claudePrompt(it, question) {
   return lines.join('\n');
 }
 
+// 打开 Claude：
+// iPhone 上先用 claude:// 直接跳进 Claude app（不会留下白色小浏览器）；
+// 如果 1.5 秒后还在本页（比如没装 Claude app），就改用网页版打开。
+function openClaude(text) {
+  const q = encodeURIComponent(text);
+  const web = 'https://claude.ai/new?q=' + q;
+  const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!isIOS) { window.open(web, '_blank', 'noopener'); return; }
+
+  let left = false;
+  const onHide = () => { if (document.hidden) left = true; };
+  document.addEventListener('visibilitychange', onHide);
+  window.location.href = 'claude://claude.ai/new?q=' + q;
+  setTimeout(() => {
+    document.removeEventListener('visibilitychange', onHide);
+    if (!left && !document.hidden) window.open(web, '_blank', 'noopener');
+  }, 1500);
+}
+
 function askClaudeBox(it) {
   const box = el('div', 'ask-claude');
   const input = el('textarea', 'ask-input');
@@ -1576,8 +1596,8 @@ function askClaudeBox(it) {
     saveBriefPos(); // 先记住看到哪条了，回来时接着看
     const text = claudePrompt(it, input.value.trim());
     // 同时复制一份：万一 Claude 没自动填好，长按输入框“粘贴”即可
-    try { navigator.clipboard && navigator.clipboard.writeText(text); } catch (e) {}
-    window.open('https://claude.ai/new?q=' + encodeURIComponent(text), '_blank', 'noopener');
+    try { navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {}); } catch (e) {}
+    openClaude(text);
     tip.textContent = '已打开 Claude（内容也已复制，没自动填好就长按粘贴）';
     input.value = ''; input.style.height = 'auto';
   };
@@ -1882,7 +1902,7 @@ async function restoreBriefPos() {
 }
 
 
-const APP_VERSION = 'v41';
+const APP_VERSION = 'v42';
 
 // ================================
 // 启动
