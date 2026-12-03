@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:20:00+01:00",
+  "items": [
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "White House says it will follow the BAAJA permitting law; Trump expected to sign on Thursday",
+        "zh": "白宫表示将遵守BAAJA许可改革法，特朗普预计周四签署"
+      },
+      "sentences": [
+        {
+          "en": "Jarrod Agen, head of the National Energy Dominance Council, said the administration will follow the language of the bipartisan permitting bill once the president signs it, which was expected on Thursday.",
+          "zh": "国家能源主导委员会执行主任Jarrod Agen表示，总统签署这项两党许可改革法案后，政府将按法律条文执行；签署预计在周四进行。"
+        },
+        {
+          "en": "He named two remaining concerns about wind: tax subsidies, which he said the president's tax law already addressed, and foreign content in the supply chain, for which the Pentagon is working on mitigation agreements with projects.",
+          "zh": "他点出政府对风电仍有两大关切：一是税收补贴，他称已由总统的税法解决；二是供应链中的外国来源，五角大楼正就此与项目方谈判缓解协议。"
+        },
+        {
+          "en": "According to a court filing cited by the report, about 400 wind projects are under Pentagon review, and the bill bars agencies from freezing permits for whole technology categories.",
+          "zh": "据报道引用的法庭文件，约400个风电项目正处于五角大楼审查中；而该法案禁止联邦机构对整类能源技术冻结许可。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "If the administration really follows the law, the main federal bottleneck for US onshore wind shifts from outright blockage to the content of Pentagon mitigation terms.",
+          "zh": "如果政府真正依法执行，美国陆上风电的主要联邦瓶颈将从“一刀切”的阻挡转向五角大楼缓解协议的具体条款。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, supply-chain vetting in those mitigation agreements could favour turbines with documented non-Chinese, preferably US-made, components and make traceability a sales requirement.",
+          "zh": "对整机商而言，缓解协议中的供应链审查可能使拥有可追溯、非中国（最好是美国制造）零部件的机型更受青睐，可追溯性将成为销售门槛。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Confirm the signing date and track the first Pentagon clearances and mitigation agreements for projects in your pipeline.",
+          "zh": "确认法案签署日期，跟踪本公司在手项目中首批获五角大楼放行及签署缓解协议的情况。"
+        },
+        {
+          "en": "Prepare component-origin and personnel documentation that customers may need for Pentagon supply-chain vetting.",
+          "zh": "提前准备客户在五角大楼供应链审查中可能需要的零部件原产地及人员资料。"
+        },
+        {
+          "en": "Reconnect with US customers whose projects were stalled in Pentagon review to refresh delivery slots and pricing validity.",
+          "zh": "联系因五角大楼审查而停滞的美国客户，更新交付档期和报价有效期。"
+        }
+      ],
+      "source": "TokenPost",
+      "url": "https://www.tokenpost.com/news/regulation/67116",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Only 9 of 228 winning projects are in Baden-Württemberg; southern industry pushes for a 20% quota",
+        "zh": "228个中标项目仅9个在巴符州，南部行业力推20%南部配额"
+      },
+      "sentences": [
+        {
+          "en": "In the latest onshore auction, 228 projects with 2,578 MW won at an average of 4.48 ct/kWh, but only nine were in Baden-Württemberg, all from one bidder, Zeiss, which plans to use the power in its own plants.",
+          "zh": "在最新一轮陆上风电招标中，228个项目共2,578兆瓦中标，平均中标价4.48欧分/千瓦时，但巴符州仅9个，且全部来自蔡司一家，其电力将供自家工厂使用。"
+        },
+        {
+          "en": "The state platform PEE BW says Bavaria and Rhineland-Palatinate won nothing in the same round, and it urges a southern quota of at least 20%, while negotiators are reportedly discussing 15%.",
+          "zh": "巴符州可再生能源平台PEE BW指出，巴伐利亚和莱茵兰-普法尔茨在同一轮中颗粒无收，因此呼吁设置至少20%的南部配额；据称谈判方目前讨论的是15%。"
+        },
+        {
+          "en": "The EEG amendment must pass the Bundestag before Christmas and the Bundesrat on 18 December to take effect on 1 January 2027, subject to EU approval.",
+          "zh": "EEG修订案须在圣诞前通过联邦议院、12月18日通过联邦参议院，并经欧盟批准，方可于2027年1月1日生效。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The size of the southern quota will decide how much of Germany's volume moves to low-wind southern sites, where costs and award prices are higher.",
+          "zh": "南部配额的大小将决定德国有多少招标量转向风速较低、成本和中标价更高的南部地区。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "A larger quota would boost demand for low-wind, large-rotor and tall-tower turbines, an area where OEMs with strong products in this class could gain share.",
+          "zh": "配额越大，低风速、大叶轮、高塔筒机型的需求越强，在这一细分产品上有优势的整机商可能扩大份额。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the final quota percentage and start year in the bill text before the 18 December Bundesrat vote.",
+          "zh": "在12月18日联邦参议院表决前，跟踪法案文本中最终的配额比例和起始年份。"
+        },
+        {
+          "en": "Contact developers with permitted projects in Bavaria and Baden-Württemberg that lost out, as they may rebid if a quota applies from 2027.",
+          "zh": "联系在巴伐利亚和巴符州已获许可但落标的开发商，若配额自2027年实施，他们可能重新投标。"
+        }
+      ],
+      "source": "Windkraft-Journal (PEE BW)",
+      "url": "https://www.windkraft-journal.de/2026/12/02/nur-neun-von-bundesweit-228-gefoerderten-windenergieprojekten-liegen-im-suedwesten/229940",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Liaoning issues multi-user green-power direct-connection plan with strict self-consumption rules",
+        "zh": "辽宁印发多用户绿电直连实施方案，自发自用要求严格"
+      },
+      "sentences": [
+        {
+          "en": "Liaoning's development and reform commission issued its plan on 2 December, requiring projects to size new-energy capacity by load.",
+          "zh": "辽宁省发改委于12月2日印发《辽宁省推动多用户绿电直连建设实施方案》，要求项目坚持“以荷定源”。"
+        },
+        {
+          "en": "Self-used power must be at least 60% of available generation and at least 30% of total consumption, rising to 35% before 2030, while projects using the annual provincial quota may feed at most 20% to the grid.",
+          "zh": "自发自用电量须占可用发电量的60%以上、占总用电量的30%以上（2030年前提高到35%以上）；使用全省年度指标的项目上网电量不超过可用发电量的20%。"
+        },
+        {
+          "en": "Projects using new capacity outside the quota should in principle consume all output themselves, with a 20% feed-in exception for listed priority industries.",
+          "zh": "使用新增规模的项目原则上应全部自发自用、不上网，名单内重点产业可申请不超过20%的余电上网。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Direct connection gives wind a new route to industrial customers, but tight feed-in caps mean projects must be carefully matched to load profiles.",
+          "zh": "绿电直连为风电打开了直供工业用户的新通道，但严格的上网比例上限意味着项目必须与负荷曲线精确匹配。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, these projects are likely to be smaller and customer-specific, rewarding turbines with high capacity factors and flexible wind-storage packages rather than lowest price per kW.",
+          "zh": "对整机商而言，这类项目规模较小、定制性强，更看重高利用小时数和灵活的风储方案，而非单纯的每千瓦最低价。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Identify energy-intensive industrial parks in Liaoning and their developer partners that plan direct-connection projects.",
+          "zh": "梳理辽宁计划开展绿电直连的高耗能产业园区及其合作开发商。"
+        },
+        {
+          "en": "Check whether storage and curtailment-related performance guarantees will be demanded in contracts given the feed-in limits.",
+          "zh": "鉴于上网比例受限，确认合同中是否会要求储能配置及与弃风相关的性能担保。"
+        }
+      ],
+      "source": "新浪财经 Sina Finance",
+      "url": "https://k.sina.cn/article_5953466437_162dab0450670bj91v.html",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Türkiye's wind capacity reaches 15,585 MW at end-October, supplying 10.8% of October power",
+        "zh": "土耳其风电装机10月底达15,585兆瓦，10月发电占比10.8%"
+      },
+      "sentences": [
+        {
+          "en": "Energy ministry data released on 1 December show wind capacity of 15,585 MW at the end of October, 12.1% of Türkiye's 128,334 MW total and fourth among sources.",
+          "zh": "能源部12月1日发布的数据显示，截至10月底土耳其风电装机15,585兆瓦，占全国总装机128,334兆瓦的12.1%，在各电源中排第四。"
+        },
+        {
+          "en": "Wind generated 3.17 billion kWh in October, 10.8% of output, slightly more than solar's 3.14 billion kWh.",
+          "zh": "10月风电发电31.7亿千瓦时，占总发电量10.8%，略高于光伏的31.4亿千瓦时。"
+        },
+        {
+          "en": "Energy Minister Alparslan Bayraktar repeated the target of 175,000 MW of combined wind and solar by 2040.",
+          "zh": "能源部长Alparslan Bayraktar重申了到2040年风光合计装机175,000兆瓦的目标。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Solar has already overtaken wind in installed capacity, so wind's share of the 2040 target depends on how YEKA volumes are split between the two.",
+          "zh": "光伏装机已超过风电，风电在2040年目标中所占份额取决于YEKA招标量在风光之间的分配。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a 2040 target far above today's base implies a long order pipeline in Türkiye, where local manufacturing remains a key condition for winning YEKA-related supply.",
+          "zh": "对整机商而言，2040年目标远高于当前基数，意味着土耳其订单储备期较长，而本地化制造仍是获得YEKA相关供货的关键条件。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Watch for the ministry's split of the 2040 target between wind and solar and the 2027 YEKA wind volume.",
+          "zh": "关注能源部对2040年目标的风光拆分以及2027年YEKA风电招标规模。"
+        },
+        {
+          "en": "Use the monthly ministry statistics to track competitors' commissioning pace in Türkiye.",
+          "zh": "利用能源部月度统计跟踪竞争对手在土耳其的并网节奏。"
+        }
+      ],
+      "source": "Rüzgar Enerjisi Dergisi",
+      "url": "https://ruzgarenerjisi.com.tr/ruzgarin-kurulu-gucu-ekim-sonunda-15-585-mwa-ulasti-ekimde-uretimin-yuzde-108i-ruzgardan",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "欧洲",
+      "country": "法国 France",
+      "title": {
+        "en": "TTR Energy, Arjun and Banque des Territoires launch €200m French repowering platform",
+        "zh": "TTR Energy、Arjun与法国信托局推出2亿欧元法国以大代小平台"
+      },
+      "sentences": [
+        {
+          "en": "The new company, Renaissance Énergie, will buy, repower and operate ageing onshore wind farms in France, with an initial investment capacity of €200m.",
+          "zh": "新公司Renaissance Énergie将收购、改造并运营法国老旧陆上风电场，初始投资能力为2亿欧元。"
+        },
+        {
+          "en": "TTR Energy will manage it and source acquisitions, while Arjun Infrastructure Partners and Banque des Territoires provide financial and strategic backing.",
+          "zh": "TTR Energy负责管理并寻找收购标的，Arjun Infrastructure Partners和法国信托局（Banque des Territoires）提供资金和战略支持。"
+        },
+        {
+          "en": "The partners cite France's roughly 27 GW of wind, of which a quarter to almost half reaches end of life by 2040; no MW target was given.",
+          "zh": "合作方指出，法国约27吉瓦风电中，到2040年将有四分之一至近一半到达寿命末期；公告未给出兆瓦目标。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Repowering is becoming a separate asset class in France, backed by infrastructure money, which can move faster than greenfield projects facing permitting hurdles.",
+          "zh": "在基础设施资本推动下，以大代小正在成为法国一类独立资产，推进速度可能快于受审批制约的新建项目。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, repowering buyers want larger turbines that fit existing grid connections and permits, and often bundle dismantling and long-term service.",
+          "zh": "对整机商而言，以大代小业主需要适配现有并网容量和许可的大机型，并常将拆除与长期运维一并打包。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact TTR Energy early to understand which acquired sites and turbine classes are first in line.",
+          "zh": "尽早联系TTR Energy，了解首批收购场址及所需机型等级。"
+        },
+        {
+          "en": "Check permit constraints such as tip-height limits at French repowering sites before offering platforms.",
+          "zh": "在报价机型前核查法国改造场址的叶尖高度等许可限制。"
+        }
+      ],
+      "source": "Net Zero Investor",
+      "url": "https://netzeroinvestor.net/news-and-views/nouveau-souffle-infrastructure-investors-to-fund-upgrades-to-french-wind-farms",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Juwi orders seven Vestas V162-6.0MW turbines for 42 MW Ebsdorfergrund project",
+        "zh": "Juwi为42兆瓦Ebsdorfergrund项目订购7台维斯塔斯V162-6.0MW"
+      },
+      "sentences": [
+        {
+          "en": "Developer Juwi ordered seven Vestas V162-6.0MW turbines for the 42 MW Ebsdorfergrund wind farm in Germany, including a 20-year service agreement.",
+          "zh": "开发商Juwi为德国42兆瓦Ebsdorfergrund风电场订购7台维斯塔斯V162-6.0MW机组，并签订20年运维协议。"
+        },
+        {
+          "en": "Delivery and commissioning are due to begin in the first quarter of 2028.",
+          "zh": "交付和调试计划于2028年第一季度开始。"
+        },
+        {
+          "en": "Vestas announced it together with a 99 MW Romanian order, as part of its Q4 2026 order intake.",
+          "zh": "维斯塔斯将该订单与一份罗马尼亚99兆瓦订单一并公布，计入2026年第四季度订单。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Delivery slots for German auction winners are now being booked into 2028, showing how far the current award wave extends.",
+          "zh": "德国中标项目的交付档期已排到2028年，说明本轮中标潮的影响周期较长。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "The bundled 20-year service deal shows that in Germany turbine sales and long-term O&M are increasingly sold together, raising the bar for OEMs without a dense service network.",
+          "zh": "捆绑20年运维协议表明，在德国整机销售与长期运维日益一体化，对服务网络不够密集的整机商门槛更高。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check your own 2028 factory and logistics slots for Germany before quoting to recent auction winners.",
+          "zh": "在向近期中标方报价前，核查本公司2028年德国市场的产能与物流档期。"
+        },
+        {
+          "en": "Follow up with Juwi and similar developers on other awarded projects still without turbine contracts.",
+          "zh": "跟进Juwi等开发商其他已中标但尚未签订整机合同的项目。"
+        }
+      ],
+      "source": "Windtech International",
+      "url": "https://www.windtech-international.com/projects-and-contracts/vestas-secures-wind-turbine-orders-in-romania-and-germany",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "EPDK lists: 12 wind projects totalling 640.76 MW get production licences, most with storage",
+        "zh": "EPDK清单：12个风电项目共640.76兆瓦获发电许可，多数配储"
+      },
+      "sentences": [
+        {
+          "en": "According to a ZKED analysis of EPDK's 1 December lists, 12 pre-licensed wind projects moved to production licences, totalling 640.76 MWm and 505.80 MWh of storage.",
+          "zh": "据ZKED对土耳其能源市场监管局（EPDK）12月1日清单的分析，12个预许可风电项目转为发电许可，合计640.76兆瓦机械容量和505.80兆瓦时储能。"
+        },
+        {
+          "en": "Licensed wind capacity rose to 21,960.68 MWm and operating capacity to 16,088.19 MWm, while licensed storage reached 4,160.09 MWh.",
+          "zh": "已获许可风电容量升至21,960.68兆瓦，在运容量16,088.19兆瓦，已许可储能达4,160.09兆瓦时。"
+        },
+        {
+          "en": "The largest new licence is the 161 MW Yellice project, and 10 of the 12 projects added 'with storage' to their names.",
+          "zh": "新获许可中最大的是161兆瓦的Yellice项目；12个项目中有10个在名称中加上了“配储”。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Licensed capacity now exceeds operating capacity by almost 6 GW, a backlog that should turn into turbine demand over the next few years.",
+          "zh": "已许可容量比在运容量多出近6吉瓦，这一储备将在未来几年转化为风机需求。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, the shift to storage-linked licences means customers may ask for integrated wind-plus-storage offers and controls.",
+          "zh": "对整机商而言，许可向配储转变意味着客户可能要求风储一体化方案及控制系统。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Map the 12 newly licensed projects and their owners and check which have not yet chosen a turbine supplier.",
+          "zh": "梳理12个新获许可项目及其业主，确认哪些尚未选定整机供应商。"
+        },
+        {
+          "en": "Follow the monthly EPDK lists for capacity increases at licensed sites, which often signal capacity-extension orders.",
+          "zh": "跟踪EPDK月度清单中已许可场址的扩容变化，这往往预示扩容订单。"
+        }
+      ],
+      "source": "ZKED RES Bülteni",
+      "url": "https://zkenerji.substack.com/p/zked-res-bulteni-aralk-2026",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "欧洲",
+      "country": "西班牙 Spain",
+      "title": {
+        "en": "Naturgy to repower six Spanish wind farms for €330m, replacing 274 turbines with 40",
+        "zh": "Naturgy斥资3.3亿欧元改造西班牙6座风电场，274台换为40台"
+      },
+      "sentences": [
+        {
+          "en": "Naturgy plans to invest €330m to repower six wind farms totalling 207 MW, replacing 274 old turbines with 40 new ones without reducing installed capacity.",
+          "zh": "Naturgy计划投资3.3亿欧元改造6座总装机207兆瓦的风电场，以40台新机组替换274台旧机组，装机容量不减少。"
+        },
+        {
+          "en": "Output is expected to rise by about 75%, and batteries of 26 MW / 94 MWh will be added.",
+          "zh": "预计发电量提升约75%，并新增26兆瓦/94兆瓦时电池储能。"
+        },
+        {
+          "en": "The sites are in Málaga, Tarragona, Zamora, Navarra, Zaragoza and Albacete; the article does not name the turbine supplier or schedule.",
+          "zh": "项目位于马拉加、塔拉戈纳、萨莫拉、纳瓦拉、萨拉戈萨和阿尔瓦塞特；报道未披露整机供应商和时间表。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "After Spain eased grid access for repowering, utilities are moving from single projects to portfolio programmes.",
+          "zh": "在西班牙放宽以大代小并网准入后，电力公司正从单个项目转向成批改造。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, roughly 5 MW-class average units across six sites form a medium-size framework opportunity that may be tendered as one package.",
+          "zh": "对整机商而言，6个场址、平均单机约5兆瓦级的规模构成中等体量的框架机会，可能打包招标。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask Naturgy about the procurement route and timing for the six sites.",
+          "zh": "向Naturgy了解6个场址的采购方式和时间。"
+        },
+        {
+          "en": "Prepare dismantling and recycling offers for the 274 old turbines as part of the scope.",
+          "zh": "准备274台旧机组拆除与回收方案，作为供货范围的一部分。"
+        }
+      ],
+      "source": "Qué.es",
+      "url": "https://www.que.es/2026/12/02/naturgy-parques-eolicos-repotenciacion/",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "中国",
+      "country": "哈萨克斯坦 Kazakhstan",
+      "title": {
+        "en": "Shanghai Electric Power's 200 MW Aktobe wind farm in Kazakhstan reaches full grid connection",
+        "zh": "上海电力哈萨克斯坦阿克托别200兆瓦风电项目全容量并网"
+      },
+      "sentences": [
+        {
+          "en": "The 200 MW Aktobe wind project reached full-capacity grid connection on 30 November local time.",
+          "zh": "阿克托别20万千瓦风电项目于当地时间11月30日实现全容量并网。"
+        },
+        {
+          "en": "It is the company's first new-energy project connected in Central Asia; the report does not name the turbine supplier.",
+          "zh": "这是该公司在中亚首个并网的新能源项目；报道未披露整机供应商。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Chinese state-owned developers are building operating assets in Central Asia, which tends to pull Chinese turbines and EPC along with them.",
+          "zh": "中国国有开发商正在中亚积累运营资产，往往带动中国风机和EPC一同出海。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, Central Asia is turning into a market where Chinese developer relationships matter as much as local tenders, and grid-connected references help win the next round.",
+          "zh": "对整机商而言，中亚正成为与中国开发商关系同本地招标同样重要的市场，已并网业绩有助于赢得下一轮项目。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check who supplied the turbines and whether a long-term service contract is still open.",
+          "zh": "核实该项目的风机供应商，以及长期运维合同是否仍可争取。"
+        },
+        {
+          "en": "Track the owner's next Kazakhstan and Central Asia projects and their procurement timing.",
+          "zh": "跟踪业主在哈萨克斯坦及中亚的后续项目和采购时间。"
+        }
+      ],
+      "source": "24TopNews",
+      "url": "https://24topnews.com/news/company/shanghai-electric-powers-200mw-wind-farm-in-kazakhstan-fully-grid-61bd351a",
+      "published": "2026-12-01"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Laramie County approves 12-turbine Chalk Bluffs wind project on Wyoming–Colorado border",
+        "zh": "怀俄明州拉勒米县批准12台风机的Chalk Bluffs项目"
+      },
+      "sentences": [
+        {
+          "en": "Laramie County commissioners voted 4-1 to grant a conditional use permit for the 12-turbine Chalk Bluffs project on about 5,321 acres.",
+          "zh": "拉勒米县委员会以4比1投票，为占地约5,321英亩、12台风机的Chalk Bluffs项目发放有条件使用许可。"
+        },
+        {
+          "en": "The wider development lists up to 500 MW of wind, 500 MW of solar and 350 MW of gas engines plus storage, mostly in Weld County, Colorado.",
+          "zh": "整体开发计划包括最多500兆瓦风电、500兆瓦光伏、350兆瓦燃气发动机及储能，大部分位于科罗拉多州韦尔德县。"
+        },
+        {
+          "en": "Leases must be secured and the final site plan must return for a vote; construction could start as early as 2028.",
+          "zh": "项目需先落实全部土地租约，最终场址规划须再次表决；最早可能于2028年开工。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Hybrid wind-solar-gas packages show how US developers are pitching wind as part of firm supply for large loads.",
+          "zh": "风光气混合方案显示，美国开发商正把风电作为大负荷稳定供电组合的一部分来推销。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a 2028 start means turbine selection could happen in 2027, and equipment availability is explicitly named as a timing factor.",
+          "zh": "对整机商而言，2028年开工意味着选型可能在2027年进行，而设备可得性被明确列为影响进度的因素。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Identify the developer behind Chalk Bluffs Wind LLC and its turbine procurement plans for the Colorado portion.",
+          "zh": "查明Chalk Bluffs Wind LLC背后的开发商及其科罗拉多部分的风机采购计划。"
+        },
+        {
+          "en": "Watch the separate site-plan vote and any appeals before treating the project as firm.",
+          "zh": "在将项目视为确定机会前，关注单独的场址规划表决及可能的申诉。"
+        }
+      ],
+      "source": "ByteWire News",
+      "url": "https://bytewire.news/laramie-county-commissioners-approve-12-turbine-wind-project-on-wyoming-colorado-border-in-4-1-vote/",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "First Nordex turbines run at UKA's 140 MW Papenburg wind farm for Mercedes-Benz",
+        "zh": "UKA为奔驰建设的140兆瓦帕彭堡风电场首批Nordex机组投运"
+      },
+      "sentences": [
+        {
+          "en": "Four of 20 Nordex turbines at the 140 MW Papenburg wind farm on Mercedes-Benz's test site are running, the first since 9 November.",
+          "zh": "位于奔驰帕彭堡试验场的140兆瓦风电场20台Nordex机组中已有4台投运，首台于11月9日投运。"
+        },
+        {
+          "en": "UKA operates the park and Mercedes-Benz buys the power under a contract of at least 25 years; turbines have 164 m hubs, about 7 MW each.",
+          "zh": "UKA负责运营，奔驰根据至少25年的合同购电；机组轮毂高度164米，单机约7兆瓦。"
+        },
+        {
+          "en": "Full operation is expected in the first half of 2027, about two years after the July 2025 permit.",
+          "zh": "全场预计2027年上半年投运，距2025年7月获批约两年。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Corporate PPAs with industrial buyers are giving German onshore projects an alternative or complement to EEG market premiums.",
+          "zh": "与工业用户签订的企业购电协议正成为德国陆上风电EEG市场溢价之外的替代或补充收入来源。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, the timeline from permit to first power shows that German projects ordered in 2025 are now delivering, which keeps factory loading high into 2027.",
+          "zh": "对整机商而言，从获批到首发电的进度表明2025年下单的德国项目正在交付，工厂负荷将维持到2027年。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Approach industrial companies with large German sites about similar on-site PPA wind projects.",
+          "zh": "接触在德国拥有大型厂区的工业企业，探讨类似厂内PPA风电项目。"
+        },
+        {
+          "en": "Benchmark the 2025 order to 2026 power timeline against your own German delivery lead times.",
+          "zh": "将该项目2025年下单至2026年发电的周期与本公司德国交付周期对标。"
+        }
+      ],
+      "source": "regionalupdate.de",
+      "url": "https://regionalupdate.de/2026/12/02/windpark-papenburg-erste-windraeder-in-betrieb/",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Nine ministries push recycling of retired turbines as about 30,000 units face retirement by 2030",
+        "zh": "九部门推动退役风机回收，2030年前约3万台将退役"
+      },
+      "sentences": [
+        {
+          "en": "Nine ministries including the Ministry of Commerce and NDRC issued a joint opinion this month calling for recycling and dismantling of retired wind turbines and solar panels.",
+          "zh": "商务部、国家发改委等九部门本月联合发文，要求发展退役风机和光伏组件的回收拆解。"
+        },
+        {
+          "en": "More than 30,000 turbines are expected to retire by 2030, and in the first three quarters of 2026, 14 wind farms dismantled 609 turbines, yielding about 70,000 tonnes of scrap steel.",
+          "zh": "预计到2030年将有3万多台风机退役；2026年前三季度，14个风电场拆除609台风机，回收废钢约7万吨。"
+        },
+        {
+          "en": "In one Shandong repowering case, 45 old turbines are being replaced by 15 domestic 7.5 MW units, lifting expected annual output from 75 to 300 million kWh.",
+          "zh": "在山东一个以大代小案例中，45台旧机组被15台国产7.5兆瓦机组替代，年发电量预计从7,500万千瓦时提升至3亿千瓦时。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The policy makes developers responsible for recycling, which adds cost and process steps to China's growing repowering market.",
+          "zh": "政策明确开发企业的回收责任，将为中国快速增长的以大代小市场增加成本和流程环节。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, remanufacturing generators and gearboxes and offering take-back services could become a new service line alongside repowering orders.",
+          "zh": "对整机商而言，发电机、齿轮箱再制造及回收服务可与以大代小订单一道，成为新的服务业务线。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check whether upcoming repowering tenders require recycling plans or certified recyclers.",
+          "zh": "核查即将发布的以大代小招标是否要求回收方案或具备资质的回收商。"
+        },
+        {
+          "en": "Identify partners for blade recycling, given the shortage of qualified recyclers noted in the report.",
+          "zh": "鉴于报道指出合格回收商不足，物色叶片回收合作伙伴。"
+        }
+      ],
+      "source": "搜狐 Sohu",
+      "url": "https://sohu.com/a/1108022990_123031661",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Goldwind has bought back about 20.18 million A-shares for about 395 million yuan",
+        "zh": "金风科技累计回购约2,018万股A股，耗资约3.95亿元"
+      },
+      "sentences": [
+        {
+          "en": "As of 30 November, Goldwind had repurchased about 20.18 million A-shares, about 0.48% of its share capital, for about 395 million yuan.",
+          "zh": "截至11月30日，金风科技累计回购约2,018万股A股，约占总股本0.48%，耗资约3.95亿元。"
+        },
+        {
+          "en": "Purchase prices ranged from 12.55 to 24 yuan per share via centralised bidding.",
+          "zh": "回购通过集中竞价进行，成交价区间为每股12.55元至24元。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The buyback suggests the market leader feels confident about cash flow as turbine prices recover.",
+          "zh": "在风机价格回升之际，龙头企业持续回购显示其对现金流较有信心。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEM competitors, a financially strong leader can keep pricing discipline or use balance sheet strength in large framework tenders.",
+          "zh": "对其他整机商而言，财务稳健的龙头既能维持价格纪律，也能在大型框架招标中凭资金实力竞争。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Watch Goldwind's bid prices in the next central SOE framework tenders for signs of discipline or aggression.",
+          "zh": "关注金风在下一轮央企框架招标中的报价，判断其价格策略是自律还是激进。"
+        },
+        {
+          "en": "Review your own payment terms and guarantee capacity against rivals with stronger balance sheets.",
+          "zh": "对照资产负债表更强的对手，审视自身付款条件和保函能力。"
+        }
+      ],
+      "source": "搜狐 Sohu",
+      "url": "https://www.sohu.com/a/1109505470_122066678",
+      "published": "2026-12-02"
+    }
+  ]
+}
