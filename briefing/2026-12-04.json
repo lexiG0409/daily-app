@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:01:46+01:00",
+  "items": [
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Trump signs BAAJA permitting law, cutting the window to sue over projects to 150 days",
+        "zh": "特朗普签署BAAJA许可改革法，项目诉讼时限缩短至150天"
+      },
+      "sentences": [
+        {
+          "en": "President Trump signed the Bipartisan American Affordability and Jobs Act on 3 December at a ceremony at the Interior Department, after the House passed it 249-176 and the Senate 62-33.",
+          "zh": "特朗普总统于12月3日在内政部举行仪式，签署《两党美国可负担性与就业法案》（BAAJA）；此前众议院以249比176、参议院以62比33通过该法案。"
+        },
+        {
+          "en": "The law shortens the period for legal challenges to projects from five years to 150 days and limits standing to parties that took part in the formal comment process.",
+          "zh": "该法将项目法律挑战期限从五年缩短至150天，并将起诉资格限于参与过正式公众意见程序的各方。"
+        },
+        {
+          "en": "It is meant to speed federal approvals for pipelines, power plants, data centres and renewables including wind farms, while environmental groups, Native American organisations and the NRDC opposed it.",
+          "zh": "该法旨在加快管道、电厂、数据中心以及包括风电场在内的可再生能源项目的联邦审批，但环保组织、美洲原住民团体和NRDC表示反对。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A 150-day litigation window sharply reduces the long-tail legal risk that has kept some onshore wind projects from reaching financing, but the law only helps if federal agencies actually issue the permits.",
+          "zh": "150天的诉讼窗口大幅降低了长期法律风险——这一风险曾让部分陆上风电项目难以融资；但前提是联邦机构真正发放许可。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, faster and more durable permits could pull US onshore turbine orders forward into 2027, with developers likely to seek firm slot reservations before tax-credit deadlines tighten.",
+          "zh": "对整机商而言，更快、更稳固的许可可能把美国陆上风机订单提前至2027年，开发商很可能在税收抵免期限收紧前寻求锁定交付档期。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Sales: contact US developers whose projects were stalled by permitting and ask which ones now move to turbine procurement, and on what timeline.",
+          "zh": "销售：联系因许可受阻的美国开发商，确认哪些项目将转入风机采购及时间表。"
+        },
+        {
+          "en": "Commercial: review conditions precedent tied to permits in pending US contracts, since the shorter challenge window may allow earlier notice to proceed.",
+          "zh": "商务：复核在谈美国合同中与许可挂钩的先决条件，诉讼期缩短可能使开工通知（NTP）提前。"
+        },
+        {
+          "en": "Track the first agency guidance implementing the law and whether wind applications at Interior and the Pentagon are actually processed.",
+          "zh": "跟踪首批实施细则，以及内政部和国防部是否实际处理风电申请。"
+        }
+      ],
+      "source": "Yahoo News (AP)",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-signs-permitting-bill-law-221743951.html",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "EEG 2027 and grid package missing from next week's Bundestag agenda as the Union still lacks a majority",
+        "zh": "EEG 2027及电网包未列入下周联邦议院议程，联盟党内仍无多数支持"
+      },
+      "sentences": [
+        {
+          "en": "According to ZfK's legislation ticker updated on 3 December, the energy package is on neither the energy committee's nor the plenary agenda for the coming week.",
+          "zh": "据ZfK于12月3日更新的立法追踪，能源法案包既未列入下周能源委员会议程，也未列入全会议程。"
+        },
+        {
+          "en": "The CDU/CSU group reportedly has no majority for the current compromise, and CDU lawmakers from Lower Saxony reject the lease cap for new wind areas.",
+          "zh": "据报道，联盟党议会党团对现有妥协方案尚无多数支持，下萨克森州的基民盟议员反对针对新风电用地的租金上限。"
+        },
+        {
+          "en": "The Bundesrat's last session of the year is on 18 December, so a later Bundestag vote would need a shortened deadline that any single state could refuse.",
+          "zh": "联邦参议院年内最后一次会议在12月18日，若联邦议院表决推迟，则需缩短审议期限，而任一联邦州都可拒绝。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The slip raises the chance that the new EEG rules, including the southern quota and lease cap, are not in force in time for the 1 February 2027 onshore auction, prolonging regulatory uncertainty for bidders.",
+          "zh": "此次延误使包括南部配额和租金上限在内的新EEG规则可能赶不上2027年2月1日陆上招标，投标方的监管不确定性随之延长。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Developers may delay turbine purchase decisions for projects whose economics depend on the lease cap or southern quota, which could thin German order intake around the turn of the year.",
+          "zh": "收益依赖租金上限或南部配额的项目，其开发商可能推迟风机采购决策，导致年底前后德国订单节奏放缓。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask German customers preparing February bids whether their price assumptions rely on the lease cap, and prepare offers for both outcomes.",
+          "zh": "询问准备2月投标的德国客户，其电价假设是否依赖租金上限，并按两种情形准备报价。"
+        },
+        {
+          "en": "Track the Bundestag agenda for the week of 14 December and the Bundesrat session on 18 December.",
+          "zh": "跟踪12月14日当周的联邦议院议程及12月18日的联邦参议院会议。"
+        }
+      ],
+      "source": "ZfK",
+      "url": "https://www.zfk.de/politik/deutschland/energiegesetze-ticker-deutschland-reiche",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Hunan's 2027 mechanism-price auction: wind clears at 0.348 yuan/kWh, just under the cap",
+        "zh": "湖南2027年机制电价竞价结果：风电0.348元/千瓦时，逼近上限"
+      },
+      "sentences": [
+        {
+          "en": "Results published on 4 December show 21 wind projects cleared at 0.348 yuan/kWh for about 1.19 billion kWh of annual mechanism volume.",
+          "zh": "12月4日公布的结果显示，21个风电项目以0.348元/千瓦时出清，年度机制电量约11.9亿千瓦时。"
+        },
+        {
+          "en": "Solar cleared at the 0.23 yuan/kWh floor across 36,325 projects, while the bidding range for both technologies was 0.23–0.35 yuan/kWh.",
+          "zh": "光伏共36325个项目以0.23元/千瓦时的下限出清；两类电源的竞价区间均为0.23—0.35元/千瓦时。"
+        },
+        {
+          "en": "The mechanism price runs for 10 years and covers projects fully commissioned between June 2025 and the end of 2027.",
+          "zh": "机制电价执行期为10年，适用于2025年6月至2027年底全容量投产的项目。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A wind price near the cap, against solar at the floor, shows provinces still pay a clear premium for wind's output profile, supporting onshore wind's share in central China's allocations.",
+          "zh": "风电价格接近上限、光伏触及下限，表明省级市场仍为风电出力特性支付明显溢价，有利于华中地区陆上风电的配置比例。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Better revenue certainty in Hunan supports turbine demand for low-wind-speed machines with large rotors, a segment where domestic OEMs compete hard on price.",
+          "zh": "湖南收益确定性改善，将支撑大叶轮低风速机型需求，而该细分市场国内整机商价格竞争激烈。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact the owners of the 21 cleared wind projects that are not yet built to confirm turbine procurement status before the 2027 commissioning deadline.",
+          "zh": "联系21个中选风电项目中尚未建成项目的业主，确认风机采购进度，以满足2027年底投产要求。"
+        },
+        {
+          "en": "Compare Hunan's result with other provinces' 2027 auctions (e.g. Qinghai at its cap with low uptake) when assessing regional order pipelines.",
+          "zh": "评估区域订单储备时，将湖南结果与其他省份2027年竞价（如青海触顶但申报不足）对比。"
+        }
+      ],
+      "source": "新浪 / 风电头条",
+      "url": "https://k.sina.cn/article_5952915705_162d248f906703uj5s.html",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Europe-wide 'Dunkelflaute' pushes German day-ahead power above €500/MWh on 3 December",
+        "zh": "欧洲范围“暗无风”天气推动德国12月3日日前电价均价超过500欧元/兆瓦时"
+      },
+      "sentences": [
+        {
+          "en": "Germany's day-ahead price averaged well above €500/MWh on 3 December, according to Energy-Charts data cited by top agrar, compared with a November high of about €358/MWh.",
+          "zh": "据top agrar引用的Energy-Charts数据，德国12月3日日前电价均价明显高于500欧元/兆瓦时，而11月最高约为358欧元/兆瓦时。"
+        },
+        {
+          "en": "Cold, still and dark weather hit several countries at once, including Denmark and the UK, so gas plants set the price while gas storage is drawing down faster than expected.",
+          "zh": "寒冷、无风、少光的天气同时影响丹麦、英国等多国，燃气电厂成为边际定价机组，而储气库消耗快于预期。"
+        },
+        {
+          "en": "Futures for January–February 2027 trade above 20 ct/kWh, while April–June contracts are about half of January's level.",
+          "zh": "2027年1—2月期货价格高于20欧分/千瓦时，而4—6月合约约为1月水平的一半。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Such price spikes highlight the capture-price gap between windy and still periods and strengthen the case for pairing onshore wind with storage and for repowering to higher-yield, low-wind turbines.",
+          "zh": "此类价格尖峰凸显了有风与无风时段的捕获电价差，强化了陆上风电配储以及以大代小、换装高产低风速机型的逻辑。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Low-wind-speed performance and availability during winter become stronger selling points, and storage-ready or hybrid offerings may gain weight in German tenders and PPAs.",
+          "zh": "低风速性能和冬季可利用率将成为更有力的卖点，具备配储或混合方案的产品在德国招标与PPA中的分量可能上升。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Service teams: check that turbines and de-icing systems are available ahead of the next windy spell, as availability during high-price hours matters to customers.",
+          "zh": "运维团队：在下一轮大风期前确认机组及除冰系统可用，高电价时段的可利用率对客户尤为重要。"
+        },
+        {
+          "en": "Sales: prepare yield and capture-price analysis for customers comparing turbine options for merchant or PPA-backed projects.",
+          "zh": "销售：为比较机型的市场化或PPA项目客户准备发电量与捕获电价分析。"
+        }
+      ],
+      "source": "top agrar",
+      "url": "https://www.topagrar.com/markt/news/dunkelflaute-treibt-borsenstrompreis-auf-jahreshoch-20031804.html",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "CGN onshore turbine tender: Goldwind, Shanghai Electric Wind and Envision lead 860 MW at about 1,400 yuan/kW",
+        "zh": "中广核陆上风机集采：金风、电气风电、远景领跑860兆瓦，单价约1400元/千瓦"
+      },
+      "sentences": [
+        {
+          "en": "CGN published first-ranked candidates for sections 2–5 of its first 2026 onshore turbine procurement batch, totalling 860 MW out of 1,712 MW.",
+          "zh": "中广核公示2026年第一批陆上风机采购第2—5标段第一中标候选人，合计860兆瓦（全批1712兆瓦）。"
+        },
+        {
+          "en": "Goldwind leads 350 MW in Jilin at 1,405 yuan/kW with 8.5 MW units and 250 MW in Inner Mongolia at 1,409 yuan/kW, while Envision leads 100 MW at 1,400 yuan/kW.",
+          "zh": "金风科技以1405元/千瓦（8.5兆瓦机型）领跑吉林350兆瓦，以1409元/千瓦领跑内蒙古250兆瓦；远景能源以1400元/千瓦领跑100兆瓦。"
+        },
+        {
+          "en": "Shanghai Electric Wind leads 160 MW in Shanxi at about 1,666 yuan/kW, with deliveries scheduled from late December 2026.",
+          "zh": "电气风电以约1666元/千瓦领跑山西160兆瓦，计划自2026年12月底起交付。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Bids clustering around 1,400 yuan/kW for 7.5–10 MW class machines suggest onshore turbine prices in China have stabilised rather than resumed falling after the industry's anti-'involution' pledge.",
+          "zh": "7.5—10兆瓦级机型报价集中在1400元/千瓦左右，表明在行业“反内卷”承诺之后，国内陆上风机价格趋于企稳而非继续下探。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Higher prices in Shanxi's mountainous, smaller-unit sections show that site complexity still earns a premium, while large northern bases remain a volume game for the top OEMs.",
+          "zh": "山西山地、小机型标段价格更高，说明复杂场址仍有溢价；北方大基地则仍是头部整机商的规模之争。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "These are candidate rankings, not final awards: track the formal award notices and any complaints during the publicity period.",
+          "zh": "以上仅为候选人排名而非最终中标：跟踪正式中标公告及公示期内的异议。"
+        },
+        {
+          "en": "Use the ~1,400 yuan/kW reference when pricing upcoming state-owned framework tenders, and check delivery dates (some sections need units from December 2026).",
+          "zh": "在即将到来的央国企框采报价中参考约1400元/千瓦，并核实交付期（部分标段2026年12月起即需供货）。"
+        }
+      ],
+      "source": "新浪 / 风芒能源",
+      "url": "https://k.sina.cn/article_5953466437_162dab0450670bj1jf.html",
+      "published": "2026-11-29"
+    },
+    {
+      "region": "欧洲",
+      "country": "西班牙 Spain",
+      "title": {
+        "en": "Court convicts six in Castilla y León 'wind plot', with 15 years for ex-official",
+        "zh": "西班牙卡斯蒂利亚-莱昂“风电腐败案”宣判：六人获罪，前官员获刑15年"
+      },
+      "sentences": [
+        {
+          "en": "The Valladolid provincial court on 3 December convicted six of eleven defendants, sentencing former regional economy vice-councillor Rafael Delgado to 15 years for extortion, bribery and tax crimes.",
+          "zh": "巴利亚多利德省法院于12月3日判决11名被告中的6人有罪，前地区经济副参赞拉斐尔·德尔加多因敲诈、受贿和税务犯罪被判15年。"
+        },
+        {
+          "en": "The court found that between 2004 and 2015 officials pressured wind developers to hand over stakes by freezing permits, delaying files and threatening their grid evacuation capacity.",
+          "zh": "法院认定，2004至2015年间相关官员通过冻结许可、拖延审批和威胁取消电网送出容量，迫使风电开发商出让项目股权。"
+        },
+        {
+          "en": "Total fines exceed €428 million, including a representative of Iberdrola subsidiary Ibercyl sentenced to five years; the ruling can be appealed.",
+          "zh": "罚金总额超过4.28亿欧元，其中伊维尔德罗拉子公司Ibercyl的代表被判5年；判决尚可上诉。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The verdict is a reminder that discretionary control over permits and grid access creates corruption and legal risk, strengthening the case for transparent, rules-based grid allocation in Spain's repowering wave.",
+          "zh": "该判决提醒业界：对许可和并网的自由裁量权会带来腐败与法律风险，这也强化了西班牙以大代小浪潮中透明、规则化电网分配的必要性。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, it reinforces the need for strict compliance checks on project ownership history before signing supply contracts in Castilla y León and other regions.",
+          "zh": "对整机商而言，这再次说明在卡斯蒂利亚-莱昂等地区签订供货合同前，须严格核查项目股权历史的合规性。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Legal/compliance: screen pipeline projects in Castilla y León for links to the operations named in the ruling before contract signing.",
+          "zh": "法务/合规：签约前筛查卡斯蒂利亚-莱昂项目储备中是否涉及判决中提及的交易。"
+        },
+        {
+          "en": "Track the appeal to the regional high court and whether any permits or ownership transfers are challenged.",
+          "zh": "跟踪向地区高等法院的上诉进展，以及是否有许可或股权转让被提出质疑。"
+        }
+      ],
+      "source": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/condenado-a-15-anos-de-carcel-el-exviceconsejero-rafael-delgado-por-la-trama-eolica-de-castilla-y-leon",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "欧洲",
+      "country": "意大利 Italy",
+      "title": {
+        "en": "Italy's cabinet approves three wind farms totalling about 119 MW but rejects 29 renewable projects",
+        "zh": "意大利内阁批准三座风电场约119兆瓦，同时否决29个可再生能源项目"
+      },
+      "sentences": [
+        {
+          "en": "Italy's Council of Ministers cleared 12 renewable projects, including wind farms of 28.8 MW at Ossi and 54 MW at Telti in Sardinia and 36 MW of six 6 MW turbines at Morcone in Campania.",
+          "zh": "意大利部长会议批准12个可再生能源项目，其中包括撒丁岛奥西28.8兆瓦和泰尔蒂54兆瓦风电场，以及坎帕尼亚莫尔科内由6台6兆瓦机组组成的36兆瓦项目。"
+        },
+        {
+          "en": "The Ossi project was cut from 31 MW, and the cabinet decisions replace the environmental impact assessment ruling under decree-law 50/2022.",
+          "zh": "奥西项目由31兆瓦缩减而来；根据第50/2022号法令，内阁决议替代环评决定。"
+        },
+        {
+          "en": "At the same time, 29 projects across seven regions were rejected, 18 of them in Sardinia.",
+          "zh": "与此同时，七个大区的29个项目被否决，其中18个位于撒丁岛。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Cabinet-level approvals unblock some stuck projects, but the high rejection count, especially in Sardinia, shows Italian onshore wind permitting remains selective and politically sensitive.",
+          "zh": "内阁层面的批准疏通了部分积压项目，但较高的否决数量（尤其是撒丁岛）表明意大利陆上风电审批仍具选择性且政治敏感。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "The approved projects use mid-size turbines of around 6 MW, so they are near-term opportunities for OEMs with compact platforms suited to Italy's hilly sites and transport limits.",
+          "zh": "获批项目采用约6兆瓦级中型机组，对拥有适合意大利丘陵场址和运输限制的紧凑型平台的整机商而言是近期机会。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Identify the developers behind the Ossi, Telti and Morcone projects and check whether turbine tenders are open.",
+          "zh": "查明奥西、泰尔蒂和莫尔科内项目的开发商，确认是否已启动风机招标。"
+        },
+        {
+          "en": "Watch for legal challenges by Sardinia's regional government or local groups that could delay these approvals.",
+          "zh": "关注撒丁岛地方政府或当地团体可能提出的法律挑战，以免审批延误。"
+        }
+      ],
+      "source": "MeteoWeb",
+      "url": "https://www.meteoweb.eu/2026/12/energia-rinnovabile-il-governo-da-il-via-libera-a-12-nuovi-impianti-sardegna-al-centro-delle-decisioni/1002011366/",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "December YEKDEM price for onshore wind and solar rises 1.55% to 297.02 kuruş/kWh",
+        "zh": "12月YEKDEM陆上风电和光伏电价上涨1.55%至297.02库鲁什/千瓦时"
+      },
+      "sentences": [
+        {
+          "en": "EPİAŞ set the December 2026 YEKDEM price for solar and onshore wind at 297.02 kuruş/kWh, up from 292.49 kuruş in November.",
+          "zh": "EPİAŞ公布2026年12月光伏和陆上风电YEKDEM电价为297.02库鲁什/千瓦时，高于11月的292.49库鲁什。"
+        },
+        {
+          "en": "Plants with integrated storage receive 350.33 kuruş/kWh, and a separate domestic-content support of 80.72 kuruş/kWh applies to solar and onshore wind.",
+          "zh": "配套储能电站电价为350.33库鲁什/千瓦时；另有针对光伏和陆上风电的本地化附加支持80.72库鲁什/千瓦时。"
+        },
+        {
+          "en": "The rates apply to YEK-certified plants commissioned between July 2021 and the end of 2030 under Presidential Decision No. 7189.",
+          "zh": "上述电价适用于根据第7189号总统令、在2021年7月至2030年底投运并获YEK证书的电站。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Monthly indexation keeps lira-denominated support broadly tracking inflation, and the storage and local-content premiums continue to steer Turkish projects toward hybrid plants built with domestic components.",
+          "zh": "按月调整使里拉计价的补贴大体跟随通胀；储能和本地化溢价继续引导土耳其项目采用国产部件建设混合电站。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "The local-content premium remains a key reason Turkish developers prefer OEMs with local nacelle, blade or tower supply, which supports factory loading in Türkiye.",
+          "zh": "本地化溢价仍是土耳其开发商偏好在当地拥有机舱、叶片或塔筒供应的整机商的关键原因，有助于提高当地工厂负荷。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Commercial: when quoting Turkish projects, show how your local-content share qualifies for the domestic-component premium.",
+          "zh": "商务：报价土耳其项目时，说明本地化比例如何满足国产部件溢价要求。"
+        },
+        {
+          "en": "Track the monthly YEKDEM updates and the lira exchange rate, since customers' euro-based turbine budgets depend on both.",
+          "zh": "跟踪每月YEKDEM调整及里拉汇率，客户以欧元计价的风机预算取决于两者。"
+        }
+      ],
+      "source": "Yeşil Haber",
+      "url": "https://yesilhaber.net/aralik-2026-yekdem-fiyatlari/",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Pentagon works on 'mitigation agreements' over foreign sourcing as hundreds of wind projects await review",
+        "zh": "国防部就外国供应链问题与风电开发商商讨“缓解协议”，数百个项目仍待审查"
+      },
+      "sentences": [
+        {
+          "en": "A Pentagon official told a court last month that about 400 wind projects were awaiting defence review, and around 41 were reportedly cleared after the Senate passed BAAJA on 19 November, Aktien.news reports.",
+          "zh": "据Aktien.news报道，国防部官员上月向法院表示约有400个风电项目待国防审查，参议院11月19日通过BAAJA后，据报约41个项目获批。"
+        },
+        {
+          "en": "The report says tax credits and foreign supply-chain sourcing remain wind's main open issues, and that the Pentagon is working on 'mitigation agreements' with developers on foreign sourcing.",
+          "zh": "报道称，税收抵免和外国供应链仍是风电的主要悬而未决问题，国防部正就外国采购问题与开发商商讨“缓解协议”。"
+        },
+        {
+          "en": "Energy Secretary Chris Wright said the new law benefits renewables as well as oil and gas, while the NRDC said on 3 December that the administration is still holding up hundreds of wind approvals.",
+          "zh": "能源部长克里斯·赖特表示新法同样惠及可再生能源和油气；而NRDC于12月3日称政府仍在搁置数百个风电审批。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "If defence clearance becomes tied to supply-chain conditions, component origin could become a de facto permitting criterion for US onshore wind, favouring domestic or allied supply.",
+          "zh": "若国防审查与供应链条件挂钩，部件原产地可能成为美国陆上风电事实上的审批标准，利好本土或盟友供应。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "OEMs with US nacelle, blade and tower production may gain an edge, while those relying on Chinese components face questions in customer due diligence.",
+          "zh": "在美国拥有机舱、叶片和塔筒产能的整机商可能占优，依赖中国部件的整机商将在客户尽调中面临追问。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Prepare a clear bill-of-materials origin statement for US bids so customers can respond quickly to any Pentagon mitigation requirements.",
+          "zh": "为美国投标准备清晰的物料清单原产地说明，便于客户快速响应国防部的缓解要求。"
+        },
+        {
+          "en": "Ask customers with projects in the defence-review backlog whether they have been approached about mitigation agreements and what terms are proposed.",
+          "zh": "询问项目处于国防审查积压中的客户是否已被接洽商讨缓解协议，以及拟议条款。"
+        }
+      ],
+      "source": "Aktien.news",
+      "url": "https://www.aktien.news/trump-regierung-offnet-erneuerbaren-energien-nach-genehmigungsreform-die-tur",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Hebei publishes 2026 competitive-allocation list: 13 wind projects, 1.33 GW",
+        "zh": "河北发布2026年部分风光项目竞配清单：13个风电项目共132.55万千瓦"
+      },
+      "sentences": [
+        {
+          "en": "Hebei's development and reform commission on 1 December published a list of 26 projects totalling about 1.46 GW, of which 13 are wind projects with 1,325.5 MW.",
+          "zh": "河北省发改委12月1日发布清单，共26个项目、约146万千瓦，其中风电项目13个、装机132.55万千瓦。"
+        },
+        {
+          "en": "Wind accounts for about 91% of the list, with projects concentrated in Shijiazhuang, Handan and Hengshui; Handan has the most wind projects with four.",
+          "zh": "风电约占清单总量的91%，项目集中在石家庄、邯郸和衡水，其中邯郸风电项目最多，为4个。"
+        },
+        {
+          "en": "The solar part is small and mainly rooftop and highway-interchange distributed PV.",
+          "zh": "光伏部分规模较小，以屋顶光伏和高速互通分布式光伏为主。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The wind-heavy list continues a trend seen in Yunnan and Guangxi of provinces tilting new allocations toward wind as solar saturates midday prices.",
+          "zh": "以风电为主的清单延续了云南、广西等地的趋势：随着光伏压低午间电价，各省新增指标向风电倾斜。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Hebei's southern plains are low-wind-speed sites, so this list mainly supports demand for large-rotor onshore turbines with high towers.",
+          "zh": "河北南部平原属低风速区域，该清单主要利好大叶轮、高塔筒陆上机型的需求。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "The article does not name the developers: obtain the full list from the Hebei DRC notice and map owners to existing key accounts.",
+          "zh": "文章未列出开发商：应从河北发改委通知获取完整清单，并与现有重点客户对应。"
+        },
+        {
+          "en": "Track when these projects move to approval and turbine tendering, likely through the owners' 2027 framework procurements.",
+          "zh": "跟踪这些项目何时进入核准和风机招标，可能通过业主2027年框采进行。"
+        }
+      ],
+      "source": "新浪 / 风电头条",
+      "url": "https://k.sina.cn/article_5953740931_162dee083067046xik.html",
+      "published": "2026-12-01"
+    },
+    {
+      "region": "欧洲",
+      "country": "奥地利 Austria",
+      "title": {
+        "en": "Lower Austria approves two repowering projects worth about €130m, including 7.2 MW turbines at Schrick",
+        "zh": "下奥地利州批准两项以大代小项目，总投资约1.3亿欧元，Schrick采用7.2兆瓦机组"
+      },
+      "sentences": [
+        {
+          "en": "The Lower Austrian government unanimously approved repowering at ÖKOENERGIE's Schrick wind farm and Windkraft Simonsfeld's Steinberg Prinzendorf II site.",
+          "zh": "下奥地利州政府一致批准ÖKOENERGIE的Schrick风电场和Windkraft Simonsfeld的Steinberg Prinzendorf II场址以大代小改造。"
+        },
+        {
+          "en": "At Schrick seven old turbines are replaced with 7.2 MW units, while at Simonsfeld four of six turbines make way for five new ones, lifting capacity from 8 MW to 34.8 MW.",
+          "zh": "Schrick将用7.2兆瓦机组替换7台旧机组；Simonsfeld拆除6台中的4台并新建5台，装机由8兆瓦提升至34.8兆瓦。"
+        },
+        {
+          "en": "Total investment is about €130 million, but Simonsfeld has been promised grid capacity only from 2030.",
+          "zh": "总投资约1.3亿欧元，但Simonsfeld仅获承诺自2030年起提供电网容量。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The projects show repowering can multiply output on existing sites, but grid access dates years away are becoming the binding constraint in Austria's onshore build-out.",
+          "zh": "这些项目表明以大代小可在原址成倍提升发电量，但数年后才能落实的并网时间正成为奥地利陆上风电扩张的主要瓶颈。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Schrick's 7.2 MW units point to a near-term order, while Simonsfeld's 2030 grid date means any supply contract would come later, so OEMs should plan differently for each.",
+          "zh": "Schrick的7.2兆瓦机组意味着近期可能下单，而Simonsfeld因2030年并网，供货合同会更晚，整机商应分别规划。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact ÖKOENERGIE about the Schrick turbine supply, as the article does not name a manufacturer.",
+          "zh": "就Schrick风机供货联系ÖKOENERGIE，文章未披露整机商。"
+        },
+        {
+          "en": "Offer dismantling and service packages for repowering customers, and check whether the remaining two Simonsfeld turbines need extended service.",
+          "zh": "为以大代小客户提供拆除和运维打包方案，并确认Simonsfeld保留的两台机组是否需要延长运维。"
+        }
+      ],
+      "source": "TOP News Österreich",
+      "url": "https://top-news.at/2026/12/03/genehmigung-fuer-windrad-modernisierung-bedeutet-investitionen-von-130-millionen-euro",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Enerjisa Üretim names CFO Mert Yaycıoğlu acting CEO as YEKA wind drives its growth",
+        "zh": "Enerjisa Üretim任命CFO Mert Yaycıoğlu为代理CEO，YEKA风电为其增长主力"
+      },
+      "sentences": [
+        {
+          "en": "Mert Yaycıoğlu, CFO since 2022, became acting CEO of Enerjisa Üretim on 2 December, succeeding İhsan Erbil Bayçöl, who led the company from January 2020 and remains acting board chair.",
+          "zh": "自2022年起任CFO的Mert Yaycıoğlu于12月2日出任Enerjisa Üretim代理CEO，接替自2020年1月起领导公司的İhsan Erbil Bayçöl，后者仍任代理董事长。"
+        },
+        {
+          "en": "As CFO, Yaycıoğlu led financing agreements of more than $2.3 billion, and the company has about 5,000 MW installed with a target of 6,250 MW by end-2028.",
+          "zh": "Yaycıoğlu任CFO期间主导了超过23亿美元的融资协议；公司装机约5000兆瓦，目标是2028年底达到6250兆瓦。"
+        },
+        {
+          "en": "YEKA wind projects are described as a main growth driver for the Sabancı group utility.",
+          "zh": "YEKA风电项目被视为这家萨班哲集团旗下发电企业的主要增长动力。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A finance-focused leader at one of Türkiye's largest wind developers suggests funding and returns discipline will shape how fast its YEKA pipeline is built.",
+          "zh": "土耳其最大风电开发商之一由财务背景高管掌舵，表明融资与回报纪律将决定其YEKA项目的建设节奏。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Expect sharper negotiation on payment terms, financing-linked milestones and long-term service pricing in Enerjisa's future turbine procurements.",
+          "zh": "预计Enerjisa未来风机采购中，付款条件、与融资挂钩的里程碑和长期运维定价的谈判将更为严格。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Key-account teams: request an introductory meeting with the new management and confirm whether procurement timelines for upcoming YEKA phases are unchanged.",
+          "zh": "大客户团队：争取与新管理层会面，确认后续YEKA项目采购时间表是否不变。"
+        },
+        {
+          "en": "Prepare offers that support lender requirements (ECA cover, local content, bankable warranties).",
+          "zh": "准备满足贷款方要求的方案（出口信贷保险、本地化、可融资质保）。"
+        }
+      ],
+      "source": "Yeşil Haber",
+      "url": "https://yesilhaber.net/enerjisa-uretim-ceo-mert-yaycioglu/",
+      "published": "2026-12-02"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Shanxi Zuoyun 200 MW wind project awards ¥491m EPC; site uses twenty 10 MW turbines",
+        "zh": "山西左云200兆瓦风电项目EPC以4.91亿元定标，采用20台10兆瓦风机"
+      },
+      "sentences": [
+        {
+          "en": "A consortium led by Shanxi Installation Group won the EPC contract for the 200 MW Zuoyun Zhaoyu wind project for 491 million yuan, with results published on 2 December and a 600-day schedule.",
+          "zh": "以山西省安装集团为首的联合体以4.91亿元中标左云县曌煜200兆瓦风电项目EPC总承包，结果于12月2日公示，工期600天。"
+        },
+        {
+          "en": "The project in Datong will install twenty 10 MW turbines and a 220 kV substation, with total investment of 876 million yuan.",
+          "zh": "项目位于大同，拟安装20台10兆瓦风机并建设一座220千伏升压站，总投资8.76亿元。"
+        },
+        {
+          "en": "Shanghai Electric Wind won the turbine supply in May 2026 for 250 million yuan, and the 220 kV export line is due to be tendered in December.",
+          "zh": "上海电气风电已于2026年5月以2.50亿元中标风机供货，220千伏送出线路计划于12月招标。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The turbine order works out to about 1,250 yuan/kW for 10 MW onshore machines, showing how large units are pushing equipment cost per kW down even in inland projects.",
+          "zh": "按此计算，10兆瓦陆上机组风机价格约1250元/千瓦，说明大机组正把内陆项目的单位千瓦设备成本进一步压低。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "With the turbine contract under a third of total investment, OEMs competing for 10 MW-class onshore orders will need to win on logistics, installation and lifecycle cost rather than headline price alone.",
+          "zh": "风机合同不到总投资的三分之一，争夺10兆瓦级陆上订单的整机商需在物流、吊装和全生命周期成本上取胜，而非仅比报价。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Follow the export-line tender in December, as grid connection timing will determine when the turbines are delivered.",
+          "zh": "关注12月送出线路招标，并网时间将决定风机交付节点。"
+        },
+        {
+          "en": "Approach the EPC consortium about installation support and crane planning for 10 MW units in northern Shanxi's winter conditions.",
+          "zh": "就晋北冬季条件下10兆瓦机组的吊装支持与起重机规划接洽EPC联合体。"
+        }
+      ],
+      "source": "新浪 / 晋融社",
+      "url": "https://k.sina.cn/article_7860759760_1d489acd000101iqre.html",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "MLK Group secures BImSchG permits for more than 190 MW of wind projects",
+        "zh": "MLK集团获得逾190兆瓦风电项目BImSchG许可"
+      },
+      "sentences": [
+        {
+          "en": "MLK Group said on 3 December it has received permits under the Federal Immission Control Act for wind projects totalling more than 190 MW in recent months.",
+          "zh": "MLK集团12月3日表示，近几个月已获得总计逾190兆瓦风电项目的《联邦排放控制法》（BImSchG）许可。"
+        },
+        {
+          "en": "They include about 91 MW in the Rhineland, 78 MW in Odervorland and 28 MW in Hocheifel, covering new permits, amendments and repowering.",
+          "zh": "其中包括莱茵兰约91兆瓦、奥德福兰78兆瓦和霍赫艾菲尔28兆瓦，涵盖新许可、许可变更和以大代小项目。"
+        },
+        {
+          "en": "A further 36 MW project in Uckermark is expected to be approved soon, which would lift the total above 220 MW.",
+          "zh": "乌克马克另一36兆瓦项目预计很快获批，届时总量将超过220兆瓦。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Mid-sized developers keep adding permitted capacity, which adds to auction competition and helps explain falling German award prices.",
+          "zh": "中型开发商持续增加获许可容量，加剧了招标竞争，也部分解释了德国中标价下降的原因。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Newly permitted projects usually bid in the next auctions and order turbines after an award, so these permits are a 2027 order pipeline rather than immediate orders.",
+          "zh": "新获许可项目通常参加下一轮招标、中标后再订购风机，因此这些许可属于2027年订单储备，而非即时订单。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact MLK to learn which projects will bid on 1 February 2027 and which turbine types are permitted, since the article names none.",
+          "zh": "联系MLK了解哪些项目将参加2027年2月1日招标及许可机型，文章未披露。"
+        },
+        {
+          "en": "Check whether the permitted turbine types match your platforms, as changing the type later requires a permit amendment.",
+          "zh": "确认许可机型是否匹配自身平台，后期更换机型需办理许可变更。"
+        }
+      ],
+      "source": "Windkraft-Journal",
+      "url": "https://www.windkraft-journal.de/2026/12/03/mlk-gruppe-erhaelt-bimschg-genehmigungen-fuer-windenergieprojekte-mit-mehr-als-190-megawatt/229992",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "GlobalData: Türkiye among the few countries set to exceed their 2035 onshore wind target",
+        "zh": "GlobalData：土耳其属少数有望超额完成2035年陆上风电目标的国家"
+      },
+      "sentences": [
+        {
+          "en": "A GlobalData report cited by Rüzgar Enerjisi on 3 December says most countries with wind targets will miss them, mainly due to grid limits, permitting delays and policy changes.",
+          "zh": "Rüzgar Enerjisi于12月3日引用GlobalData报告称，大多数设有风电目标的国家将无法实现目标，主要原因是电网限制、审批延误和政策变化。"
+        },
+        {
+          "en": "Türkiye is named among the countries expected to exceed their 2035 onshore wind target, after recording its highest annual wind additions in 2025.",
+          "zh": "土耳其在2025年创下年度风电新增装机纪录，被列为有望超额完成2035年陆上风电目标的国家之一。"
+        },
+        {
+          "en": "Globally, GlobalData says wind additions rose 36.7% in 2025, with China accounting for about three-quarters.",
+          "zh": "GlobalData称，2025年全球风电新增装机增长36.7%，其中中国约占四分之三。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "An outside forecast that Türkiye will outrun its target supports the view that it is one of Europe's most reliable onshore growth markets, even as other markets struggle with grids and permits.",
+          "zh": "外部机构预测土耳其将超额完成目标，进一步印证其是欧洲最可靠的陆上风电增长市场之一，而其他市场正受困于电网和审批。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Sustained Turkish volumes justify local manufacturing investment, but they also attract more competitors, including Chinese OEMs building plants in the country.",
+          "zh": "土耳其持续的装机规模支撑本地制造投资，但也会吸引更多竞争者，包括在当地建厂的中国整机商。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "The article gives no numeric forecast for Türkiye: obtain the GlobalData figures before using them in market planning.",
+          "zh": "文章未给出土耳其的具体预测数值：在用于市场规划前应获取GlobalData原始数据。"
+        },
+        {
+          "en": "Review Turkish factory capacity plans against a multi-year pipeline that includes storage-linked projects expected mainly from 2027.",
+          "zh": "结合主要自2027年起建设的配储项目储备，复核土耳其工厂产能规划。"
+        }
+      ],
+      "source": "Rüzgar Enerjisi",
+      "url": "https://ruzgarenerjisi.com.tr/globaldata-cogu-ulke-ruzgar-hedeflerini-kaciracak-turkiye-2035-kara-hedefini-asmaya-yoneliyor",
+      "published": "2026-12-03"
+    }
+  ]
+}
