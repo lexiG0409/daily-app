@@ -491,7 +491,6 @@ $('t-new').onclick = () => startNewTodo();
 // ================================
 const CATEGORIES = [
   { id: 'food',      name: '餐饮', emoji: '🍜' },
-  { id: 'grocery',   name: '买菜', emoji: '🥬' },
   { id: 'market',    name: '超市', emoji: '🛒' },
   { id: 'shopping',  name: '购物', emoji: '🛍️' },
   { id: 'transport', name: '交通', emoji: '🚇' },
@@ -514,6 +513,11 @@ const CURRENCIES = [
 ];
 
 let expenses = store.get('expenses', []);
+// "买菜"分类已去掉：以前记成买菜的，自动并入"超市"
+if (expenses.some(x => x.cat === 'grocery')) {
+  expenses.forEach(x => { if (x.cat === 'grocery') x.cat = 'market'; });
+  store.set('expenses', expenses);
+}
 let rates = store.get('rates', null);     // { date, fetchedOn, rates: { CNY: 7.8, ... } }  意思是 1€ = 7.8¥
 let bMonth = todayStr().slice(0, 7);      // 正在看的月份，例 "2026-11"
 let bEditing = null;                      // 正在修改的那一笔（新建时为空）
