@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T06:05:00+01:00",
+  "items": [
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "UBA: Germany added about 6.5 GW of onshore wind in 2026, hitting the EEG target pace for the first time",
+        "zh": "联邦环境署：德国2026年陆上风电新增约6.5吉瓦，首次达到EEG目标节奏"
+      },
+      "sentences": [
+        {
+          "en": "Preliminary figures from the Federal Environment Agency (UBA) put net onshore wind additions in 2026 at about 6,500 MW, roughly 42% more than in 2025.",
+          "zh": "德国联邦环境署（UBA）初步数据显示，2026年陆上风电净新增装机约6,500兆瓦，比2025年增长约42%。"
+        },
+        {
+          "en": "UBA says this would be the first year onshore additions reach the annual level targeted under the EEG 2023, while onshore turbines generated about 117.5 TWh.",
+          "zh": "UBA表示，这将是陆上风电新增装机首次达到《可再生能源法》（EEG 2023）设定的年度目标水平；陆上风电全年发电量约1,175亿千瓦时。"
+        },
+        {
+          "en": "Renewables covered about 59% of gross electricity consumption in 2026, up from about 55% in 2025, with wind supplying more than 47% of renewable generation.",
+          "zh": "2026年可再生能源约占德国总用电量的59%（2025年约55%），其中风电贡献了超过47%的可再生能源发电量。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The figure confirms that the 2023–2025 permitting and auction wave is now turning into installations, giving Germany the largest and most predictable onshore volume in Europe.",
+          "zh": "这一数据表明，2023–2025年的审批与招标高峰正在转化为实际装机，德国已成为欧洲规模最大、可预期性最高的陆上风电市场。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a 6.5 GW installation year means German factory, logistics and installation crews are running near full load, and the installed fleet feeding long-term service contracts is growing quickly.",
+          "zh": "从整机商角度看，6.5吉瓦的年装机意味着德国本土工厂、物流和吊装团队接近满负荷运转，可转化为长期运维合同的存量机组也在快速增长。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check that 2027 delivery and installation slots match the record award volumes from the 2025–2026 auctions, especially crane and transport capacity in Q2–Q3.",
+          "zh": "核查2027年交付与吊装排产能否匹配2025–2026年创纪录的中标规模，尤其是二、三季度的吊车与运输能力。"
+        },
+        {
+          "en": "Use the newly commissioned fleet to push full-scope service extensions with customers whose warranty periods start in 2026.",
+          "zh": "针对2026年投运、质保期刚开始的客户，提前推进全范围运维合同延期。"
+        },
+        {
+          "en": "Watch the final UBA/AGEE-Stat and Fachagentur Wind an Land year-end numbers in January to confirm the preliminary estimate.",
+          "zh": "关注1月份UBA/AGEE-Stat及陆上风电专业机构（FA Wind）发布的年终正式数据，以确认初步估算。"
+        }
+      ],
+      "source": "Solarserver",
+      "url": "https://solarserver.de/2026/12/04/umweltbundesamt-60-prozent-des-stroms-in-2026-aus-erneuerbaren-energien",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "EEG 2027 vote planned for 11 December is off; 43 groups including BWE urge passage, law could slip to February",
+        "zh": "原定12月11日的EEG 2027表决取消，包括BWE在内的43个组织呼吁通过，法案或拖至2月"
+      },
+      "sentences": [
+        {
+          "en": "According to top agrar, the Bundestag vote on the EEG reform that had been planned for 11 December will not take place, as the CDU/CSU group reportedly lacks a majority for the 30 November coalition compromise and asked for more time.",
+          "zh": "据top agrar报道，原定12月11日在联邦议院进行的EEG改革表决将不会举行，原因是联盟党议会党团据称未能就11月30日的执政联盟妥协方案凝聚多数，并要求更多时间。"
+        },
+        {
+          "en": "If the decision moves into the new year, the law might not pass until February, even though the new EEG is meant to apply from 1 January 2027.",
+          "zh": "若推迟到明年，法案可能要到2月才能通过，而新版EEG原定于2027年1月1日生效。"
+        },
+        {
+          "en": "A joint appeal by 43 associations and companies, including the German Wind Energy Association (BWE), called for the EEG and grid-connection package to be passed in the coming session week as planned.",
+          "zh": "包括德国风能协会（BWE）在内的43家协会和企业联合呼吁，按计划在下一个会议周通过EEG修订和电网接入法案包。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A gap in the legal framework at the turn of the year adds policy risk just as onshore auctions are heavily oversubscribed and award prices are falling.",
+          "zh": "在陆上招标严重超额认购、中标价持续走低之际，年初可能出现的法律空档增加了政策风险。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs the main risk is not current orders but the 2027 auction rules and grid-connection terms that will shape customers' bids, and therefore the timing of the next wave of turbine contracts.",
+          "zh": "对整机商而言，主要风险不在现有订单，而在于2027年的招标规则和并网条款——它们决定客户如何报价，也决定下一波风机合同的签约时点。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask German customers whether any turbine supply agreements or FIDs are being held until the EEG and grid package are final.",
+          "zh": "询问德国客户是否有风机供货合同或投资决策因EEG和电网法案未定而暂缓。"
+        },
+        {
+          "en": "Track the Bundestag agenda for the last session week and the Bundesrat's final 2026 sitting on 18 December.",
+          "zh": "跟踪联邦议院最后一个会议周的议程，以及联邦参议院12月18日的年内最后一次会议。"
+        }
+      ],
+      "source": "top agrar",
+      "url": "https://www.topagrar.com/energie/news/eeg-novelle-steht-auf-der-kippe-biogasbranche-kampft-um-kompromiss-20031908.html",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Pentagon cleared 41 wind projects in the past month, but 300+ still await review; BAAJA opens a path to sue",
+        "zh": "五角大楼过去一个月放行41个风电项目，但仍有300多个待审；BAAJA为起诉开路"
+      },
+      "sentences": [
+        {
+          "en": "A report carried by the Star-Advertiser says more than 300 wind projects are waiting for Defense Department radar and flight-path reviews, a process largely halted since April despite a court order.",
+          "zh": "《星报-广告人报》转载的报道称，有300多个风电项目在等待国防部的雷达和航线影响审查；尽管有法院命令，该程序自4月以来基本停滞。"
+        },
+        {
+          "en": "In the past month DoD cleared 41 projects in states including Illinois, New York, Texas and Wyoming, and industry groups say about 50 more raise no security concerns.",
+          "zh": "过去一个月，国防部放行了伊利诺伊、纽约、得克萨斯、怀俄明等州的41个项目；行业团体称另有约50个项目不存在安全问题。"
+        },
+        {
+          "en": "Under the new BAAJA law, developers can sue agencies for unreasonable delays, with claims possible in six to nine months, though industry leaders expect courts may be needed to force approvals.",
+          "zh": "根据新的BAAJA法，开发商可就“不合理拖延”起诉联邦机构，六到九个月后即可提起诉讼，但行业人士预计可能需要法院介入才能推动审批。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The clearances show the federal bottleneck is starting to move, but the bulk of the US onshore pipeline still depends on reviews that the administration can slow.",
+          "zh": "这批放行表明联邦层面的瓶颈开始松动，但美国陆上风电大部分储备项目仍受制于政府可以放缓的审查流程。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, each cleared project is a candidate to convert reservations into firm orders, while stalled ones risk missing equipment-timing windows tied to tax credits.",
+          "zh": "对整机商而言，每个获批项目都可能把预留产能转化为确定订单；而停滞项目则可能错过与税收抵免挂钩的设备交付窗口。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Map which of your US backlog and pipeline projects are among the 41 cleared and contact those customers about firming delivery schedules.",
+          "zh": "梳理在手及储备的美国项目中有哪些在这41个获批项目之列，并联系客户确认交付排期。"
+        },
+        {
+          "en": "For projects still waiting, review contract clauses on delays, price validity and reservation fees.",
+          "zh": "对仍在等待审批的项目，复核合同中的延期、报价有效期和产能预留费条款。"
+        }
+      ],
+      "source": "Honolulu Star-Advertiser",
+      "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/trump-signs-bill-that-could-curb-his-attacks-on-wind-and-solar/",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "SPIC's 6 GW Ulanqab base: first turbine of the 1.2 GW second batch connected, full connection targeted by year-end",
+        "zh": "国家电投乌兰察布600万千瓦基地：第二批120万千瓦首台风机并网，计划年底全容量并网"
+      },
+      "sentences": [
+        {
+          "en": "On 5 December the first turbine of the 1.2 GW second batch of SPIC's Ulanqab wind base, a 6 GW demonstration project described as the world's largest single onshore wind project, was connected to the grid.",
+          "zh": "12月5日，国家电投乌兰察布风电基地一期600万千瓦示范项目第二批120万千瓦本地消纳工程首台风机并网发电；该基地被称为全球陆上单体最大风电项目。"
+        },
+        {
+          "en": "The batch comprises 131 high-power turbines with domestically made core equipment, and the project aims for full-capacity connection by the end of the year.",
+          "zh": "该批次共131台大功率风机，核心设备实现国产化，项目计划年底实现全容量并网。"
+        },
+        {
+          "en": "It is expected to supply about 3 billion kWh of green power a year.",
+          "zh": "预计年供绿电约30亿千瓦时。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A year-end push to connect over 100 more turbines shows that large base projects remain a key driver of China's onshore installations, and of winter-peak supply.",
+          "zh": "年底前还要并网百余台风机，说明大基地项目仍是中国陆上风电装机和迎峰度冬保供的重要支撑。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "The article does not name the turbine supplier, but a 131-unit year-end commissioning rush puts heavy demand on the supplier's commissioning crews and spare-parts stock in cold conditions.",
+          "zh": "报道未披露整机商，但年底集中调试131台机组，对供应商在严寒条件下的调试团队和备件储备提出很高要求。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check whether your service teams in Inner Mongolia have capacity for winter commissioning and early-warranty support at base projects.",
+          "zh": "核查内蒙古区域的服务团队是否有能力承担大基地项目的冬季调试和初期质保支持。"
+        },
+        {
+          "en": "Track the later phases of the Ulanqab base and similar SPIC base projects for upcoming turbine tenders.",
+          "zh": "跟踪乌兰察布基地后续阶段及国家电投其他基地项目的风机招标动向。"
+        }
+      ],
+      "source": "21世纪经济报道",
+      "url": "https://m.21jingji.com/article/20261206/herald/7890006ec4725839b789a97c76e22caa.html",
+      "published": "2026-12-06"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Industrial Info: more than $12 billion of US wind projects slated to start in Q1 2027, mostly in Texas and Wyoming",
+        "zh": "Industrial Info：逾120亿美元美国风电项目计划于2027年一季度开工，主要在得州和怀俄明"
+      },
+      "sentences": [
+        {
+          "en": "Industrial Info Resources tracks more than $12 billion of wind projects scheduled to kick off in the first quarter of 2027, of which about $9.5 billion has at least a 70% likelihood of starting on time.",
+          "zh": "Industrial Info Resources统计，计划于2027年一季度启动的风电项目投资超过120亿美元，其中约95亿美元按期开工的可能性在70%以上。"
+        },
+        {
+          "en": "More than 75% of that value is in Texas or Wyoming, and listed projects include AES's 900 MW Felix 2 and Intersect Power's 500 MW Meitner with 111 Vestas turbines.",
+          "zh": "其中超过75%位于得克萨斯州或怀俄明州，名单包括AES的900兆瓦Felix 2项目，以及采用111台维斯塔斯风机的Intersect Power 500兆瓦Meitner项目。"
+        },
+        {
+          "en": "Citing the EIA, the firm says wind generation rose about 15% year on year in summer 2026.",
+          "zh": "该机构援引美国能源信息署（EIA）数据称，2026年夏季风电发电量同比增长约15%。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A sizeable near-term construction pipeline suggests US onshore activity is holding up despite federal headwinds, with data-centre demand, such as Meta's PPA for Enbridge's Cone wind farm, playing a role.",
+          "zh": "规模可观的近期开工储备表明，尽管联邦层面逆风，美国陆上风电活动仍保持韧性，数据中心需求（如Meta与Enbridge的Cone风电场签订购电协议）是推动因素之一。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Vestas and GE Vernova are already named on several of these projects, so the competitive question for others is mainly about later phases and repowering rather than these starts.",
+          "zh": "维斯塔斯和GE Vernova已出现在多个项目中，其他整机商的机会更多在后续期次和以大代小改造，而非这批即将开工的项目。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Confirm that Q1 2027 start dates in your backlog are matched by turbine delivery slots and transport permits in Texas and Wyoming.",
+          "zh": "确认在手订单中2027年一季度开工的项目，其风机交付档期及得州、怀俄明的运输许可已落实。"
+        },
+        {
+          "en": "Monitor which of the projects with less than 70% start likelihood slip, as that could shift delivery requests into later 2027.",
+          "zh": "关注开工可能性低于70%的项目是否延期，这可能使交付需求推迟到2027年下半年。"
+        }
+      ],
+      "source": "Industrial Info Resources",
+      "url": "https://www.industrialinfo.com/news/article/wind-energy-inches-upward-in-us-power-generation-portfolio--365291",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Alaçatı repowering: 12 old turbines replaced by two domestic 4.3 MW units; minister cites up to 65% local content",
+        "zh": "阿拉恰特风电场以大代小：12台老旧风机换成2台4.3兆瓦国产机组，部长称国产化率最高65%"
+      },
+      "sentences": [
+        {
+          "en": "Energy Minister Alparslan Bayraktar announced on 5 December that the Alaçatı wind farm in İzmir, one of Türkiye's first, has replaced 12 ageing turbines with two domestic 4.3 MW turbines built in an EÜAŞ–ASELSAN collaboration.",
+          "zh": "能源部长阿尔帕斯兰·巴伊拉克塔尔12月5日宣布，伊兹密尔的阿拉恰特风电场（土耳其最早的风电场之一）已用国有发电公司EÜAŞ与ASELSAN合作的2台4.3兆瓦国产风机替换了12台老旧机组。"
+        },
+        {
+          "en": "Capacity rose from 7.2 MW to 8.6 MW, and Bayraktar said the turbines reach up to 65% local content, with expected output of about 30 million kWh a year.",
+          "zh": "装机容量由7.2兆瓦增至8.6兆瓦；部长称新机组国产化率最高达65%，预计年发电量约3,000万千瓦时。"
+        },
+        {
+          "en": "He put Türkiye's wind capacity at over 15,000 MW against a 2040 target of 63,000 MW.",
+          "zh": "他表示，土耳其风电装机已超过15,000兆瓦，2040年目标为63,000兆瓦。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "The project is small, but it signals state backing for a domestic turbine line and for repowering Türkiye's oldest wind sites.",
+          "zh": "项目规模虽小，但释放出政府支持本土风机产品线以及推动老旧风电场以大代小的信号。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "A state-backed domestic product adds a potential competitor in local-content-sensitive tenders, while repowering of early sites opens a new segment for all OEMs present in Türkiye.",
+          "zh": "有国资背景的国产机型可能成为对国产化率敏感项目中的新竞争者；同时早期风电场的改造也为在土耳其的整机商打开了新细分市场。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Identify owners of other pre-2010 Turkish wind farms and approach them with repowering offers.",
+          "zh": "梳理2010年前投运的土耳其风电场业主，主动提供以大代小改造方案。"
+        },
+        {
+          "en": "Check how local-content thresholds in YEKA and incentive schemes are calculated, as this domestic design may set a reference point.",
+          "zh": "核查YEKA及激励政策中国产化率的计算方法，该国产机型可能成为参照基准。"
+        }
+      ],
+      "source": "Star (İHA)",
+      "url": "https://www.star.com.tr/ekonomi/bakan-bayraktar-ruzgar-turbinlerinde-yuzde-65-yerlilige-ulastik-haber-2057831/",
+      "published": "2026-12-05"
+    },
+    {
+      "region": "欧洲",
+      "country": "丹麦 Denmark",
+      "title": {
+        "en": "Vestas installs V182-7.2 MW prototype nacelle at Østerild; series ramp-up planned from end-2027",
+        "zh": "维斯塔斯在厄斯特里尔安装V182-7.2MW样机机舱，计划2027年底起量产爬坡"
+      },
+      "sentences": [
+        {
+          "en": "Vestas has installed the prototype nacelle of its V182-7.2 MW onshore turbine at the Østerild test centre in Denmark, about two months after unveiling the model.",
+          "zh": "维斯塔斯在丹麦厄斯特里尔测试中心安装了V182-7.2MW陆上风机的样机机舱，距该机型发布约两个月。"
+        },
+        {
+          "en": "The rotor grows from 172 m to 182 m with 89 m blades, which Vestas expects to raise annual energy yield by 4–6% at the same rated power.",
+          "zh": "风轮直径由172米增至182米，叶片长89米，维斯塔斯预计在额定功率不变的情况下年发电量提升4–6%。"
+        },
+        {
+          "en": "The new blades will be fitted in 2027, series production should ramp up from the end of 2027, and SR Energy has ordered four units for the roughly 29 MW Staverhult project in Sweden.",
+          "zh": "新叶片将于2027年装上样机，计划2027年底开始量产爬坡；SR Energy已为瑞典约29兆瓦的Staverhult项目订购4台。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Growing rotors on an unchanged 7 MW-class platform is how Western OEMs are trying to cut cost per MWh without new drivetrain risk.",
+          "zh": "在7兆瓦级平台不变的基础上加大风轮，是西方整机商在不增加传动链风险的前提下降低度电成本的主要路径。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Competitors bidding against the V172 in Germany and the Nordics should expect the V182 in offers for 2028+ deliveries, raising the yield bar in low-wind tenders.",
+          "zh": "在德国和北欧与V172竞争的整机商，应预期V182会出现在2028年以后交付的报价中，抬高低风速项目的发电量门槛。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Prepare yield comparisons against the V182 for 2028–2029 delivery tenders, particularly at tip-height-limited sites.",
+          "zh": "针对2028–2029年交付的项目，准备与V182的发电量对比，尤其是有叶尖高度限制的场址。"
+        },
+        {
+          "en": "Watch for the first German orders naming the V182 and their delivery dates.",
+          "zh": "关注首批在德国指定V182的订单及其交付时间。"
+        }
+      ],
+      "source": "IWR",
+      "url": "https://www.iwr.de/news.php?id=40235",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Hebei opens investor tenders for 11 wind projects totalling 1.53 GW in Cangzhou, Hengshui and Handan",
+        "zh": "河北发布11个风电项目投资主体招标，合计152.75万千瓦，分布在沧州、衡水、邯郸"
+      },
+      "sentences": [
+        {
+          "en": "Hebei's public resource trading platform has published investor-selection tenders for 11 wind projects with a combined 1,527.5 MW.",
+          "zh": "河北省公共资源交易平台发布了11个风电项目的投资主体招标公告，合计装机152.75万千瓦。"
+        },
+        {
+          "en": "The largest is the 325 MW Guantao No. 3 project in Handan, and the list also includes four Cangzhou sites of 100–150 MW and three 30 MW projects in Hengshui.",
+          "zh": "其中规模最大的是邯郸馆陶县3号风电项目（32.5万千瓦），另有沧州4个10–15万千瓦项目，以及衡水3个3万千瓦项目。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "These are low-wind plain sites in southern Hebei, so the tenders keep demand alive for long-rotor, tall-tower onshore turbines in central and eastern China.",
+          "zh": "这些项目位于冀南平原低风速地区，将持续支撑中东部市场对长叶片、高塔筒陆上机型的需求。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Turbine procurement will follow only after investors are chosen, so for OEMs this is an early pipeline signal rather than an order, likely for 2027 deliveries.",
+          "zh": "风机采购要等投资主体确定后才会启动，因此对整机商而言这是早期储备信号而非订单，交付大概率在2027年。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Find out which developers bid for these projects and start early technical exchanges on low-wind models with them.",
+          "zh": "了解参与竞标的开发商，提前与其开展低风速机型的技术交流。"
+        },
+        {
+          "en": "Track the award announcements and the follow-up turbine tenders from Hebei.",
+          "zh": "跟踪河北这批项目的中标公告及后续风机招标。"
+        }
+      ],
+      "source": "新浪财经",
+      "url": "https://k.sina.cn/article_5952915720_162d249080670589di.html",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "欧洲",
+      "country": "英国 United Kingdom",
+      "title": {
+        "en": "443 MW Viking onshore wind farm in Shetland knocked offline by HVDC converter fault",
+        "zh": "设得兰443兆瓦Viking陆上风电场因直流换流站故障停运"
+      },
+      "sentences": [
+        {
+          "en": "SSE's 443 MW Viking wind farm, one of the UK's largest onshore projects with 103 Vestas V117 turbines, went offline after a fault at the Kergord HVDC converter station on 3 December.",
+          "zh": "SSE旗下443兆瓦的Viking风电场（英国最大陆上风电项目之一，配备103台维斯塔斯V117风机）因12月3日Kergord直流换流站故障而停运。"
+        },
+        {
+          "en": "SSEN Transmission said investigations were under way; a similar outage at the same station in July took several days to fix, according to Recharge.",
+          "zh": "据Recharge报道，输电公司SSEN表示正在调查原因；该换流站7月曾发生类似故障，花了数天才修复。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Remote onshore wind that depends on a single HVDC link carries concentrated export risk, which affects project revenues and how lenders view such assets.",
+          "zh": "依赖单条直流外送通道的偏远陆上风电项目，送出风险高度集中，会影响项目收益及融资方对此类资产的判断。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "The turbines themselves are not at fault, but repeated grid outages can trigger contract discussions on availability guarantees and on restart procedures after long stops.",
+          "zh": "故障并非风机本身问题，但反复的电网停运可能引发关于可利用率保证及长时间停机后重启流程的合同讨论。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Review service agreements for clear exclusions of grid-side outages from availability calculations.",
+          "zh": "复核运维合同，确保电网侧停运明确排除在可利用率计算之外。"
+        },
+        {
+          "en": "For projects relying on new HVDC links, check the grid-outage and curtailment assumptions in customers' business cases.",
+          "zh": "对于依赖新建直流通道的项目，核查客户商业模型中的电网停运和限电假设。"
+        }
+      ],
+      "source": "Recharge (via National Wind Watch)",
+      "url": "https://www.wind-watch.org/news/2026/12/05/major-uk-wind-farm-knocked-offline-by-equipment-failure/",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Teras wind-plus-storage project in Tekirdağ files final EIA report, cut to 23 turbines for 170 MWe",
+        "zh": "泰基尔达Teras风储项目提交最终环评报告，缩减至23台风机、170兆瓦"
+      },
+      "sentences": [
+        {
+          "en": "Sinekci Elektrik submitted the final EIA report for the Teras wind farm in Saray, Tekirdağ, on 2 December, with 180 MWm/170 MWe of wind and a 170 MW/170 MWh storage unit.",
+          "zh": "Sinekci Elektrik于12月2日提交了泰基尔达萨赖县Teras风电场的最终环评报告，规模为180兆瓦机械/170兆瓦电气，并配套170兆瓦/170兆瓦时储能。"
+        },
+        {
+          "en": "The layout has shrunk from 70 turbines in 2024 to 23, after EPDK approved the 23-turbine amendment on 2 November.",
+          "zh": "风机数量由2024年方案的70台减至23台，土耳其能源市场监管局（EPDK）已于11月2日批准23台方案的变更。"
+        },
+        {
+          "en": "Yeşil Haber notes that a final report does not yet mean EIA approval or construction start.",
+          "zh": "Yeşil Haber指出，提交最终报告并不意味着已获环评批准或开工。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Fewer, larger turbines plus one-to-one storage is becoming the standard design for new Turkish wind licences.",
+          "zh": "更少、更大的风机加上1:1配储，正在成为土耳其新风电许可的标准设计。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Twenty-three turbines for 180 MWm implies units of roughly 7–8 MW, a class where Chinese and Western OEMs compete directly in Türkiye; this is our calculation, not a figure from the source.",
+          "zh": "180兆瓦机械容量对应23台风机，意味着单机约7–8兆瓦（此为推算，非来源数据），这一功率段正是中外整机商在土耳其正面竞争的区间。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact Sinekci to learn the turbine selection timeline once the EIA decision is issued.",
+          "zh": "联系Sinekci，了解环评决定下达后的风机选型时间表。"
+        },
+        {
+          "en": "Prepare a combined wind-plus-storage offer, as the 170 MWh battery may be bundled in procurement.",
+          "zh": "准备风机加储能的组合报价，170兆瓦时储能可能与风机捆绑采购。"
+        }
+      ],
+      "source": "Yeşil Haber",
+      "url": "https://yesilhaber.net/teras-res-nihai-ced-23-turbin/",
+      "published": "2026-12-05"
+    },
+    {
+      "region": "中国",
+      "country": "菲律宾 Philippines",
+      "title": {
+        "en": "Goldwind wins 56 MW onshore turbine deal from Citicore in the Philippines",
+        "zh": "金风科技获菲律宾Citicore 56兆瓦陆上风机订单"
+      },
+      "sentences": [
+        {
+          "en": "Goldwind has signed a turbine supply deal with Citicore Wind Aklan Inc for a 56 MW onshore wind project in the Philippines.",
+          "zh": "金风科技与Citicore Wind Aklan Inc签署了菲律宾一个56兆瓦陆上风电项目的风机供货协议。"
+        },
+        {
+          "en": "A Renewables Now headline says Goldwind's 8 MW turbines were picked for the project; the timeline was not disclosed.",
+          "zh": "据Renewables Now标题，该项目选用金风8兆瓦机型；项目时间表未披露。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Southeast Asia is becoming a steady outlet for Chinese onshore turbines as developers there scale up wind tenders.",
+          "zh": "随着当地开发商扩大风电规模，东南亚正成为中国陆上风机稳定的出口市场。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Placing an 8 MW-class onshore model in a typhoon-exposed market shows Chinese OEMs competing on large platforms abroad, not just on price.",
+          "zh": "在受台风影响的市场投放8兆瓦级陆上机型，表明中国整机商在海外依靠大型平台竞争，而不只是拼价格。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check typhoon-class certification and local service coverage of your own offers for Philippine projects.",
+          "zh": "核查自身在菲律宾项目报价中的抗台风认证及本地服务覆盖能力。"
+        },
+        {
+          "en": "Track the next rounds of the Philippine green energy auctions for further onshore wind demand.",
+          "zh": "跟踪菲律宾绿色能源拍卖后续轮次的陆上风电需求。"
+        }
+      ],
+      "source": "Sustainable Construction Now",
+      "url": "https://www.sustainableconstruction-now.com/article/566837/goldwind-secures-56mw-philippine-turbine-deal",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "欧洲",
+      "country": "英国 United Kingdom",
+      "title": {
+        "en": "RES files for 99.2 MW, 16-turbine Kinnelhead wind farm in Dumfries and Galloway",
+        "zh": "RES为邓弗里斯-加洛韦99.2兆瓦、16台风机的Kinnelhead风电场提交申请"
+      },
+      "sentences": [
+        {
+          "en": "RES has submitted an application to the Scottish Government's Energy Consents Unit for the 99.2 MW Kinnelhead wind farm, about 7 km west of Beattock.",
+          "zh": "RES已向苏格兰政府能源许可部门提交申请，拟建99.2兆瓦的Kinnelhead风电场，位于Beattock以西约7公里。"
+        },
+        {
+          "en": "The 16-turbine project is estimated to bring about £180 million to the region over development, construction and a 50-year operating life.",
+          "zh": "该项目共16台风机，预计在开发、建设及50年运营期内为当地带来约1.8亿英镑经济效益。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "At 99.2 MW over 16 turbines (about 6.2 MW each, by our calculation), the project fits the pattern of Scottish onshore schemes sized just under 100 MW with large turbines.",
+          "zh": "该项目99.2兆瓦对应16台风机（推算单机约6.2兆瓦），符合苏格兰陆上项目规模略低于100兆瓦、采用大功率机型的常见模式。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "A planned 50-year life is unusually long and points to repowering or life-extension within the period, relevant to long-term service offers.",
+          "zh": "50年的规划寿命异常长，意味着期间会有改造或延寿，对长期运维报价有参考意义。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Add Kinnelhead to the UK pipeline and track the Energy Consents Unit decision.",
+          "zh": "将Kinnelhead纳入英国项目储备，跟踪能源许可部门的审批决定。"
+        },
+        {
+          "en": "Engage RES early on turbine envelope and tip height assumptions in the application.",
+          "zh": "尽早与RES沟通申请中的风机参数范围和叶尖高度假设。"
+        }
+      ],
+      "source": "Project Scotland",
+      "url": "https://projectscot.com/2026/12/plans-unveiled-for-dumfries-and-galloway-wind-farm/",
+      "published": "2026-12-03"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Volkswind's 30 MW Klein Vahlberg wind farm opens citizen co-ownership via new cooperative",
+        "zh": "Volkswind 30兆瓦Klein Vahlberg风电场通过新合作社开放公民入股"
+      },
+      "sentences": [
+        {
+          "en": "Volkswind and the newly founded cooperative Bürgerenergie Elm-Asse have launched citizen participation in the five-turbine, 30 MW Klein Vahlberg wind farm in Wolfenbüttel district, which uses Vestas V150 turbines.",
+          "zh": "Volkswind与新成立的Bürgerenergie Elm-Asse合作社启动了沃尔芬比特尔县Klein Vahlberg风电场的公民参与计划，该项目共5台维斯塔斯V150风机、30兆瓦。"
+        },
+        {
+          "en": "The cooperative plans to buy at least 25%, and up to 49%, of one turbine in 2027, with memberships from €1,000, and the park should start generating in spring 2027.",
+          "zh": "合作社计划于2027年购入其中一台风机至少25%、最多49%的股份，入股门槛1,000欧元起；风电场预计2027年春季发电。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Local co-ownership models are increasingly used in Germany to win community acceptance and meet state-level participation rules.",
+          "zh": "德国越来越多地采用本地共有模式，以争取社区接受度并满足各州的公众参与规定。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Mixed ownership can change who signs and pays for long-term service, so OEM service teams may face cooperative stakeholders alongside the developer.",
+          "zh": "混合持股可能改变长期运维合同的签约和付款主体，整机商服务团队可能需要同时面对开发商和合作社。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Make sure service contracts for citizen-owned turbines clarify the contracting party and transfer rules when stakes change.",
+          "zh": "确保公民持股风机的运维合同明确签约主体及股权变动时的转让规则。"
+        },
+        {
+          "en": "Confirm commissioning dates for spring-2027 projects to protect installation slots.",
+          "zh": "确认2027年春季投运项目的调试日期，以锁定吊装档期。"
+        }
+      ],
+      "source": "Windindustrie in Deutschland",
+      "url": "https://www.windindustrie-in-deutschland.de/news/volkswind-und-buergerenergie-elm-asse-starten-buergerbeteiligung-am-windpark-klein-vahlberg",
+      "published": "2026-12-07"
+    },
+    {
+      "region": "欧洲",
+      "country": "法国 France",
+      "title": {
+        "en": "PNE sells 10 MW Chéry wind project in France to JP Energie Environnement",
+        "zh": "PNE将法国10兆瓦Chéry风电项目出售给JP Energie Environnement"
+      },
+      "sentences": [
+        {
+          "en": "PNE has sold its two-turbine, 10 MW Chéry wind project in Centre-Val de Loire to JP Energie Environnement after a selective tender process.",
+          "zh": "PNE通过定向竞标，将位于中央-卢瓦尔河谷大区、共2台风机的10兆瓦Chéry风电项目出售给JP Energie Environnement。"
+        },
+        {
+          "en": "A permit amendment raised the project's expected output by 22% over the original plan; price and construction dates were not disclosed.",
+          "zh": "一项许可变更使项目预期发电量比原方案提高22%；交易价格和建设时间未披露。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Permit amendments that allow larger turbines are adding value to French projects before they are sold to independent producers.",
+          "zh": "允许更换更大风机的许可变更，正在法国项目出售给独立发电商之前提升其价值。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Ownership changes at the ready-to-build stage often reset turbine selection, so the new owner may run its own procurement.",
+          "zh": "在可开工阶段易手的项目往往会重新选型，新业主可能自行组织风机采购。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Contact JP Energie Environnement about turbine procurement plans for Chéry.",
+          "zh": "联系JP Energie Environnement，了解Chéry项目的风机采购计划。"
+        },
+        {
+          "en": "Check whether the permit amendment fixes a turbine model or tip height that narrows the field.",
+          "zh": "核查许可变更是否限定了机型或叶尖高度，从而缩小可选范围。"
+        }
+      ],
+      "source": "Windmesse",
+      "url": "https://w3.windmesse.de/windenergie/news/50024-pne-windpark-chery-frankreich-jp-energie-environnement-windenergie",
+      "published": "2026-12-05"
+    }
+  ]
+}
