@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:30:00+01:00",
+  "items": [
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "Coalition seals EEG and grid-package deal: 3.5% opt-in lease cap, three-year south quota, Bundestag vote set for Thursday",
+        "zh": "联合政府敲定EEG与电网接入一揽子方案：3.5%自愿租金上限、南部配额限期三年，联邦议院周四表决"
+      },
+      "sentences": [
+        {
+          "en": "On 8 December the CDU/CSU parliamentary group backed the compromise with the SPD on the EEG reform and the grid-connection package, clearing the way for second and third readings in the Bundestag, which Clean Thinking reports for Thursday, with the Bundesrat due to decide on 18 December.",
+          "zh": "12月8日，联盟党议会党团批准了与社民党就EEG改革和电网接入一揽子方案达成的妥协，为联邦议院二读、三读扫清道路；据Clean Thinking报道，表决定于周四，联邦参议院将于12月18日作出决定。"
+        },
+        {
+          "en": "For onshore wind, the lease cap falls to 3.5% of electricity revenue from 4% in the 30 November deal and becomes opt-in, while the preferential south quota of up to 15% per tender is kept but limited to the first three years.",
+          "zh": "陆上风电方面，土地租金上限由11月30日方案中的发电收入4%降至3.5%，并改为自愿选择；每轮招标最多15%优先分配给南部项目的配额得以保留，但仅限前三年。"
+        },
+        {
+          "en": "The redispatch reservation is dropped, and grid connections are capped at 280 W per square metre, or 245 W/m² for seven years in especially congested areas; the government wants the law in force on 1 January 2027, which also needs EU approval.",
+          "zh": "再调度保留条款被取消；风机并网功率上限为每平方米280瓦，在电网特别拥堵地区七年内降至245瓦/平方米；政府希望法律于2027年1月1日生效，这还需欧盟批准。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Dropping the redispatch reservation removes the biggest revenue risk the draft had posed for new parks in congested northern regions, while the W/m² cap shifts the constraint from compensation to sizing of the grid connection.",
+          "zh": "取消再调度保留条款消除了草案对北部拥堵地区新项目最大的收益风险，而按每平方米功率设上限则把约束从补偿问题转向并网容量配置。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs the W/m² connection limit makes rotor size versus rated power a commercial lever: large-rotor, lower-specific-power models and the ability to cap output fit the new rules better than pure rating upgrades.",
+          "zh": "对整机商而言，按每平方米计算的并网上限使风轮直径与额定功率之比成为商业筹码：大风轮、低比功率机型以及可限功率运行的能力，比单纯提升额定功率更契合新规。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track Thursday's Bundestag vote and the 18 December Bundesrat session; if either slips, re-check customers' plans for the 1 February 2027 onshore auction.",
+          "zh": "跟踪周四联邦议院表决和12月18日联邦参议院会议；若任一环节推迟，需重新核实客户对2027年2月1日陆上招标的安排。"
+        },
+        {
+          "en": "Ask developers in congested grid areas whether the 245 W/m² limit changes their turbine choice or hub-height/rotor configuration before contracts are finalised.",
+          "zh": "询问电网拥堵地区的开发商，245瓦/平方米的上限是否会在合同定稿前改变其机型选择或轮毂高度/风轮配置。"
+        },
+        {
+          "en": "Prepare offers for southern projects (e.g. Bavaria, Baden-Württemberg) on the assumption the south quota window closes after three years.",
+          "zh": "按南部配额三年后到期的假设，为巴伐利亚、巴符州等南部项目准备报价。"
+        }
+      ],
+      "source": "Clean Thinking",
+      "url": "https://www.cleanthinking.de/eeg-novelle-bundestag-donnerstag/",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Securities Daily: Chinese turbine orders pile up as prices stop falling and start to recover",
+        "zh": "证券日报：风电整机订单集中落地，风机价格止跌回升"
+      },
+      "sentences": [
+        {
+          "en": "Securities Daily reports a cluster of order announcements: Goldwind won 800 MW of Datang's 850 MW Xinjiang project worth 1.241 billion yuan, and was provisionally selected for CGN's 350 MW Qian'an project in Jilin at 492 million yuan.",
+          "zh": "《证券日报》报道风电订单密集落地：金风科技中标大唐新疆850兆瓦项目中的800兆瓦，金额12.41亿元；并预中标中广核吉林乾安350兆瓦项目，金额4.92亿元。"
+        },
+        {
+          "en": "Shanghai Electric Wind Power was provisionally selected for 212.5 MW in SPIC's third large-scale turbine procurement at 464 million yuan and appeared on the winners' list for three Guangdong Energy projects totalling 1,130 MW and about 3.906 billion yuan.",
+          "zh": "电气风电预中标国家电投第三批大型风机集采中的212.5兆瓦，金额4.64亿元，并入围广东能源三个项目合计1130兆瓦、约39.06亿元的中标名单。"
+        },
+        {
+          "en": "An analyst quoted says turbine prices have stopped falling and begun to recover, citing unit prices in Three Gorges' 3.96 GW Xinjiang base tender clearly above earlier lows, and Shanghai Electric Wind expects the onshore tender peak may extend into 2027.",
+          "zh": "文中分析师认为风机价格已止跌回升，并以三峡新疆3.96吉瓦基地招标单价明显高于此前低点为例；电气风电预计陆上招标高峰可能延续至2027年。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "If the higher clearing prices in large base tenders hold, the industry's shift from volume-at-any-price toward margin recovery becomes visible in 2027 deliveries rather than only in announcements.",
+          "zh": "若大型基地招标中更高的中标价能够持续，行业从“以价换量”转向修复利润将在2027年交付中真正体现，而不只是停留在公告层面。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, the recovery means bid discipline is now rewarded, but the order backlog concentrates delivery risk in 2027, when factory loading and supply-chain capacity become the deciding factor.",
+          "zh": "对整机商而言，价格回升意味着投标纪律开始得到回报，但大量订单将交付压力集中到2027年，届时工厂负荷与供应链能力将成为胜负关键。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Benchmark your recent bid prices against the Three Gorges Xinjiang and Datang Xinjiang results before the next state-owned framework procurement.",
+          "zh": "在下一轮央企框架集采前，将自身近期报价与三峡新疆和大唐新疆项目结果进行对标。"
+        },
+        {
+          "en": "Check 2027 delivery slots and key-component contracts (blades, bearings, castings) so that new wins do not create penalties for late delivery.",
+          "zh": "核查2027年交付排产和叶片、轴承、铸件等关键部件合同，避免新增订单造成延期交付罚则。"
+        }
+      ],
+      "source": "Securities Daily via China Securities Network",
+      "url": "https://www.cs.com.cn/ssgs/cj2020/2026/12/09/detail_2026120910057657.html",
+      "published": "2026-12-09"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "SPIC Green Energy plans 3.45 billion yuan, 800 MW Taonan wind farm in Jilin",
+        "zh": "电投绿能拟投资34.53亿元建设吉林洮南80万千瓦风电项目"
+      },
+      "sentences": [
+        {
+          "en": "On 8 December, SPIC Green Energy (000875.SZ) announced that its board approved an 800 MW wind project in Taonan, Baicheng, Jilin, described as a supporting project for coal-power supply in Baicheng.",
+          "zh": "12月8日，电投绿能（000875.SZ）公告称，董事会已批准在吉林白城洮南建设80万千瓦风电项目，该项目定位为白城煤电保供配套项目。"
+        },
+        {
+          "en": "The dynamic total investment is 3.453 billion yuan, about 4,300 yuan per kW by simple division, with an 18-month build period, a 5.28% after-tax project return, a 9.68% equity return and a 12-year payback.",
+          "zh": "项目动态总投资34.53亿元（简单折算约4300元/千瓦），建设期18个月，全投资税后收益率5.28%，资本金收益率9.68%，投资回收期12年。"
+        },
+        {
+          "en": "The project still needs shareholder approval, and the announcement does not name the turbine model or supplier.",
+          "zh": "项目尚需股东会批准，公告未披露风机机型或供应商。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Wind bundled with coal-power supply security is becoming a route to large onshore allocations in the northeast, and the disclosed 5.28% project IRR shows how thin returns are under market-based pricing.",
+          "zh": "风电与煤电保供“打捆”正成为东北地区获得大规模陆上指标的途径，而公开的5.28%项目收益率显示市场化电价下回报相当有限。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "An 800 MW single-site project with an 18-month schedule is a sizeable turbine tender likely to run through SPIC's group procurement, where price pressure is high given the owner's thin return target.",
+          "zh": "80万千瓦、工期18个月的单体项目意味着一次可观的风机采购，预计将通过国家电投集团集采进行；鉴于业主收益目标偏低，价格压力会较大。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Watch for the SPIC shareholder meeting and the following tender notice for Taonan turbines on the SPIC e-procurement platform.",
+          "zh": "关注电投绿能股东会审议结果及随后国家电投电子商务平台上洮南项目的风机招标公告。"
+        },
+        {
+          "en": "Prepare a cold-climate configuration and a lifetime-cost case for Jilin conditions, since a low-IRR owner will weigh energy yield and O&M cost heavily.",
+          "zh": "针对吉林工况准备低温型配置和全生命周期度电成本方案，因为收益率偏低的业主会更看重发电量和运维成本。"
+        }
+      ],
+      "source": "Caiwen News",
+      "url": "https://www.caiwennews.com/article/1740604.shtml",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Aksa Enerji signs $77 million loan for 88 MW storage-backed wind farm in Manisa",
+        "zh": "Aksa Enerji为马尼萨88兆瓦配储风电场签署7700万美元贷款"
+      },
+      "sentences": [
+        {
+          "en": "Aksa Enerji Üretim said in a KAP disclosure that it signed a $77 million credit agreement with the Development and Investment Bank of Türkiye (TKYB) for its storage-equipped wind power plant in Manisa.",
+          "zh": "Aksa Enerji Üretim在KAP公告中表示，已与土耳其开发投资银行（TKYB）签署7700万美元贷款协议，用于其位于马尼萨的配储风电场。"
+        },
+        {
+          "en": "The plant has 88 MW of installed capacity, and the loan runs 12 years, with the first two years free of repayments.",
+          "zh": "该电站装机容量88兆瓦，贷款期限12年，前两年为宽限期、无需还本。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Long-tenor local development-bank debt for wind-plus-storage shows Turkish lenders are backing the storage-linked licence model that now dominates new wind permits.",
+          "zh": "土耳其本地开发性银行为风储项目提供长期限贷款，表明贷款方正在支持目前主导新增风电许可的“配储”许可模式。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Financial close is usually the trigger for firm turbine call-offs, so this loan should move the Manisa project toward equipment delivery and a local-content-compliant supply plan.",
+          "zh": "融资关闭通常是风机正式下单的触发点，这笔贷款应会推动马尼萨项目进入设备交付和符合本地化要求的供货安排阶段。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Confirm with Aksa whether the turbine contract for Manisa is already signed or still open, and the expected delivery window after financing.",
+          "zh": "向Aksa确认马尼萨项目风机合同是否已签署或仍在洽谈，以及融资后预期的交付窗口。"
+        },
+        {
+          "en": "Check lender requirements (warranties, availability guarantees, local content proofs) that TKYB-financed projects pass through to turbine suppliers.",
+          "zh": "核查TKYB融资项目会传导给整机商的贷款方要求，如质保、可利用率担保和本地化证明。"
+        }
+      ],
+      "source": "Urfada Bugün (Hibya)",
+      "url": "https://www.urfadabugun.com/haber/278727/aksa-enerji-depolamali-res-projesi-icin-77-milyon-dolarlik-kredi-aldi.html",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "欧洲",
+      "country": "英国 United Kingdom",
+      "title": {
+        "en": "Scotland raises recommended onshore wind community benefit to £6,000 per MW; Statkraft reviewing Shetland projects",
+        "zh": "苏格兰将陆上风电社区收益建议标准提高至每兆瓦6000英镑，Statkraft正评估设得兰项目"
+      },
+      "sentences": [
+        {
+          "en": "New Scottish Government guidance lifts the recommended annual community benefit for onshore wind from £5,000 to £6,000 per MW, a 20% increase, according to Shetland News.",
+          "zh": "据Shetland News报道，苏格兰政府新指南将陆上风电建议的年度社区收益从每兆瓦5000英镑提高到6000英镑，增幅20%。"
+        },
+        {
+          "en": "Statkraft said it is reviewing the guidance for its consented but not yet built Mossy Hill, Energy Isles and Beaw Field wind farms, with Mossy Hill construction due to start this winter, while operating farms such as SSE's Viking are not covered.",
+          "zh": "Statkraft表示正针对其已获批但尚未建设的Mossy Hill、Energy Isles和Beaw Field风电场评估该指南，其中Mossy Hill将于今冬开工；SSE的Viking等已运营风电场不受影响。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Higher community payments add a modest fixed cost to Scottish onshore projects at a time when they are also competing in CfD rounds, nudging developers to seek savings elsewhere.",
+          "zh": "更高的社区收益支付为苏格兰陆上项目增加了一笔不大的固定成本，而这些项目同时还在差价合约轮次中竞争，会促使开发商在其他环节寻找降本空间。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "OEMs may see Scottish developers push harder on turbine price and yield per MW to absorb the extra £1,000/MW per year, favouring larger-rotor models suited to high-wind sites.",
+          "zh": "整机商可能会看到苏格兰开发商为消化每年每兆瓦多出的1000英镑而在风机价格和单位兆瓦发电量上施压，更青睐适合高风速场址的大风轮机型。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Ask Statkraft about the Mossy Hill procurement timetable and whether the review affects its winter construction start.",
+          "zh": "向Statkraft了解Mossy Hill采购时间表，以及此次评估是否影响其今冬开工。"
+        },
+        {
+          "en": "Update Scottish project business cases with the £6,000/MW benchmark when presenting LCOE comparisons to customers.",
+          "zh": "向客户展示度电成本对比时，在苏格兰项目经济模型中采用每兆瓦6000英镑的新基准。"
+        }
+      ],
+      "source": "Shetland News",
+      "url": "https://shetnews.co.uk/2026/12/08/statkraft-reviewing-new-community-benefit",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "美国",
+      "country": "美国 United States",
+      "title": {
+        "en": "Google-owned Intersect wins Oklahoma Panhandle wind lease auction on 169,300 acres",
+        "zh": "谷歌旗下Intersect赢得俄克拉何马狭长地带16.93万英亩风电租赁拍卖"
+      },
+      "sentences": [
+        {
+          "en": "Intersect, an energy and data-centre infrastructure company owned by Alphabet, won all seven tracts of state school land in Cimarron County at the 7 December auction, with bids totalling more than $1.7 million.",
+          "zh": "Alphabet旗下能源与数据中心基础设施公司Intersect在12月7日的拍卖中拿下锡马龙县全部七块州教育用地，出价合计超过170万美元。"
+        },
+        {
+          "en": "The 55-year commercial wind leases cover nearly 169,300 acres, about 264 square miles, and the Commissioners of the Land Office are due to consider ratification on 14 December.",
+          "zh": "这些为期55年的商业风电租约覆盖约16.93万英亩（约264平方英里），州土地办公室委员会将于12月14日审议是否批准。"
+        },
+        {
+          "en": "The state wildlife department had urged a pause, citing 32 species of conservation need on the shortgrass prairie, and the Oklahoma Cattlemen's Association had asked for a delay.",
+          "zh": "州野生动物部门曾以短草草原上32种需重点保护的物种为由要求暂停拍卖，俄克拉何马牧牛人协会也曾要求推迟。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A hyperscaler-linked buyer locking up land at this scale shows data-centre demand is now a direct driver of new US onshore wind development, independent of federal policy support.",
+          "zh": "与超大规模云厂商相关的买家锁定如此规模的土地，表明数据中心需求正成为美国陆上风电新开发的直接驱动力，而不依赖联邦政策支持。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "This is a long-dated pipeline rather than a near-term order, but a single owner controlling a multi-gigawatt-scale site could later favour framework supply and long service agreements.",
+          "zh": "这属于远期储备而非近期订单，但单一业主控制如此大规模的场址，未来可能倾向于框架供货和长期服务协议。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track the 14 December ratification vote and any wildlife or grazing conditions attached to the leases.",
+          "zh": "跟踪12月14日的批准表决，以及租约附带的野生动物保护或放牧相关条件。"
+        },
+        {
+          "en": "Map Intersect's other wind and data-centre sites and open a contact with its procurement team early, ahead of any turbine RFP.",
+          "zh": "梳理Intersect其他风电与数据中心场址，在风机招标前尽早与其采购团队建立联系。"
+        }
+      ],
+      "source": "KGOU",
+      "url": "https://www.kgou.org/energy/2026-12-08/energy-company-wins-bids-in-oklahoma-panhandle-wind-lease-auction",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "德国",
+      "country": "德国 Germany",
+      "title": {
+        "en": "MVV Trading now sells wind-based secondary control reserve in all four German control zones",
+        "zh": "MVV Trading成为首家在德国四大控制区销售风电二次调频备用的直销商"
+      },
+      "sentences": [
+        {
+          "en": "MVV Trading says it is the first direct marketer to market secondary control reserve (aFRR) from wind in all four German control zones, after adding TransnetBW's area, with the Ruppertshofen I and Ahorn Schillingstadt parks used in prequalification tests.",
+          "zh": "MVV Trading表示，在新增TransnetBW控制区后，它已成为首家在德国全部四个控制区销售风电二次调频备用（aFRR）的直销商，Ruppertshofen I和Ahorn Schillingstadt风电场参与了预认证测试。"
+        },
+        {
+          "en": "Its wind control-reserve portfolio exceeds 200 MW, and the four TSOs approved a simplified procedure that lets parks reuse their existing direct-marketing connection instead of a second one.",
+          "zh": "其风电调频备用组合已超过200兆瓦；四家输电运营商批准了简化流程，允许风电场沿用现有直销通信连接，无需再建第二套连接。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Balancing-market access gives German wind parks an extra revenue stream during low or negative-price hours, which improves project economics as merchant exposure grows.",
+          "zh": "进入平衡市场为德国风电场在低价或负电价时段提供了额外收入来源，在市场化收益敞口扩大的背景下改善项目经济性。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Control-reserve marketing depends on fast, certified power-setpoint response from the turbine controller and park controller, which turns grid-service capability into a selling point in new orders and retrofits.",
+          "zh": "调频备用销售依赖风机主控和场站控制器对功率指令的快速、经认证的响应，这使电网服务能力成为新订单和技改中的卖点。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Check which of your turbine platforms and park controllers already have aFRR prequalification evidence, and prepare documentation for customers who ask.",
+          "zh": "核查自家哪些机型平台和场站控制器已具备aFRR预认证证明，并为有需求的客户准备相关文件。"
+        },
+        {
+          "en": "Offer controller software upgrades to existing German fleet owners (e.g. those working with direct marketers like MVV) as a service upsell.",
+          "zh": "向德国存量机组业主（例如与MVV等直销商合作的业主）推介主控软件升级，作为服务增值项目。"
+        }
+      ],
+      "source": "IWR",
+      "url": "https://www.iwr.de/news/news.php?id=40244",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Huaneng's 300 MW Akqi wind farm, northwest China's highest at up to 3,700 m, reaches full grid connection",
+        "zh": "华能克州阿合奇县30万千瓦风电项目全容量并网，最高机位海拔3700米"
+      },
+      "sentences": [
+        {
+          "en": "Huaneng's 300 MW wind project in Akqi County, Kizilsu Kyrgyz Prefecture, Xinjiang, reached full-capacity grid connection on 8 December, described as the highest-altitude wind project in northwest China.",
+          "zh": "12月8日，华能位于新疆克孜勒苏柯尔克孜自治州阿合奇县的30万千瓦风电项目实现全容量并网，被称为西北地区海拔最高的风电项目。"
+        },
+        {
+          "en": "It uses 45 turbines of 6.7 MW each, with the highest position at 3,700 metres, plus a 30 MW/60 MWh battery storage station, and is expected to generate 610 million kWh a year.",
+          "zh": "项目采用45台单机6.7兆瓦风机，最高机位海拔3700米，配套30兆瓦/60兆瓦时电化学储能站，预计年发电量6.1亿千瓦时。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "High-altitude sites in Xinjiang and Tibet are moving from pilots to utility scale, widening the resource base but adding logistics, low-air-density and cold-climate challenges.",
+          "zh": "新疆、西藏的高海拔场址正从示范走向规模化开发，扩大了资源基础，但也带来物流、低空气密度和高寒方面的挑战。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "High-altitude references with 6.7 MW-class turbines are becoming a competitive credential for OEMs bidding on western bases, especially for adapted cooling, insulation and lifting solutions.",
+          "zh": "6.7兆瓦级风机的高海拔业绩正成为整机商竞标西部基地的重要资质，尤其是在散热、绝缘和吊装适配方案方面。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Review your high-altitude derating, cooling and insulation package and gather reference data for upcoming Xinjiang and Tibet tenders.",
+          "zh": "复核自家高海拔降容、散热和绝缘配置，并为即将到来的新疆、西藏招标整理业绩数据。"
+        },
+        {
+          "en": "Plan O&M staffing and spare-part depots for remote high-altitude sites, where response times drive availability guarantees.",
+          "zh": "为偏远高海拔场址规划运维人员和备件库布局，因为响应时间直接影响可利用率担保。"
+        }
+      ],
+      "source": "Sohu (Times Finance, citing CCTV)",
+      "url": "https://www.sohu.com/a/1111942195_100019684",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "欧洲",
+      "country": "瑞典 Sweden",
+      "title": {
+        "en": "Vattenfall, Enercon and Modvion plan 7 MW wooden-tower pilot with 175 m hub height",
+        "zh": "Vattenfall、Enercon与Modvion计划建设7兆瓦木塔筒示范机组，轮毂高度175米"
+      },
+      "sentences": [
+        {
+          "en": "Vattenfall signed a letter of intent with Enercon and Swedish tower maker Modvion to install an Enercon E-175 EP5 E2 7 MW turbine on a Modvion wooden tower at 175 m hub height, targeting installation in 2028.",
+          "zh": "Vattenfall与Enercon及瑞典塔筒制造商Modvion签署意向书，计划将一台7兆瓦Enercon E-175 EP5 E2风机安装在Modvion木塔筒上，轮毂高度175米，目标2028年安装。"
+        },
+        {
+          "en": "The site is still being evaluated; Enercon says it wants to diversify its tower supply chain, and IWR reports Modvion plans a series factory in Trollhättan due to open in March 2030.",
+          "zh": "场址仍在评估中；Enercon表示希望多元化塔筒供应链，IWR报道称Modvion计划在特罗尔海坦建设量产工厂，预计2030年3月投产。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Very tall towers are where steel and concrete costs and transport limits bite hardest, so a credible wooden option could widen low-wind inland sites in Europe if costs and certification hold up.",
+          "zh": "超高塔筒正是钢材、混凝土成本和运输限制最突出的领域，若木塔筒在成本和认证上站得住，有望扩大欧洲内陆低风速场址的可开发范围。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "For OEMs, a second tower technology at 175 m+ is mainly a supply-chain hedge; it matters commercially only once serial capacity exists, which on the stated timeline is around 2030.",
+          "zh": "对整机商而言，175米以上的另一种塔筒技术主要是供应链对冲手段；只有形成量产能力后才具有商业意义，按目前时间表约在2030年前后。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Monitor where the pilot is sited and its certification path, as these will signal which markets accept wooden towers first.",
+          "zh": "关注示范项目选址及其认证路径，这将显示哪些市场会率先接受木塔筒。"
+        },
+        {
+          "en": "Note in long-term tower sourcing plans that Vattenfall is building a framework with Enercon in Germany, which may shape its future tender preferences.",
+          "zh": "在长期塔筒采购规划中注意Vattenfall正与Enercon在德国推进框架合作，这可能影响其未来招标偏好。"
+        }
+      ],
+      "source": "EuropaWire (Vattenfall release)",
+      "url": "https://news.europawire.eu/vattenfall-joins-enercon-and-modvion-to-test-wooden-towers-for-utility-scale-wind-power/2026/12/08/15/21/12/192623/",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "土耳其",
+      "country": "土耳其 Türkiye",
+      "title": {
+        "en": "Tekirdağ city council and NGOs object to 170 MWe Teras wind-plus-storage project",
+        "zh": "泰基尔达市议会及民间组织反对170兆瓦电功率的Teras风储项目"
+      },
+      "sentences": [
+        {
+          "en": "Tekirdağ's city council, professional chambers and NGOs filed an objection with the provincial environment directorate against Sinekci Elektrik's Teras wind and storage project in Saray, sized at 180 MWm/170 MWe with 23 turbines.",
+          "zh": "泰基尔达市议会、专业协会和民间组织向省环境局提交异议，反对Sinekci Elektrik在萨赖县的Teras风电及储能项目，该项目规模为180兆瓦机械/170兆瓦电功率，共23台风机。"
+        },
+        {
+          "en": "They argue the EIA file is incomplete, used data from a distant weather station, lacks a full year of migratory-bird monitoring and threatens the protected Thrace bee, and they cite a Council of State cancellation of another Vize-area wind plant as precedent.",
+          "zh": "他们认为环评文件不完整、使用了较远气象站数据、缺少一整年的候鸟监测且威胁受保护的色雷斯蜜蜂，并援引国务委员会撤销维泽附近另一风电项目的判例。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Organised local objections citing court precedents raise the risk that Thrace wind projects face EIA delays or annulments, adding permitting risk to Türkiye's growing pipeline.",
+          "zh": "援引法院判例的有组织地方异议，提高了色雷斯地区风电项目环评延迟或被撤销的风险，为土耳其不断扩大的项目储备增加许可风险。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Turbine suppliers face timing risk on projects like Teras: reservations or deliveries tied to an EIA that may be challenged can shift factory slots and cash flow.",
+          "zh": "整机商在Teras这类项目上面临时间风险：与可能被挑战的环评挂钩的产能预留或交付，可能打乱工厂排产和现金流。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Make turbine supply terms for Thrace projects conditional on a final, unappealed EIA, with clear rights to reschedule deliveries.",
+          "zh": "将色雷斯地区项目的供货条款设定为以最终且无上诉的环评为前提，并明确交付改期的权利。"
+        },
+        {
+          "en": "Follow the ministry's response to the objection and any court filing on Teras as an indicator for other Tekirdağ and Kırklareli projects.",
+          "zh": "跟踪环境部对该异议的回应及Teras项目可能的诉讼，作为泰基尔达和克尔克拉雷利其他项目的风向标。"
+        }
+      ],
+      "source": "dokuz8HABER",
+      "url": "https://dokuz8haber.net/tekirdag-kent-konseyi-ve-stklardan-saraydaki-res-projesine-itiraz",
+      "published": "2026-12-08"
+    },
+    {
+      "region": "欧洲",
+      "country": "奥地利 Austria",
+      "title": {
+        "en": "Austria's 50.4 MW Unterstinkenbrunn wind farm gets final approval after 15 years, with seven Vestas V172s",
+        "zh": "奥地利Unterstinkenbrunn 50.4兆瓦风电场历经15年获最终批准，采用7台维斯塔斯V172"
+      },
+      "sentences": [
+        {
+          "en": "Windkraft Simonsfeld's wind farm near Unterstinkenbrunn in Lower Austria has received legally binding approval at second instance, after objections to the first-instance permit issued at the end of 2025.",
+          "zh": "Windkraft Simonsfeld位于下奥地利州Unterstinkenbrunn附近的风电场在二审中获得具有法律效力的最终批准；此前2025年底的一审许可曾遭异议。"
+        },
+        {
+          "en": "The project uses seven Vestas V172 turbines totalling 50.4 MW, is expected to produce about 112 million kWh a year, and is planned for commissioning in 2029.",
+          "zh": "项目采用7台维斯塔斯V172风机，总装机50.4兆瓦，预计年发电量约1.12亿千瓦时，计划2029年投运。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "A 15-year path from local referendum to final permit illustrates how appeal stages, not demand, still set the pace of Austrian onshore growth.",
+          "zh": "从地方公投到最终许可历时15年，说明制约奥地利陆上风电发展速度的仍是上诉程序而非需求。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Projects permitted on a named turbine type, as here with the V172, give the incumbent OEM a strong position, since switching models can reopen permitting questions.",
+          "zh": "像本项目这样以指定机型（V172）获批的项目，使原选定整机商处于有利地位，因为更换机型可能重新引发许可问题。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "For Austrian prospects, check whether permits specify turbine type, tip height and sound levels that would lock in or exclude your models.",
+          "zh": "对奥地利潜在项目，核实许可文件是否限定了机型、叶尖高度和噪声值，从而锁定或排除自家机型。"
+        },
+        {
+          "en": "With 2029 commissioning, follow when Windkraft Simonsfeld moves to firm turbine and service contracts.",
+          "zh": "项目计划2029年投运，关注Windkraft Simonsfeld何时签订正式风机及服务合同。"
+        }
+      ],
+      "source": "TOP News Österreich",
+      "url": "https://www.top-news.at/2026/12/04/happyend-nach-15-jahren-windpark-unterstinkenbrunn-rechtskraeftig-bewilligt/",
+      "published": "2026-12-04"
+    },
+    {
+      "region": "中国",
+      "country": "中国 China",
+      "title": {
+        "en": "Hebei: Datang unit with molten-salt storage can cut grid export to zero, freeing room for wind and solar",
+        "zh": "河北：大唐配熔盐储热的机组可实现“零功率”上网，为风光让出消纳空间"
+      },
+      "sentences": [
+        {
+          "en": "A Datang Wangtan power unit in Tangshan, Hebei, commissioned on 5 December, uses a 120 MW electric heater and a 480 MWh molten-salt heat store to turn surplus electricity into heat, according to 21st Century Business Herald.",
+          "zh": "据《21世纪经济报道》，河北唐山大唐王滩电厂一台机组于12月5日投产，利用120兆瓦电加热器和480兆瓦时熔盐储热系统将富余电力转化为热能。"
+        },
+        {
+          "en": "The unit keeps running and supplying district heat while its grid export can drop to zero for more than six hours, letting coal units send less power when wind and solar output is high.",
+          "zh": "该机组在保持运行和供热的同时，上网功率可降至零并持续6小时以上，使煤电机组在风光大发时减少上网电量。"
+        }
+      ],
+      "insight": [
+        {
+          "en": "Making heat-bound coal units flexible tackles a key cause of winter wind curtailment in northern China, where combined heat-and-power plants must run regardless of wind output.",
+          "zh": "让“以热定电”的煤电机组具备灵活性，针对的是北方冬季弃风的关键成因，即热电联产机组无论风况如何都必须运行。"
+        }
+      ],
+      "oem": [
+        {
+          "en": "Better winter absorption in Hebei and similar provinces would support utilisation hours and thus owners' willingness to keep procuring turbines in northern provinces.",
+          "zh": "若河北等省份冬季消纳改善，将提升风电利用小时数，从而支撑业主在北方省份持续采购风机的意愿。"
+        }
+      ],
+      "watch": [
+        {
+          "en": "Track whether Hebei or other northern provinces roll out similar flexibility retrofits and how curtailment rates in heating season respond.",
+          "zh": "跟踪河北及其他北方省份是否推广类似灵活性改造，以及供暖季弃风率的变化。"
+        },
+        {
+          "en": "Use local curtailment and flexibility data in yield and revenue discussions with northern customers rather than national averages.",
+          "zh": "与北方客户讨论发电量和收益时，使用当地弃风与灵活性数据，而非全国平均值。"
+        }
+      ],
+      "source": "21st Century Business Herald",
+      "url": "https://m.21jingji.com/article/20261207/herald/b04a887e051ac3e4ce6e689b69775c63.html",
+      "published": "2026-12-07"
+    }
+  ]
+}
